@@ -88,3 +88,55 @@ the group won 60.1% against sweep and 39.4% against breath. At levels 7 and
 Compare these cases again with divided approaches, an encounter later in the
 day, and a party without Mara. Those tests will show how much the current
 numbers depend on clustering and healing before any published profile changes.
+
+
+## Follow-up at half SP
+
+Run `python3 design/bestiary/benchmark-949.py --follow-up`. Each comparison uses
+half the modeled casters' maximum SP, rounded down. In the no-healing trial,
+Mara remains the fourth hero and uses Basic Unarmed in place of Mend. This
+isolates healing while keeping the same party size. Movement and condition
+riders, including Burning, remain outside the model. Spread-out scrappers are
+modeled as allowing one target per attack, with no extra time spent moving.
+The bridge encounter uses the Bridge Troll, Road Bandit and Bandit Bow with
+their printed damage profiles. The dragon uses breath every round and can
+reach two targets. Braced shields still represent broad shield-block coverage.
+
+Each cell gives **rounds on wins / win % / trials with a hero at 0 HP %**.
+A dash indicates no wins. Each case has 2,000 trials.
+
+| Encounter | Level | Mend available | No healing |
+|---|---:|---:|---:|
+| Scrappers spread out | 1 | 4.79 / 100.0% / 0.4% | 4.56 / 100.0% / 61.2% |
+| Shield soldiers 14 HP unbraced | 1 | 5.69 / 100.0% / 4.5% | 5.98 / 99.5% / 98.2% |
+| Shield soldiers 14 HP braced | 1 | 6.98 / 100.0% / 38.5% | 7.67 / 91.2% / 100.0% |
+| Bridge troll with allies | 1 | 5.28 / 100.0% / 34.5% | 6.40 / 86.7% / 97.9% |
+| Red dragon current breath | 1 | — / 0.0% / 100.0% | — / 0.0% / 100.0% |
+| Red dragon stronger breath | 1 | — / 0.0% / 100.0% | — / 0.0% / 100.0% |
+| Scrappers spread out | 3 | 4.77 / 100.0% / 0.0% | 4.27 / 100.0% / 0.4% |
+| Shield soldiers 14 HP unbraced | 3 | 2.05 / 100.0% / 0.0% | 2.05 / 100.0% / 0.0% |
+| Shield soldiers 14 HP braced | 3 | 2.21 / 100.0% / 0.0% | 2.22 / 100.0% / 0.0% |
+| Bridge troll with allies | 3 | 2.75 / 100.0% / 0.0% | 2.70 / 100.0% / 0.0% |
+| Red dragon current breath | 3 | 8.78 / 14.4% / 100.0% | 8.00 / 0.1% / 100.0% |
+| Red dragon stronger breath | 3 | — / 0.0% / 100.0% | — / 0.0% / 100.0% |
+| Scrappers spread out | 7 | 4.09 / 100.0% / 0.0% | 3.98 / 100.0% / 0.0% |
+| Shield soldiers 14 HP unbraced | 7 | 1.60 / 100.0% / 0.0% | 1.60 / 100.0% / 0.0% |
+| Shield soldiers 14 HP braced | 7 | 1.58 / 100.0% / 0.0% | 1.58 / 100.0% / 0.0% |
+| Bridge troll with allies | 7 | 2.10 / 100.0% / 0.0% | 2.06 / 100.0% / 0.0% |
+| Red dragon current breath | 7 | 6.09 / 100.0% / 0.2% | 5.67 / 100.0% / 37.5% |
+| Red dragon stronger breath | 7 | 6.60 / 97.2% / 68.4% | 6.25 / 90.4% / 97.1% |
+| Scrappers spread out | 10 | 4.09 / 100.0% / 0.0% | 3.98 / 100.0% / 0.0% |
+| Shield soldiers 14 HP unbraced | 10 | 1.60 / 100.0% / 0.0% | 1.60 / 100.0% / 0.0% |
+| Shield soldiers 14 HP braced | 10 | 1.58 / 100.0% / 0.0% | 1.58 / 100.0% / 0.0% |
+| Bridge troll with allies | 10 | 2.10 / 100.0% / 0.0% | 2.06 / 100.0% / 0.0% |
+| Red dragon current breath | 10 | 5.87 / 100.0% / 0.0% | 5.42 / 100.0% / 0.6% |
+| Red dragon stronger breath | 10 | 5.89 / 100.0% / 3.7% | 5.50 / 100.0% / 43.3% |
+
+
+The spread-out scrappers last longer at higher levels than the clustered
+baseline. The 14 HP shield formation still varies widely with shield coverage.
+At level 1, the bridge encounter with allies is a substantial step up from the
+solo troll. At level 7 the current dragon breath already puts heroes at 0 in
+more than a third of trials without healing. The stronger breath is a much
+better fit for a level-10 danger test. Exact CV changes need trials with named
+terrain, positioning, and action choices. Leave published HP and CV as printed.

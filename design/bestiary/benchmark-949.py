@@ -1,4 +1,6 @@
 """Run controlled encounter comparisons for four published example heroes."""
+import argparse
+
 from dataclasses import dataclass, replace
 from random import Random
 from statistics import mean
@@ -47,15 +49,30 @@ PROFILES["Red dragon, candidate"] = replace(
 PROFILES["Red dragon, candidate worn party"] = PROFILES["Red dragon, candidate"]
 
 
-def encounter(rng, level, name, foe):
+FOLLOW_UP = {
+    "Scrappers spread out": (PROFILES["Scrappers"],),
+    "Shield soldiers 14 HP unbraced": (replace(PROFILES["Shield soldiers"], hp=14),),
+    "Shield soldiers 14 HP braced": (PROFILES["Shield soldiers, 14 HP braced"],),
+    "Bridge troll with allies": (
+        PROFILES["Bridge troll"],
+        Creature(12, 0, 0, 0, (6, 4, 3), 1),
+        Creature(10, 0, 0, 0, (6, 4, 2), 1),
+    ),
+    "Red dragon current breath": (PROFILES["Red dragon, breath"],),
+    "Red dragon stronger breath": (PROFILES["Red dragon, candidate"],),
+}
+
+
+def encounter(rng, level, name, groups, half_sp=False, healer=True):
     maximum = [20 + 6*(level-1), 15 + 4*(level-1),
                13 + 3*(level-1), 15 + 4*(level-1)]
     hp = maximum.copy()
     # Borin, Lira, Vaelis and Mara, in fixed player-first order.
     reserves = [13 + 2*(level-1), 7 + 2*(level-1)]
-    if name.endswith("worn party"):
+    if half_sp or name.endswith("worn party"):
         reserves = [reserve // 2 for reserve in reserves]
-    enemy = [foe.hp] * foe.count
+    foes = [foe for group in groups for foe in (group,) * group.count]
+    enemy = [foe.hp for foe in foes]
     fallen = set()
     spent = 0
     for round_number in range(1, 21):
@@ -66,7 +83,7 @@ def encounter(rng, level, name, foe):
                 return round_number, True, bool(fallen), spent
             if value <= 0:
                 continue
-            if hero == 3 and reserves[1]:
+            if hero == 3 and healer and reserves[1]:
                 wounded = [i for i, current in enumerate(hp) if maximum[i]-current >= 6]
                 if wounded:
                     target = min(wounded, key=lambda i: hp[i]/maximum[i])
@@ -83,7 +100,7 @@ def encounter(rng, level, name, foe):
                 profile, targets = (3, 5, 8), live[:3]
             elif hero < 2 and level >= 3 and len(live) >= 2:
                 profile, targets = (2, 3, 5), live[:3]
-            elif hero == 2 and level >= 3 and reserves[0] >= 3:
+            elif hero == 2 and level >= 3 and reserves[0] >= 3 and name != "Scrappers spread out":
                 if name.endswith("no fire") or name.startswith("Red dragon"):
                     profile, fire = (3, 5, 7), False
                 else:
@@ -93,16 +110,24 @@ def encounter(rng, level, name, foe):
             elif hero == 2 and (name.endswith("no fire") or name.startswith("Red dragon")):
                 # Use the character's level-1 Ray of Frost for this comparison.
                 fire = False
-            margin = 0 if round_number == 1 and name.endswith("braced") else foe.evasion
+            if name == "Scrappers spread out":
+                targets = targets[:1]
+                if hero < 2 and level < 7:
+                    profile = (3, 4, 6)
+            # One roll for the attack, using the worst applicable Evasion.
+            margin = max(foes[target].evasion for target in targets)
+            if round_number == 1 and name.endswith(" braced"):
+                margin = 0
             hit = profile[tier(rng, attr, margin)]
-            dr = foe.fire_dr if fire else 0 if elemental else foe.dr
             for target in targets:
+                foe = foes[target]
+                dr = foe.fire_dr if fire else 0 if elemental else foe.dr
                 enemy[target] -= max(1, hit-dr)
                 if fire:
                     burned.add(target)
         if max(enemy) <= 0:
             return round_number, True, bool(fallen), spent
-        for i, remaining in enumerate(enemy):
+        for i, (remaining, foe) in enumerate(zip(enemy, foes, strict=True)):
             if remaining <= 0:
                 continue
             live_heroes = [j for j, current in enumerate(hp) if current > 0]
@@ -119,15 +144,21 @@ def encounter(rng, level, name, foe):
 
 
 def main():
-    print("level,matchup,rounds_on_win,win_pct,any_zero_hp_pct,party_spent_sp")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--follow-up", action="store_true")
+    args = parser.parse_args()
+    cases = FOLLOW_UP if args.follow_up else {name: (foe,) for name, foe in PROFILES.items()}
+    print("level,matchup,healing,rounds_on_win,win_pct,any_zero_hp_pct,party_spent_sp")
     for level in (1, 3, 7, 10):
-        for name, creature in PROFILES.items():
-            rng = Random(949)
-            results = [encounter(rng, level, name, creature) for _ in range(2000)]
-            wins = [rounds for rounds, win, _, _ in results if win]
-            print(f'{level},{name},{mean(wins) if wins else 0:.2f},{len(wins)/20:.1f},'
-                  f'{mean(fell for _, _, fell, _ in results)*100:.1f},'
-                  f'{mean(sp for _, _, _, sp in results):.2f}')
+        for name, groups in cases.items():
+            for healer in ((True, False) if args.follow_up else (True,)):
+                rng = Random(949)
+                results = [encounter(rng, level, name, groups, args.follow_up, healer)
+                           for _ in range(2000)]
+                wins = [rounds for rounds, win, _, _ in results if win]
+                print(f'{level},"{name}",{healer},{mean(wins) if wins else 0:.2f},'
+                      f'{len(wins)/20:.1f},{mean(fell for _, _, fell, _ in results)*100:.1f},'
+                      f'{mean(sp for _, _, _, sp in results):.2f}')
 
 
 if __name__ == "__main__":
