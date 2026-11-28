@@ -1,10 +1,10 @@
-# Banshee (CV 53)
+# Banshee (CV 61)
 
 *A translucent mourner carries the ruined splendor of a funeral dress, with a voice that seems to come from every empty room.*
 
 **Attributes:** Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +2; Reason +2
 
-**HP:** 30 · **Speed:** 6; fly 6 · **Size:** 1 (medium) · **Armor DR:** 1
+**HP:** 33 · **Speed:** 6; fly 6 · **Size:** 1 (medium) · **Armor DR:** 1
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 0
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Last lament | Reason | 8 + Dazed 2 / 5 + Dazed 1 / 3 |
+| Last lament | Reason | 10 + Dazed 2 / 6 + Dazed 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -84,19 +84,19 @@ After an attack resolves and deals HP damage to this creature, one visible attac
 **ID:** creature-banshee
 
 
-**Category:** Undead · **Role:** Disabler · **CV:** 53
+**Category:** Undead · **Role:** Disabler · **CV:** 61
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Last lament | Reason | 1 Boon | 3 mental damage. | 5 mental damage. Dazed 1. | 8 mental damage. Dazed 2. |
+| Last lament | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 10 mental damage. Dazed 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/5/8
+**Reference damage:** 3/6/10
 
 **Reference type:** mental
 
@@ -108,7 +108,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.404, O=11.901. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.404, O=14.497. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [Answering Lament](../../monster-abilities/answering-lament.md), [echo step](../../monster-abilities/echo-step.md), [lifeless body](../../monster-abilities/lifeless-body.md), [stunning strike](../../monster-abilities/stunning-strike.md).
 

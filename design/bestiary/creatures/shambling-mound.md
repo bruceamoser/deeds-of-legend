@@ -1,4 +1,4 @@
-# Shambling Mound (CV 37)
+# Shambling Mound (CV 41)
 
 *A mound of wet vegetation rises around a core of old wood, carrying nesting birds that barely notice its movement.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Root-and-reed embrace | Brawn | 9 + Grappled 2 / 6 + Grappled 1 / 3 |
+| Root-and-reed embrace | Brawn | 11 + Grappled 2 / 7 + Grappled 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -82,19 +82,19 @@ Fill up to 3 connected empty squares within 3 squares with spores until the star
 **ID:** creature-shambling-mound
 
 
-**Category:** Plant · **Role:** Holder · **CV:** 37
+**Category:** Plant · **Role:** Holder · **CV:** 41
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Root-and-reed embrace | Brawn | 1 Boon | 3 physical damage. | 6 physical damage. Grappled 1. | 9 physical damage. Grappled 2. |
+| Root-and-reed embrace | Brawn | 1 Boon | 3 physical damage. | 7 physical damage. Grappled 1. | 11 physical damage. Grappled 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/6/9
+**Reference damage:** 3/7/11
 
 **Reference type:** physical
 
@@ -106,7 +106,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=5.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=7.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [root bridge](../../monster-abilities/root-bridge.md), [seizing limbs](../../monster-abilities/seizing-limbs.md), [Spore Curtain](../../monster-abilities/spore-curtain.md).
 

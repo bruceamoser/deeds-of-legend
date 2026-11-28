@@ -1,4 +1,4 @@
-# Mourning Bell (CV 52)
+# Mourning Bell (CV 55)
 
 *A bronze funeral bell suspended within a drifting shroud of mist, with no visible clapper or bearer. Its tone carries the grief of people denied a proper farewell.*
 

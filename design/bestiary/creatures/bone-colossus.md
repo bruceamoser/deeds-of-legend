@@ -1,10 +1,10 @@
-# Skeleton Colossus (CV 46)
+# Skeleton Colossus (CV 48)
 
 *A towering assembly of skulls, ribs and long bones bound into a single siege body. Many dead supplied its frame, but only one controlling purpose directs it.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility -1; Guile -2; Knowledge -2; Reason +0
 
-**HP:** 38 · **Speed:** 5 · **Size:** 3 (3x3 squares) · **Armor DR:** 2
+**HP:** 42 · **Speed:** 5 · **Size:** 3 (3x3 squares) · **Armor DR:** 2
 
 **Evasion:** 1 Boon · **Threat:** 1 Bane · **Stability:** 2
 
@@ -84,7 +84,7 @@ Before a physical attack against this creature is rolled, gain Physical resistan
 **ID:** creature-bone-colossus
 
 
-**Category:** Undead · **Role:** Siege body · **CV:** 46
+**Category:** Undead · **Role:** Siege body · **CV:** 48
 
 **Difficulty rationale:** A slow or broad exposed body gives the attacker a Boon. Its dangerous attack imposes defense Banes.
 

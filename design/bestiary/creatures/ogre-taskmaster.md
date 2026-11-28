@@ -1,4 +1,4 @@
-# Ogre Taskmaster (CV 39)
+# Ogre Taskmaster (CV 42)
 
 *An ogre overseer carries a tally board tied to a heavy club and remembers every debt owed to the work gang.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Chain-wrapped club | Agility | 10 + Prone / 7 / 4 |
+| Chain-wrapped club | Agility | 12 + Prone / 8 / 4 |
 | Thrown stone | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
@@ -87,20 +87,20 @@ After a visible willing ally within 3 squares takes HP damage from an attack, re
 **ID:** creature-ogre-taskmaster
 
 
-**Category:** Giant · **Role:** Knockdown fighter · **CV:** 39
+**Category:** Giant · **Role:** Knockdown fighter · **CV:** 42
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Chain-wrapped club | Brawn | 1 Boon | 4 physical damage. | 7 physical damage. | 10 physical damage. Prone. |
+| Chain-wrapped club | Brawn | 1 Boon | 4 physical damage. | 8 physical damage. | 12 physical damage. Prone. |
 | Thrown stone | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. | 7 physical damage. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 4/8/12
 
 **Reference type:** physical
 
@@ -112,7 +112,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=6.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=8.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [commanding step](../../monster-abilities/commanding-step.md), [knockdown strike](../../monster-abilities/knockdown-strike.md), [Rally at the Blow](../../monster-abilities/rally-at-the-blow.md).
 

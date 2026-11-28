@@ -1,10 +1,10 @@
-# Ettin (CV 53)
+# Ettin (CV 61)
 
 *Two heads argue over a shared body dressed in mismatched trophies, each keeping a different account of the day's events.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
-**HP:** 34 · **Speed:** 6 · **Size:** 2 (2x2 squares) · **Armor DR:** 1
+**HP:** 37 · **Speed:** 6 · **Size:** 2 (2x2 squares) · **Armor DR:** 1
 
 **Evasion:** None · **Threat:** 1 Bane · **Stability:** 1
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Quarreling clubs | Agility | 9 + Push 3 / 6 + Push 1 / 3 |
+| Quarreling clubs | Agility | 11 + Push 3 / 7 + Push 1 / 3 |
 | Thrown stone | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
@@ -89,20 +89,20 @@ When a visible enemy within 2 squares starts an action that normally provokes an
 **ID:** creature-ettin
 
 
-**Category:** Giant · **Role:** Displacer · **CV:** 53
+**Category:** Giant · **Role:** Displacer · **CV:** 61
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Quarreling clubs | Brawn | 1 Boon | 3 physical damage. | 6 physical damage. Push 1. | 9 physical damage. Push 3. |
+| Quarreling clubs | Brawn | 1 Boon | 3 physical damage. | 7 physical damage. Push 1. | 11 physical damage. Push 3. |
 | Thrown stone | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. | 7 physical damage. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/6/9
+**Reference damage:** 3/7/11
 
 **Reference type:** physical
 
@@ -114,7 +114,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=4.000, O=11.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=4.000, O=14.383. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [driving blow](../../monster-abilities/driving-blow.md), [Second Head Watches](../../monster-abilities/second-head-watches.md), [two headed watch](../../monster-abilities/two-headed-watch.md).
 

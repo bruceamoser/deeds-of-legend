@@ -1,10 +1,10 @@
-# Gold Dragon (CV 114)
+# Gold Dragon (CV 136)
 
 *A golden dragon carries its wings like a ceremonial mantle, with a gaze that is warm until it finds a deliberate cruelty.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1
 
-**HP:** 56 · **Speed:** 7; fly 10 · **Size:** 2 (2x2 squares) · **Armor DR:** 2\*
+**HP:** 64 · **Speed:** 7; fly 10 · **Size:** 2 (2x2 squares) · **Armor DR:** 2\*
 
 **Evasion:** 1 Bane · **Threat:** 2 Banes · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Dawnfire breath | Agility | 12 + Blinded 2 / 8 + Blinded 1 / 5 |
+| Dawnfire breath | Agility | 15 + Blinded 2 / 10 + Blinded 1 / 6 |
 | Raking claws | Agility | 8 + Push 3 / 5 + Push 1 / 3 |
 
 | Maneuvers | Effect |
@@ -91,20 +91,20 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-gold-dragon
 
 
-**Category:** Dragon · **Role:** Sight disruptor · **CV:** 114
+**Category:** Dragon · **Role:** Sight disruptor · **CV:** 136
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Dawnfire breath | Knowledge | 2 Boons | 5 radiant damage. | 8 radiant damage. Blinded 1. | 12 radiant damage. Blinded 2. |
+| Dawnfire breath | Knowledge | 2 Boons | 6 radiant damage. | 10 radiant damage. Blinded 1. | 15 radiant damage. Blinded 2. |
 | Raking claws | Brawn | 2 Boons | 3 physical damage. | 5 physical damage. Push 1. | 8 physical damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 5/8/12
+**Reference damage:** 6/10/15
 
 **Reference type:** radiant
 
@@ -116,7 +116,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.404, O=20.087. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.404, O=25.100. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [dazzling strike](../../monster-abilities/dazzling-strike.md), [driving blow](../../monster-abilities/driving-blow.md), [Tail Retort](../../monster-abilities/tail-retort.md), [warding light](../../monster-abilities/warding-light.md).
 

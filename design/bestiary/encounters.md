@@ -5,8 +5,25 @@ combat simulation was run for this catalog. The point is to make the roster sort
 and expose unusually costly combinations before the next testing pass.
 
 The [agreed encounter goals](../rules/encounters.md) remain: four heroes, roughly
-4 rounds typical, 6 hard, 10 extreme; typical wound incidence roughly 20–30% without
+4 rounds typical, 6 hard, 10 extreme; the typical chance of a hero reaching 0 HP roughly 20–30% without
 a healer and 5–15% with one. A budget label alone cannot promise those results.
+
+## Starter Kit 17.11 playtest profiles
+
+Review the encounter as a whole. Goblin Scrappers remain a low-HP pack
+threat. The Bridge Troll retains its fire counter and should be tested
+with its bandit allies. Shield Soldiers have 14 HP and CV 17. Their
+utility allowance includes Defend and Shield Hunker when their shields
+can cover the attack. The Red Dragon has 56 HP and CV 132. Its stronger
+Furnace Breath determines the seed CV and retains its full printed cadence.
+
+Across the roster, low-cost creatures retain their existing role and numbers.
+Starting at former CV 35, the higher-threat profiles receive measured increases
+to the primary attack where that attack is exclusive to the creature card.
+The stronger hit tiers get the largest increases. Starting at former CV 45,
+less heavily armored creatures receive more HP. Creatures with Physical
+Resistance 3 already take more attacks to defeat, so keep their original HP.
+Summoned forms keep their established attacks and HP.
 
 ## Reproducible seed calculation
 
@@ -70,7 +87,7 @@ For a first testing grid, **propose B(L) = 32 + 8 × L** for four same-level her
 | Standard CV seed | 40 | 48 | 56 | 64 | 72 | 80 | 88 | 96 | 104 | 112 |
 
 This is an initial hypothesis, not a conclusion that eight CV per level matches
-purchased advancement. Fixed attributes/HP and freely chosen cards make builds
+purchased advancement. Fixed attributes, growing HP and SP, and freely chosen cards make builds
 matter. Change this entire row if playtests disagree; do not distort creatures
 merely to preserve the row. Tier-3 and tier-7 signature access may cause step changes.
 
@@ -112,7 +129,7 @@ No encounter label means that all four heroes should be forced to fight it.
 - Include all active waves in the encounter total. A retreating wave that returns
   healed is not free. A damaging environmental hazard needs its own tested allowance;
   do not hide it behind “interesting terrain.”
-- Record rounds, HP loss, healing actions/costs, supplies, Grit, new wounds, escapes,
+- Record rounds, HP loss, healing actions/costs, supplies, Grit, scars, escapes,
   disabled turns and whether the players found the counterplay. Average damage alone
   cannot establish the intended feel.
 

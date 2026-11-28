@@ -1,10 +1,10 @@
-# Green Dragon (CV 88)
+# Green Dragon (CV 108)
 
 *A forest dragon wears living moss between its green scales and speaks with the patient courtesy of a practiced liar.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1
 
-**HP:** 48 · **Speed:** 7; fly 9 · **Size:** 2 (2x2 squares) · **Armor DR:** 2
+**HP:** 55 · **Speed:** 7; fly 9 · **Size:** 2 (2x2 squares) · **Armor DR:** 2
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Bitter mist | Fortitude | 10 + Poisoned 2 / 7 + Poisoned 1 / 4 |
+| Bitter mist | Fortitude | 13 + Poisoned 2 / 9 + Poisoned 1 / 5 |
 | Raking claws | Agility | 8 + Push 3 / 5 + Push 1 / 3 |
 
 | Maneuvers | Effect |
@@ -91,20 +91,20 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-green-dragon
 
 
-**Category:** Dragon · **Role:** Debuffer · **CV:** 88
+**Category:** Dragon · **Role:** Debuffer · **CV:** 108
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Bitter mist | Brawn | 1 Boon | 4 physical damage. | 7 physical damage. Poisoned 1. | 10 physical damage. Poisoned 2. |
+| Bitter mist | Brawn | 1 Boon | 5 physical damage. | 9 physical damage. Poisoned 1. | 13 physical damage. Poisoned 2. |
 | Raking claws | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. Push 1. | 8 physical damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 5/9/13
 
 **Reference type:** physical
 
@@ -116,7 +116,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.404, O=13.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.404, O=18.383. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [driving blow](../../monster-abilities/driving-blow.md), [mist veil](../../monster-abilities/mist-veil.md), [Tail Retort](../../monster-abilities/tail-retort.md), [venom](../../monster-abilities/venom.md).
 

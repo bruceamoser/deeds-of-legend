@@ -1,4 +1,4 @@
-# Stone Giant (CV 37)
+# Stone Giant (CV 41)
 
 *A towering, stone-gray person with long limbs, deliberate hands and clothing marked by carved patterns. Its home and artwork are expressions of memory rather than merely a hoard to defend.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Thrown boulder | Agility | 10 + Push 2 / 7 + Push 1 / 5 |
+| Thrown boulder | Agility | 12 + Push 2 / 8 + Push 1 / 5 |
 | Stone staff | Agility | 8/6/4 |
 | Clearing shove | Brawn | 6 + push 5 / 4 + push 4 / 2 + push 2 |
 
@@ -102,13 +102,13 @@ While standing on solid ground, gain Stability 3 until its next turn. Use the hi
 **ID:** creature-stone-giant
 
 
-**Category:** Giant · **Role:** Artillery brute · **CV:** 37
+**Category:** Giant · **Role:** Artillery brute · **CV:** 41
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Thrown boulder | Brawn | 1 Boon | 5 physical damage. | 7 physical damage. Push 1. | 10 physical damage. Push 2. |
+| Thrown boulder | Brawn | 1 Boon | 5 physical damage. | 8 physical damage. Push 1. | 12 physical damage. Push 2. |
 | Stone staff | Brawn | 1 Boon | 4 physical damage. | 6 physical damage. | 8 physical damage. |
 | Clearing shove | Brawn | 1 Boon | 2 physical damage; push 2. | 4 physical damage; push 4. | 6 physical damage; push 5. |
 
@@ -119,7 +119,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** A slow or broad exposed body gives the attacker a Boon. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 5/7/10
+**Reference damage:** 5/8/12
 
 **Reference type:** physical
 
@@ -131,7 +131,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=3.596, O=6.951. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=3.596, O=8.248. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [Bat Aside the Missile](../../monster-abilities/bat-aside-the-missile.md), [Plant the Weight](../../monster-abilities/brace-ground.md), [driving blow](../../monster-abilities/driving-blow.md), [sweeping attack](../../monster-abilities/sweeping-attack.md).
 

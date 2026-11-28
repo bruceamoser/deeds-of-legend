@@ -1,4 +1,4 @@
-# Fire Giant (CV 56)
+# Fire Giant (CV 59)
 
 *Heat glows through the seams of a master smith's armor, and every tool is large enough to serve as a siege engine.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Forge hammer | Agility | 11 + Burning 2 / 8 + Burning 1 / 4 |
+| Forge hammer | Agility | 13 + Burning 2 / 9 + Burning 1 / 4 |
 | Thrown stone | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
@@ -87,20 +87,20 @@ Before one physical ranged attack from a visible attacker against this creature 
 **ID:** creature-fire-giant
 
 
-**Category:** Giant · **Role:** Burning striker · **CV:** 56
+**Category:** Giant · **Role:** Burning striker · **CV:** 59
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Forge hammer | Brawn | 1 Boon | 4 fire damage. | 8 fire damage. Burning 1. | 11 fire damage. Burning 2. |
+| Forge hammer | Brawn | 1 Boon | 4 fire damage. | 9 fire damage. Burning 1. | 13 fire damage. Burning 2. |
 | Thrown stone | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. | 7 physical damage. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/8/11
+**Reference damage:** 4/9/13
 
 **Reference type:** fire
 
@@ -112,7 +112,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.162, O=8.836. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.162, O=10.134. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [Bat Aside the Missile](../../monster-abilities/bat-aside-the-missile.md), [elemental burn](../../monster-abilities/elemental-burn.md), [scatter embers](../../monster-abilities/scatter-embers.md).
 

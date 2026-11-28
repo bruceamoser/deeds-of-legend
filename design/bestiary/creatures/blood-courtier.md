@@ -1,4 +1,4 @@
-# Vampire Courtier (CV 43)
+# Vampire Courtier (CV 47)
 
 *An elegant undead predator with cool skin, immaculate clothes and teeth easily concealed by a practiced smile. Its household and social influence protect a carefully hidden feeding arrangement.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Life-drinking bite | Fortitude | 8 + Recover up to 2 HP actually drained / 6 + Recover up to 1 HP actually drained / 4 |
+| Life-drinking bite | Fortitude | 10 + Recover up to 2 HP actually drained / 7 + Recover up to 1 HP actually drained / 4 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -90,13 +90,13 @@ After an attack resolves and deals HP damage to this creature, move up to 2 squa
 **ID:** creature-blood-courtier
 
 
-**Category:** Undead · **Role:** Predator · **CV:** 43
+**Category:** Undead · **Role:** Predator · **CV:** 47
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Life-drinking bite | Guile | 1 Boon | 4 Life damage. | 6 Life damage. Recover up to 1 HP actually drained. | 8 Life damage. Recover up to 2 HP actually drained. |
+| Life-drinking bite | Guile | 1 Boon | 4 Life damage. | 7 Life damage. Recover up to 1 HP actually drained. | 10 Life damage. Recover up to 2 HP actually drained. |
 
 The incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.
 
@@ -105,7 +105,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** An agile or elusive body warrants attack Banes. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 4/6/8
+**Reference damage:** 4/7/10
 
 **Reference type:** Life
 
@@ -117,7 +117,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=2.404, O=6.596. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=2.404, O=7.894. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [borrowed face](../../monster-abilities/borrowed-face.md), [life drink](../../monster-abilities/life-drink.md), [lifeless body](../../monster-abilities/lifeless-body.md), [Recoil into Shadow](../../monster-abilities/recoil-into-shadow.md).
 

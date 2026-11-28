@@ -1,10 +1,10 @@
-# Lich — Tomb Sage (CV 50)
+# Lich — Tomb Sage (CV 57)
 
 *A preserved undead scholar with ink-blackened bones, ancient robes and books maintained with obsessive care. Centuries of unfinished research have worn away concern for the living.*
 
 **Attributes:** Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +2; Reason +2
 
-**HP:** 36 · **Speed:** 6 · **Size:** 1 (medium) · **Armor DR:** 2\*
+**HP:** 40 · **Speed:** 6 · **Size:** 1 (medium) · **Armor DR:** 2\*
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 0
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Unwritten memory | Reason | 8 + Dazed 2 / 6 + Dazed 1 / 4 |
+| Unwritten memory | Reason | 10 + Dazed 2 / 7 + Dazed 1 / 4 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -95,13 +95,13 @@ Its next attack before the end of this turn imposes 1 additional Bane on player 
 **ID:** creature-tomb-sage
 
 
-**Category:** Undead · **Role:** Arcane villain · **CV:** 50
+**Category:** Undead · **Role:** Arcane villain · **CV:** 57
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Unwritten memory | Knowledge | 1 Boon | 4 mental damage. | 6 mental damage. Dazed 1. | 8 mental damage. Dazed 2. |
+| Unwritten memory | Knowledge | 1 Boon | 4 mental damage. | 7 mental damage. Dazed 1. | 10 mental damage. Dazed 2. |
 
 The incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.
 
@@ -110,7 +110,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** An agile or elusive body warrants attack Banes. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 4/6/8
+**Reference damage:** 4/7/10
 
 **Reference type:** mental
 
@@ -122,7 +122,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=2.404, O=6.596. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=2.404, O=7.894. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [lifeless body](../../monster-abilities/lifeless-body.md), [mind hammer](../../monster-abilities/mind-hammer.md), [Reproach the Caster](../../monster-abilities/reproach-the-caster.md), [spell screen](../../monster-abilities/spell-screen.md), [Study the Opening](../../monster-abilities/watch-the-opening.md).
 

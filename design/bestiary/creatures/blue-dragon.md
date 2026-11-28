@@ -1,10 +1,10 @@
-# Blue Dragon (CV 96)
+# Blue Dragon (CV 116)
 
 *Blue scales rise from a desert dragon's head like polished mineral plates, and sparks dance between its horns.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1
 
-**HP:** 52 · **Speed:** 7; fly 10 · **Size:** 2 (2x2 squares) · **Armor DR:** 2\*
+**HP:** 60 · **Speed:** 7; fly 10 · **Size:** 2 (2x2 squares) · **Armor DR:** 2\*
 
 **Evasion:** None · **Threat:** 2 Banes · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Forked lightning | Agility | 11 + Dazed 2 / 8 + Dazed 1 / 5 |
+| Forked lightning | Agility | 14 + Dazed 2 / 10 + Dazed 1 / 6 |
 | Raking claws | Agility | 8 + Push 3 / 5 + Push 1 / 3 |
 
 | Maneuvers | Effect |
@@ -91,20 +91,20 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-blue-dragon
 
 
-**Category:** Dragon · **Role:** Disabler · **CV:** 96
+**Category:** Dragon · **Role:** Disabler · **CV:** 116
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Forked lightning | Knowledge | 2 Boons | 5 lightning damage. | 8 lightning damage. Dazed 1. | 11 lightning damage. Dazed 2. |
+| Forked lightning | Knowledge | 2 Boons | 6 lightning damage. | 10 lightning damage. Dazed 1. | 14 lightning damage. Dazed 2. |
 | Raking claws | Brawn | 2 Boons | 3 physical damage. | 5 physical damage. Push 1. | 8 physical damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 5/8/11
+**Reference damage:** 6/10/14
 
 **Reference type:** lightning
 
@@ -116,7 +116,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=19.036. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=24.048. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [driving blow](../../monster-abilities/driving-blow.md), [scatter stones](../../monster-abilities/scatter-stones.md), [stunning strike](../../monster-abilities/stunning-strike.md), [Tail Retort](../../monster-abilities/tail-retort.md).
 

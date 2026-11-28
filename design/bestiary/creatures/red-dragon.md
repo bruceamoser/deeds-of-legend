@@ -1,4 +1,4 @@
-# Red Dragon (CV 104)
+# Red Dragon (CV 132)
 
 *An immense red-scaled dragon with a horned head, broad wings and a furnace-bright throat. Intelligent and deeply possessive, it treats territory, tribute and reputation as parts of the same hoard.*
 
@@ -19,8 +19,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
+| Furnace breath | Agility | 14 + Burning 2 / 10 + Burning 1 / 6 |
 | Claw sweep | Agility | 10 + Push each 4 / 7 + Push each 2 / 5 |
-| Furnace breath | Agility | 10 + Burning 2 / 7 + Burning 1 / 5 |
 | Crushing bite | Fortitude | 12 + Bleeding 2 / 8 + Bleeding 1 / 6 |
 
 | Maneuvers | Effect |
@@ -37,14 +37,6 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 ## Details
 
-### Claw sweep
-
-*A great limb scythes across the ground, forcing everyone nearby to move.*
-
-**Target:** Up to two creatures within 2 squares. **Player defense:** Agility. **Damage type:** physical.
-
-**Weak defense:** Push each 4. **Standard defense:** Push each 2.
-
 ### Furnace breath
 
 *Its chest swells and light leaks between its teeth; there is one terrible instant to scatter.*
@@ -54,6 +46,14 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 **Weak defense:** Burning 2. **Standard defense:** Burning 1.
 
 **Limit:** Cannot use this attack on consecutive turns, regardless of result.
+
+### Claw sweep
+
+*A great limb scythes across the ground, forcing everyone nearby to move.*
+
+**Target:** Up to two creatures within 2 squares. **Player defense:** Agility. **Damage type:** physical.
+
+**Weak defense:** Push each 4. **Standard defense:** Push each 2.
 
 ### Crushing bite
 
@@ -102,14 +102,14 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-red-dragon
 
 
-**Category:** Dragon · **Role:** Territorial sovereign · **CV:** 104
+**Category:** Dragon · **Role:** Territorial sovereign · **CV:** 132
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
 | Claw sweep | Brawn | 2 Boons | 5 physical damage. | 7 physical damage. Push each 2. | 10 physical damage. Push each 4. |
-| Furnace breath | Brawn | 2 Boons | 5 fire damage. | 7 fire damage. Burning 1. | 10 fire damage. Burning 2. |
+| Furnace breath | Brawn | 2 Boons | 6 fire damage. | 10 fire damage. Burning 1. | 14 fire damage. Burning 2. |
 | Crushing bite | Brawn | 2 Boons | 6 physical damage. | 8 physical damage; Bleeding 1. | 12 physical damage; Bleeding 2. |
 
 The incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.
@@ -119,9 +119,9 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 5/7/10
+**Reference damage:** 6/10/14
 
-**Reference type:** physical
+**Reference type:** fire
 
 **Expected targets:** 2
 
@@ -131,7 +131,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=2.162, O=15.075. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=2.162, O=24.048. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [breaking roar](../../monster-abilities/breaking-roar.md), [breath](../../monster-abilities/breath.md), [red dragon dig in](../../monster-abilities/red-dragon-dig-in.md), [sweeping attack](../../monster-abilities/sweeping-attack.md), [Tail Retort](../../monster-abilities/tail-retort.md), [wing beat](../../monster-abilities/wing-beat.md).
 

@@ -1,10 +1,10 @@
-# Rime Dragon (CV 59)
+# Rime Dragon (CV 68)
 
 *A long-bodied dragon with pale blue scales, translucent horns and wings like thin sheets of ice. It favors frozen coasts and glaciers where its memories and prey can remain preserved.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +2; Guile +1; Knowledge +1; Reason +2
 
-**HP:** 50 · **Speed:** 7; fly 9; swim 7 · **Size:** 3 (3x3 squares) · **Armor DR:** 2\*
+**HP:** 55 · **Speed:** 7; fly 9; swim 7 · **Size:** 3 (3x3 squares) · **Armor DR:** 2\*
 
 **Evasion:** None · **Threat:** 2 Banes · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Hooking talons | Agility | 9 + Pull 2 / 7 + Pull 1 / 5 |
+| Hooking talons | Agility | 11 + Pull 2 / 8 + Pull 1 / 5 |
 | Winter breath | Agility | 9 + Freezing 2 / 7 + Freezing 1 / 5 |
 | Ice-edged bite | Fortitude | 9 + Freezing 2 / 6 + Freezing 1 / 4 |
 
@@ -101,13 +101,13 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-rime-dragon
 
 
-**Category:** Dragon · **Role:** Winter ambusher · **CV:** 59
+**Category:** Dragon · **Role:** Winter ambusher · **CV:** 68
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Hooking talons | Brawn | 2 Boons | 5 physical damage. | 7 physical damage. Pull 1. | 9 physical damage. Pull 2. |
+| Hooking talons | Brawn | 2 Boons | 5 physical damage. | 8 physical damage. Pull 1. | 11 physical damage. Pull 2. |
 | Winter breath | Brawn | 2 Boons | 5 cold damage. | 7 cold damage. Freezing 1. | 9 cold damage. Freezing 2. |
 | Ice-edged bite | Brawn | 2 Boons | 4 cold damage. | 6 cold damage; Freezing 1. | 9 cold damage; Freezing 2. |
 
@@ -118,7 +118,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 5/7/9
+**Reference damage:** 5/8/11
 
 **Reference type:** physical
 
@@ -130,7 +130,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=7.012. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=3.000, O=8.518. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [breath](../../monster-abilities/breath.md), [drag under](../../monster-abilities/drag-under.md), [rime dragon ice anchor](../../monster-abilities/rime-dragon-ice-anchor.md), [Splintering Rime](../../monster-abilities/splintering-rime.md), [wing beat](../../monster-abilities/wing-beat.md).
 

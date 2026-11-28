@@ -1,10 +1,10 @@
-# Many-headed Marsh Wyrm (CV 62)
+# Many-headed Marsh Wyrm (CV 71)
 
 *A massive marsh reptile with three long necks rising from one low, muscular body. The heads share a single purpose and body, whose wounds knit unless scorched by fire.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -2; Reason +1
 
-**HP:** 48 · **Speed:** 5; swim 7 · **Size:** 3 (3x3 squares) · **Armor DR:** 2
+**HP:** 53 · **Speed:** 5; swim 7 · **Size:** 3 (3x3 squares) · **Armor DR:** 2
 
 **Evasion:** 1 Boon · **Threat:** 1 Bane · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Crossing jaws | Agility | 9/7/5 |
+| Crossing jaws | Agility | 11/8/5 |
 | Anchoring bite | Brawn | 7 + Grappled 2 / 5 + Grappled 1 / 3 |
 
 | Maneuvers | Effect |
@@ -92,13 +92,13 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-many-headed-marsh-wyrm
 
 
-**Category:** Dragon · **Role:** Many-target brute · **CV:** 62
+**Category:** Dragon · **Role:** Many-target brute · **CV:** 71
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Crossing jaws | Brawn | 1 Boon | 5 physical damage. | 7 physical damage. | 9 physical damage. |
+| Crossing jaws | Brawn | 1 Boon | 5 physical damage. | 8 physical damage. | 11 physical damage. |
 | Anchoring bite | Brawn | 1 Boon | 3 physical damage. | 5 physical damage; Grappled 1. | 7 physical damage; Grappled 2. |
 
 The incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.
@@ -108,7 +108,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** A slow or broad exposed body gives the attacker a Boon. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 5/7/9
+**Reference damage:** 5/8/11
 
 **Reference type:** physical
 
@@ -120,7 +120,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 3
 
-Reference I=3.596, O=13.191. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=3.596, O=15.787. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [knit flesh](../../monster-abilities/knit-flesh.md), [sweeping attack](../../monster-abilities/sweeping-attack.md), [Tail Retort](../../monster-abilities/tail-retort.md).
 

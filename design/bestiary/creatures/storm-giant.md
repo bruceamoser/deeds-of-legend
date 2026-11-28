@@ -1,10 +1,10 @@
-# Storm Giant (CV 58)
+# Storm Giant (CV 66)
 
 *A towering sentinel carries a spear whose metal hums before the weather changes.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
-**HP:** 46 · **Speed:** 7; swim 7 · **Size:** 3 (3x3 squares) · **Armor DR:** 2\*
+**HP:** 51 · **Speed:** 7; swim 7 · **Size:** 3 (3x3 squares) · **Armor DR:** 2\*
 
 **Evasion:** None · **Threat:** 2 Banes · **Stability:** 3
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Storm-crowned spear | Fortitude | 12 + Dazed 2 / 8 + Dazed 1 / 5 |
+| Storm-crowned spear | Fortitude | 14 + Dazed 2 / 9 + Dazed 1 / 5 |
 | Thrown stone | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
@@ -87,20 +87,20 @@ After an attack resolves and deals HP damage to this creature, its visible attac
 **ID:** creature-storm-giant
 
 
-**Category:** Giant · **Role:** Disabler · **CV:** 58
+**Category:** Giant · **Role:** Disabler · **CV:** 66
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Storm-crowned spear | Brawn | 2 Boons | 5 lightning damage. | 8 lightning damage. Dazed 1. | 12 lightning damage. Dazed 2. |
+| Storm-crowned spear | Brawn | 2 Boons | 5 lightning damage. | 9 lightning damage. Dazed 1. | 14 lightning damage. Dazed 2. |
 | Thrown stone | Brawn | 2 Boons | 3 physical damage. | 5 physical damage. | 7 physical damage. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 5/8/12
+**Reference damage:** 5/9/14
 
 **Reference type:** lightning
 
@@ -112,7 +112,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=10.044. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=11.550. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [stunning strike](../../monster-abilities/stunning-strike.md), [thunderclap](../../monster-abilities/thunderclap.md), [Thunderous Answer](../../monster-abilities/thunderous-answer.md).
 

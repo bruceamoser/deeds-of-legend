@@ -1,10 +1,10 @@
-# Roc (CV 47)
+# Roc (CV 53)
 
 *A colossal bird darkens a hillside when it banks, carrying whole trees to a nest above the cloud line.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
-**HP:** 48 · **Speed:** 4; fly 12 · **Size:** 3 (3x3 squares) · **Armor DR:** 1
+**HP:** 53 · **Speed:** 4; fly 12 · **Size:** 3 (3x3 squares) · **Armor DR:** 1
 
 **Evasion:** 1 Boon · **Threat:** 2 Banes · **Stability:** 3
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Cliff-sized talons | Agility | 12 + Grappled 2 / 8 + Grappled 1 / 5 |
+| Cliff-sized talons | Agility | 14 + Grappled 2 / 9 + Grappled 1 / 5 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -82,19 +82,19 @@ After a ranged attack resolves and deals HP damage to this creature, fly up to 2
 **ID:** creature-roc
 
 
-**Category:** Beast · **Role:** Holder · **CV:** 47
+**Category:** Beast · **Role:** Holder · **CV:** 53
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Cliff-sized talons | Brawn | 2 Boons | 5 physical damage. | 8 physical damage. Grappled 1. | 12 physical damage. Grappled 2. |
+| Cliff-sized talons | Brawn | 2 Boons | 5 physical damage. | 9 physical damage. Grappled 1. | 14 physical damage. Grappled 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 5/8/12
+**Reference damage:** 5/9/14
 
 **Reference type:** physical
 
@@ -106,7 +106,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=4.596, O=9.044. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=4.596, O=10.550. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [Bank Away](../../monster-abilities/bank-away.md), [seizing limbs](../../monster-abilities/seizing-limbs.md), [Wing Step](../../monster-abilities/wing-step.md).
 

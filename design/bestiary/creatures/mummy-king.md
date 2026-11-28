@@ -1,4 +1,4 @@
-# Mummy King (CV 44)
+# Mummy King (CV 48)
 
 *Gold leaf has worn from the mask of this ancient ruler, but the surviving eye still expects a court to kneel.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Scepter of the last court | Reason | 10 + Frightened 2 of this creature / 7 + Frightened 1 of this creature / 4 |
+| Scepter of the last court | Reason | 12 + Frightened 2 of this creature / 8 + Frightened 1 of this creature / 4 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -91,19 +91,19 @@ After a visible willing ally within 3 squares takes HP damage from an attack, re
 **ID:** creature-mummy-king
 
 
-**Category:** Undead · **Role:** Fear controller · **CV:** 44
+**Category:** Undead · **Role:** Fear controller · **CV:** 48
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Scepter of the last court | Brawn | 2 Boons | 4 Life damage. | 7 Life damage. Frightened 1 of this creature. | 10 Life damage. Frightened 2 of this creature. |
+| Scepter of the last court | Brawn | 2 Boons | 4 Life damage. | 8 Life damage. Frightened 1 of this creature. | 12 Life damage. Frightened 2 of this creature. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 4/8/12
 
 **Reference type:** Life
 
@@ -115,7 +115,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=8.518. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=10.024. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [Clinging Recoil](../../monster-abilities/clinging-recoil.md), [commanding step](../../monster-abilities/commanding-step.md), [dread cry](../../monster-abilities/dread-cry.md), [lifeless body](../../monster-abilities/lifeless-body.md), [Rally at the Blow](../../monster-abilities/rally-at-the-blow.md).
 
