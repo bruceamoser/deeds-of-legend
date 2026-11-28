@@ -24,7 +24,7 @@ This is a spell costing 0 SP, usable once per scene. Turning toward the voice co
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-odd-useful-interruption
 

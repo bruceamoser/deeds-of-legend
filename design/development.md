@@ -10,9 +10,9 @@ Your starting Development Points (DP) are **10 + Guile + Knowledge + Reason**, i
 
 ## Learning your paths
 
-Choose a path in a discipline you study and learn its entries in order. Pay each entry’s DP cost and meet its level requirement. Advanced entries become available at level 3 and mastery at level 7. Apply improvements together unless an entry replaces a previous value. You can study several paths.
+Choose a path in a discipline you study and learn its entries in order. Pay each entry’s DP cost and meet its level requirement. Advanced entries become available at level 25 and mastery at level 65. Apply improvements together unless an entry replaces a previous value. You can study several paths.
 
-In the discipline atlas, circles mark level-1 entries, triangles mark level-3 entries, and diamonds mark level-7 entries. Solid gold shows an entry you know. A gold border around green shows one you can learn now. Follow the lines to see what comes next.
+In the discipline atlas, circles mark level-1 entries, triangles mark level-25 entries, and diamonds mark level-65 entries. Solid gold shows an entry you know. A gold border around green shows one you can learn now. Follow the lines to see what comes next.
 
 Choose a spellbook in a magical discipline you study. Learn its sections in order and add the spells marked with that section number. Keep the spells you learn, and cast each for its printed SP cost. The first spell in each book costs 0 SP. In Spellcraft, Soul Capacity and Mind Capacity increase your maximum SP, Recovery restores spent SP, and Channeling lets you transfer SP.
 
@@ -20,7 +20,7 @@ Every hero can use the basic actions, including melee and ranged attacks, Aid, S
 
 ## Signatures
 
-Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may change a signature selection. Choose a replacement from the same milestone and update any benefits that depend on knowing both signatures. Each earned milestone still supplies one selection; changing it neither spends nor grants DP, repeats an acquisition benefit, nor restores used resources.
 
@@ -52,4 +52,4 @@ The DA awards milestone levels. From level 2 onward, gain **6 + the new level DP
 | 9 | 15 | HP growth; +2 maximum SP |
 | 10 | 16 | HP growth; +2 maximum SP |
 
-Record what you learned and the DP you spent. At level 3 you can learn advanced entries, and at level 7 you can learn masteries. Follow each path’s order and pay the listed costs.
+Record what you learned and the DP you spent. At level 25 you can learn advanced entries, and at level 65 you can learn masteries. Follow each path’s order and pay the listed costs.

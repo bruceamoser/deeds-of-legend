@@ -60,7 +60,7 @@ Every hero can use basic actions such as melee and ranged attacks, Aid, Stabiliz
 
 ## Signatures
 
-Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may change a signature selection. Choose a replacement from the same milestone and update any benefits that depend on knowing both signatures. Each earned milestone still supplies one selection; changing it neither spends nor grants DP, repeats an acquisition benefit, nor restores used resources.
 
@@ -117,13 +117,16 @@ Neither a level gain nor a signature change refreshes spent Grit.
 | New level | DP gained | Other development |
 |---|---:|---|
 | 2 | 8 | HP growth; +2 maximum SP |
-| 3 | 9 | HP growth; +2 maximum SP; advanced branch entries; signature choice; 1 Grit |
+| 3 | 9 | HP growth; +2 maximum SP; 1 Grit |
 | 4 | 10 | HP growth; +2 maximum SP |
 | 5 | 11 | HP growth; +2 maximum SP |
 | 6 | 12 | HP growth; +2 maximum SP |
-| 7 | 13 | HP growth; +2 maximum SP; masteries and master spells; signature choice; 1 Grit |
+| 7 | 13 | HP growth; +2 maximum SP; 1 Grit |
 | 8 | 14 | HP growth; +2 maximum SP |
 | 9 | 15 | HP growth; +2 maximum SP |
 | 10 | 16 | HP growth; +2 maximum SP |
+| 25 | 31 | HP growth; +2 maximum SP; advanced entries and signature choice |
+| 65 | 71 | HP growth; +2 maximum SP; masteries and signature choice |
+| 100 | 106 | HP growth; +2 maximum SP |
 
-Record what you learned and the DP you spent. At level 3 you can learn advanced entries, and at level 7 you can learn masteries. Follow each path’s order and pay the listed costs.
+Record what you learned and the DP you spent. At level 25 you can learn advanced entries, and at level 65 you can learn masteries. Follow each path’s order and pay the listed costs.

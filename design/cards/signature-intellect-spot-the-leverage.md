@@ -24,7 +24,7 @@ Use this on a given target once per scene. The DA describes observable defenses 
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-intellect-spot-the-leverage
 

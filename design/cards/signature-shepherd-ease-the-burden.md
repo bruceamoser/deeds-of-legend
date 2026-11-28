@@ -24,7 +24,7 @@ An unused Boon expires at the start of your next turn. This reassuring voice is 
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-shepherd-ease-the-burden
 

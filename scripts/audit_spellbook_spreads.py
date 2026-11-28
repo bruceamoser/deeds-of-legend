@@ -50,5 +50,5 @@ for spell in masteries:
     pair=[r['page'] for r in records if r['book']==spell['book']]
     hits=[i for i,p in enumerate(npages,1) if norm(spell['effect']) in p]
     assert len(hits)==1 and hits[0] in pair,(spell['id'],'mastery must appear in its book spread')
-    assert spell['section']=='VII' and spell['dp']==5 and spell['level']==7,spell['id']
+    assert spell['section']=='VII' and spell['dp']==5 and spell['level']==65,spell['id']
 print('PASS: 29 single-spell masteries, each on its own book spread.')

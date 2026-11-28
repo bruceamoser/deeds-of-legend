@@ -22,9 +22,9 @@ Light, medium, and heavy armor grant physical resistance 1, 2, and 3 while worn.
 |---|---|---:|---:|
 | [Light Armor I](../../disciplines/armor.md#harness) | Study Armor | 1 | Light: 1 |
 | Light Armor III | Light Armor I and II | 2 | Medium: 2 |
-| Heavy Armor I | Light Armor III; level 3 | 3 | Heavy: 3 |
+| Heavy Armor I | Light Armor III; level 25 | 3 | Heavy: 3 |
 
-The Harness path develops armor training in order. Light Armor II costs 2 DP and improves your footing before Light Armor III teaches medium armor. Heavy armor begins at level 3. Each later training includes the armor categories you already know. Use the highest applicable resistance. Attacks deal at least 1 damage after resistance if any damaging component survives immunity.
+The Harness path develops armor training in order. Light Armor II costs 2 DP and improves your footing before Light Armor III teaches medium armor. Heavy armor begins at level 25. Each later training includes the armor categories you already know. Use the highest applicable resistance. Attacks deal at least 1 damage after resistance if any damaging component survives immunity.
 
 ## Weapon training
 

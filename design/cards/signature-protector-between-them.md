@@ -22,7 +22,7 @@ You and the ally swap squares. You become the target of the attack and resolve i
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-protector-between-them
 

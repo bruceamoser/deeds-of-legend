@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'design/signature-development.json').read_text())
 assert data['schemaVersion'] == 2, 'Independent signatures require schema 2'
-assert data['choiceLevels'] == [1, 3, 7]
+assert data['choiceLevels'] == [1, 25, 65]
 records = data['signatures']
 assert len(records) == 90
 assert len({r['id'] for r in records}) == 90

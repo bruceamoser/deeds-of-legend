@@ -24,7 +24,7 @@ Enter a rage until the end of the scene. While raging, you gain 1 Boon to attack
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-unbalanced-wild-approach
 

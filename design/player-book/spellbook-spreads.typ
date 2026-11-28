@@ -18,7 +18,7 @@
  #grid(columns:(1fr,auto),gutter:6pt,text(weight:"bold",action-parts.first()),text(weight:"bold",e.sp+" SP"))
  #if action-parts.len() > 1 { v(3pt); text(size:8.8pt, action-parts.slice(1).join(" · ")) }
  #v(3pt)
- #text(size:8.8pt)[*Section #e.section* · #if e.section == "VII" {[Level 7]} else if ("IV","V","VI").contains(e.section) {[Level 3]} else {[Level 1]} · #if e.attribute == "None" { [Automatic] } else {e.attribute}]
+ #text(size:8.8pt)[*Section #e.section* · #if e.section == "VII" {[Level 65]} else if ("IV","V","VI").contains(e.section) {[Level 25]} else {[Level 1]} · #if e.attribute == "None" { [Automatic] } else {e.attribute}]
  #linebreak()
  #text(size:8.8pt)[*Target / range:* #e.target]
  #linebreak()

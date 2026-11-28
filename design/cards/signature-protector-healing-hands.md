@@ -24,7 +24,7 @@ Restore 3/5/7 HP on Weak/Standard/Strong. Apply the recipient’s Life resistanc
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-protector-healing-hands
 

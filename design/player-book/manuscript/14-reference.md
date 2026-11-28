@@ -56,7 +56,7 @@ Banes cancel before applying their net cap.
 
 **Bulk.** An item's inventory load. Capacity and carried Bulk determine encumbrance.
 
-**Class.** Your hero’s training at level 1. Your class offers starting disciplines and signature choices at levels 1, 3 and 7.
+**Class.** Your hero’s training at level 1. Your class offers starting disciplines and signature choices at levels 1, 25 and 65.
 
 **Complication.** An additional problem that does not erase progress already earned.
 

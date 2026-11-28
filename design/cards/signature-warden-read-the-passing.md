@@ -26,7 +26,7 @@ This is a spell costing 0 SP. Animals retain their motives and agency. A compani
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-warden-read-the-passing
 

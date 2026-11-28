@@ -24,7 +24,7 @@ This is a spell; use its printed 1 SP cost and ordinary casting rules.
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-shepherd-gentle-return
 

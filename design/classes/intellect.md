@@ -24,7 +24,7 @@ Pay the listed price to begin studying another discipline. Then follow the costs
 
 ## Signature development
 
-Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may switch signatures under the ordinary retraining rules. Choose a replacement from your class’s options for the same milestone, then apply any interactions between the signatures you know.
 
@@ -35,13 +35,13 @@ You may switch signatures under the ordinary retraining rules. Choose a replacem
 - [Make It Last](../cards/signature-intellect-make-it-last.md)
 - [Angle of Attack](../cards/signature-intellect-prepared-explanation.md)
 
-## Level 3 choices
+## Level 25 choices
 
 - [Diagnose the Failure](../cards/signature-intellect-diagnose-the-failure.md)
 - [Twofold Making](../cards/signature-intellect-twofold-making.md)
 - [Predict the Motion](../cards/signature-intellect-predict-the-motion.md)
 
-## Level 7 choices
+## Level 65 choices
 
 - [Test the Hypothesis](../cards/signature-intellect-test-the-hypothesis.md)
 - [Masterwork Bond](../cards/signature-intellect-masterwork-bond.md)

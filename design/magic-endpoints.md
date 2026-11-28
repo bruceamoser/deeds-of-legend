@@ -1,6 +1,6 @@
 # Magical endpoint references
 
-Each named section IV requires the preceding three learned sections and character level 3, and teaches spells 7–8. Continue in order: section V teaches A1 for 4 DP, section VI teaches A2 for 4 DP, and section VII teaches the mastery spell A3 for 5 DP at level 7.
+Each named section IV requires the preceding three learned sections and character level 25, and teaches spells 7–8. Continue in order: section V teaches A1 for 4 DP, section VI teaches A2 for 4 DP, and section VII teaches the mastery spell A3 for 5 DP at level 65.
 
 
 

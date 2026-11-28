@@ -24,7 +24,7 @@ Movement used in the approach spends your remaining movement for the turn, rathe
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-unbalanced-shoulder-through
 

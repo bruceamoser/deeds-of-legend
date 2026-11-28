@@ -16,13 +16,13 @@ Once per scene, choose two distinct legal targets. Resolve the spell separately 
 
 ---
 
-**Tier / minimum level:** 7 · **DP:** Class choice · **Requirements to learn:** Class Arcanist; minimum level 7
+**Tier / minimum level:** 65 · **DP:** Class choice · **Requirements to learn:** Class Arcanist; minimum level 65
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-arcanist-choose-the-edge
 

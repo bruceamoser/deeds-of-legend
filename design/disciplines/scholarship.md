@@ -18,19 +18,19 @@ DP: 2 | Level: 1
 Read the Evidence takes 5 minutes per scene-search attempt; recalling a fact takes a Main Action.
 
 ### Reconstruct the Scene I
-DP: 3 | Level: 3
+DP: 3 | Level: 25
 Main Action · Reason to compare up to three accessible clues, or 10 minutes to reconstruct a larger scene you can examine. Add 1/2/3 progress toward the order of up to three related events. On completion the DA states supported conclusions and gaps; this reveals no unseen thoughts.
 
 ### Reconstruct the Scene II
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Reconstruct the Scene adds 1/3/4 progress.
 
 ### Reconstruct the Scene III
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Reconstruct the Scene may connect up to five related events, with 1 Boon when at least two independent sources corroborate the sequence.
 
 ### The Truth before the Council
-DP: 5 | Level: 7
+DP: 5 | Level: 65
 Main Action · 10 minutes · Reason. Present your findings and their supporting evidence to up to four decision-makers who understand you. Use testimony, records, exhibits or an explanation of what you found. Roll once; add 3/5/7 progress to each relevant acceptance objective. On completion a listener acknowledges the supported facts and grants the attainable concession established with the DA. Unsupported claims and inaccessible facts remain unproven.
 
 ## Planning
@@ -48,19 +48,19 @@ DP: 2 | Level: 1
 Survey the Ground also reveals one feasible fallback route when its objective completes, if one exists.
 
 ### Prepared Retreat I
-DP: 3 | Level: 3
+DP: 3 | Level: 25
 Maneuver. Once per scene, direct up to three willing allies within 6 squares along a visible or familiar fallback route. Each immediately moves 2 squares without movement reactions. They must perceive your instructions; changed or blocked routes provide no passage. No roll.
 
 ### Prepared Retreat II
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Prepared Retreat may direct four allies and lets each move 3 squares.
 
 ### Prepared Retreat III
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 You can also spend a Maneuver to point out an opening against a visible enemy to up to three allies within 6 squares. Each ally who perceives your cue gains 1 Boon on its next attack against that enemy before your next turn ends. Once per creature per scene. This grants no extra attacks or targets.
 
 ### Name the Decisive Weakness
-DP: 5 | Level: 7
+DP: 5 | Level: 65
 Maneuver. Once per creature per scene, describe an opening in a visible enemy’s stance, construction or tactics. Up to four allies within 6 squares who perceive your explanation gain 2 Boons on their next attack against it before your next turn ends; each such attack ignores 1 point of one matching resistance. Immunity remains. Use this benefit in place of Prepared Retreat’s attack Boon for that creature.
 
 ## Disputation
@@ -78,19 +78,19 @@ DP: 2 | Level: 1
 Counterexample may aid two listeners assessing the same claim, before their rolls. Reaction: before an ally within 6 squares rolls defense against an attack you can perceive, point out the danger. If the ally understands you, give that defense 1 Boon. Once per attacker per scene.
 
 ### Correct the Record I
-DP: 3 | Level: 3
+DP: 3 | Level: 25
 Reaction · Knowledge. When a listener within 6 squares is about to act on a factual error, explain what it has missed before it acts. Add 1/2/3 progress to the DA’s objective for accepting your correction. On completion the listener understands the error and decides how to act. Once per claim per conversation. The listener must be able to understand you.
 
 ### Correct the Record II
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Correct the Record adds 1/3/4 progress.
 
 ### Correct the Record III
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Correct the Record may address up to three listeners with separate acceptance objectives, using one roll.
 
 ### Proof against Panic
-DP: 5 | Level: 7
+DP: 5 | Level: 65
 Reaction · Knowledge. When a group within 6 squares is about to act on an alarming claim or misunderstanding, offer a credible correction it can understand before it acts. Roll once; add 3/5/7 progress to up to four listeners’ separate correction objectives. A listener whose objective completes also reduces Frightened arising from that mistaken belief by 2. Once per distinct claim per scene; true danger, magical compulsion and player decisions are unaffected.
 
 ## Languages
@@ -108,17 +108,17 @@ DP: 2 | Level: 1
 Patient Translation takes 5 minutes per attempt.
 
 ### Bridge of Words I
-DP: 3 | Level: 3
+DP: 3 | Level: 25
 Main Action · 10 minutes with a willing speaker and usable shared signs or reference text. Establish simple communication about directions, quantities and immediate needs for this conversation, without a roll. Abstract bargains and hidden meanings still require translation.
 
 ### Bridge of Words II
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Bridge of Words takes 5 minutes and can include up to three willing speakers who share the unfamiliar language.
 
 ### Bridge of Words III
-DP: 4 | Level: 3
+DP: 4 | Level: 25
 Once Bridge of Words is established, gain 1 Boon on translation rolls using notes or examples gathered from that conversation.
 
 ### The Lost Lexicon
-DP: 5 | Level: 7
+DP: 5 | Level: 65
 Main Action · 1 hour · Knowledge, with at least three substantial texts or a text and a willing fluent speaker. Add 3/5/7 progress toward reconstructing an unfamiliar nonmagical writing system. On completion create a working glossary that serves as a reference for Patient Translation for anyone who can read your notes. Missing vocabulary, ciphers and magical meanings remain separate questions; the glossary does not grant fluent speech.

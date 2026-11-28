@@ -18,13 +18,13 @@ When a single-target attack against an ally within 3 squares would bring them to
 
 ---
 
-**Tier / minimum level:** 3 · **DP:** Class choice · **Requirements to learn:** Class Protector; minimum level 3
+**Tier / minimum level:** 25 · **DP:** Class choice · **Requirements to learn:** Class Protector; minimum level 25
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-protector-shelter-the-fallen
 

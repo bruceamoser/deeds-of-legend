@@ -18,13 +18,13 @@ Use once per scene. Roll using the least favorable applicable Boons/Banes. Apply
 
 ---
 
-**Tier / minimum level:** 3 · **DP:** Class choice · **Requirements to learn:** Class Leader; minimum level 3
+**Tier / minimum level:** 25 · **DP:** Class choice · **Requirements to learn:** Class Leader; minimum level 25
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 3 and 7.
+**Limits:** One signature choice at each of levels 1, 25 and 65.
 
 **ID:** signature-leader-hold-your-nerve
 
