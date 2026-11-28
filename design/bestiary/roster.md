@@ -1,6 +1,6 @@
 # Creature roster
 
-192 creature entries in 15 categories. CV remains an authoring estimate.
+194 creature entries in 15 categories. CV remains an authoring estimate.
 Use the [family finder](families.md) for classic names and related variants, or the
 [family survey](family-survey.md) for the Pathfinder coverage comparison.
 
@@ -39,6 +39,8 @@ Use the [family finder](families.md) for classic names and related variants, or 
 | [Raven](creatures/raven.md) | Scout | 4 | 4 | Animal 1 |
 | [Reef Hunter](creatures/reef-hunter.md) | Aquatic hunter | 22 | 17 | Animal 3 |
 | [Trail Hound](creatures/trail-hound.md) | Tracker | 8 | 5 | Animal 1 |
+| [Blink Hound](creatures/blink-hound.md) | Skirmisher | 11 | 9 | — |
+| [Frost Hound](creatures/frost-hound.md) | Controller | 15 | 16 | — |
 | [Warhorse](creatures/warhorse.md) | Displacer | 18 | 14 | Animal 1 |
 | [Wild Boar](creatures/wild-boar.md) | Charger | 12 | 9 | Animal 1 |
 | [Wolf](creatures/wolf.md) | Pack hunter | 10 | 9 | Animal 1 |

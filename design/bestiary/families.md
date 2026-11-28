@@ -138,3 +138,7 @@ the ordinary ghoul entry; Ghast is its new, more oppressive cousin.
 
 The [coverage survey](family-survey.md) records what this expansion covers and
 what is deliberately deferred. [Full roster with CV](roster.md).
+
+## Hounds
+
+[Trail Hound](creatures/trail-hound.md), [Frost Hound](creatures/frost-hound.md), [Blink Hound](creatures/blink-hound.md), [Hell Hound](creatures/hell-hound.md).
