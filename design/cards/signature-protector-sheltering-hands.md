@@ -22,13 +22,13 @@ If you also know Restoring Hands, apply its condition reduction of 1/1/2 on Weak
 
 ---
 
-**Tier / minimum level:** 65 · **DP:** Class choice · **Requirements to learn:** Class Protector; minimum level 65
+**Tier / minimum level:** 7 · **DP:** Class choice · **Requirements to learn:** Class Protector; minimum level 7
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-protector-sheltering-hands
 

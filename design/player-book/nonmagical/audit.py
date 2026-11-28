@@ -20,7 +20,7 @@ for d in data:
   for i,e in enumerate(path['entries']):
    assert all(r in all_ids for r in e['requires']),(e['id'],'dangling prerequisite')
    assert e['requires']==([path['id']+':'+str(i)] if i else [d['id']]),e['id']
-   assert e['level']==[1,1,1,25,25,25,65][i],e['id']
+   assert e['level']==[1,1,1,3,3,3,7][i],e['id']
    assert e['dp']==[1,2,2,3,4,4,5][i],e['id']
    hits=[page for page,text in enumerate(raw) if compact(e['name']) in compact(text) and compact(e['effect']) in compact(text)]
    assert len(hits)==1,(e['id'],'missing, duplicated, divided or changed entry')

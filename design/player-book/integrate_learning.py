@@ -63,7 +63,7 @@ for d in ['Elements','Life','Mentalism','Divination','Invocation','Force','Wards
  for book in [b for b in books if b['Discipline']==d]:
   magic+='#spell-spread(spellbooks.find(b=>b.ID=='+q(book['ID'])+'))\n'
 # Mastery is the seventh section, printed with its own book on the facing spread.
-masteries=[dict(e,book=b['ID'],dp=5,level=65) for b in books for e in b['spells'] if e['section']=='VII']
+masteries=[dict(e,book=b['ID'],dp=5,level=7) for b in books for e in b['spells'] if e['section']=='VII']
 assert len(masteries)==29
 (G/'spell-masteries.json').write_text(json.dumps(masteries,ensure_ascii=False))
 s=s+magic

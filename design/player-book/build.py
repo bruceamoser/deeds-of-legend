@@ -287,7 +287,7 @@ def class_page(p):
  introduction=raw.split('\n',1)[1].split('\n## Rules\n',1)[0].strip()
  attrs,hp,stat,coins,starting=class_values(raw)
  prices=re.search(r'\*\*Learning costs:\*\* (.+)',raw).group(1)
- core='**Attributes ≥ 0:** '+attrs+'. **HP:** '+hp+'. **Casting:** '+stat+'. **Starting SP:** 2 × max(0, '+stat+'). **Coins:** '+coins+'.\n\n**Starting discipline:** '+starting+'\n\n**Additional discipline costs:** '+prices+'\n\nChoose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.\n'
+ core='**Attributes ≥ 0:** '+attrs+'. **HP:** '+hp+'. **Casting:** '+stat+'. **Starting SP:** 2 × max(0, '+stat+'). **Coins:** '+coins+'.\n\n**Starting discipline:** '+starting+'\n\n**Additional discipline costs:** '+prices+'\n\nChoose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.\n'
  prose='#block(below:9pt)[#set text(size:11pt)\n#set par(leading:.36em,spacing:.8em)\n'+render(introduction,p)+']\n'
  choices=s[s.index('## Level 1 choices'):]
  choices=choices.split('## Signature identity in play')[0].split('## Signature identity')[0].split('## The character at the table')[0]
@@ -374,7 +374,7 @@ for typ,title in [('culture','Cultures'),('background','Backgrounds')]:
  entries += [doc(p,typ,wide=True) for p in sorted((DESIGN/'origins').glob(typ+'-*.md'),key=name)]
  parts.append(flow(entries)+'#tail-art('+q(typ+'s')+')\n')
 parts.append(section('4','Classes'))
-parts.append('#grid(columns:(1fr,1fr),gutter:18pt,[Choose one class. Begin studying one discipline from its starting list and choose one signature from your class at levels 1, 25 and 65. You can also study other disciplines with DP.\n\nMeet both attribute minimums before choosing your class. A minimum of zero leaves room for an unconventional hero who succeeds through other strengths. Odd has no minimums. Your class sets the 1, 2 or 3 DP cost of studying an additional discipline.], [\n')
+parts.append('#grid(columns:(1fr,1fr),gutter:18pt,[Choose one class. Begin studying one discipline from its starting list and choose one signature from your class at levels 1, 3 and 7. You can also study other disciplines with DP.\n\nMeet both attribute minimums before choosing your class. A minimum of zero leaves room for an unconventional hero who succeeds through other strengths. Odd has no minimums. Your class sets the 1, 2 or 3 DP cost of studying an additional discipline.], [\n')
 class_rows=[]
 for cp in sorted((DESIGN/'classes').glob('*.md'),key=name):
  ct=cp.read_text();attrs,hp,stat,coins,starting=class_values(ct)
@@ -432,7 +432,7 @@ for p in sorted((DESIGN/'characters').glob('*.md'),key=name):
  if p.name!='README.md':parts.append(doc(p,'character',wide=True,break_before=True))
 parts.append(manuscript('14-reference.md','14','Table References'))
 parts.append('#include "../sheets.typ"\n')
-for tier,title in [('Universal','Basic action index'),('1','Level 1 signature index'),('25','Level 25 signature index'),('65','Level 65 signature index')]:
+for tier,title in [('Universal','Basic action index'),('1','Level 1 signature index'),('3','Level 3 signature index'),('7','Level 7 signature index')]:
  parts.append('#pagebreak(weak:true)\n#heading(level:2,'+q(title)+')\n')
  entries=[]
  for c in sorted((c for c in card_records if c['tier']==tier and (tier=='Universal' or c['type']=='Signature')),key=lambda x:x['name'].casefold()):

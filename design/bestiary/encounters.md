@@ -1,6 +1,6 @@
 # Provisional CV and encounter preparation
 
-See [levels 1–100 calibration](scaling-949.md) for the next tuning pass.
+See [Deeds of Legend calibration](scaling-949.md) for the next tuning pass.
 
 **These numbers are authoring estimates, not calibrated encounter ratings.** No new
 combat simulation was run for this catalog. The point is to make the roster sortable
@@ -74,7 +74,7 @@ For a first testing grid, **propose B(L) = 32 + 8 × L** for four same-level her
 This is an initial hypothesis, not a conclusion that eight CV per level matches
 purchased advancement. Fixed attributes, level-based HP growth, and freely chosen cards make builds
 matter. Change this entire row if playtests disagree; do not distort creatures
-merely to preserve the row. Level-25 and level-65 signature access may cause step changes.
+merely to preserve the row. Level-3 and level-7 signature access may cause step changes.
 
 **Same level:** `budget = B(L) × party size / 4 × difficulty`.
 **Mixed levels:** `budget = sum(B(each hero level) / 4) × difficulty`.

@@ -22,7 +22,7 @@ You and the ally gain 1 Boon to defense rolls while remaining adjacent, until th
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-leader-stand-together
 

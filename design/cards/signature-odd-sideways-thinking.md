@@ -28,7 +28,7 @@ This is a consensual spirit invitation and a spell costing 0 SP. You retain cont
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-odd-sideways-thinking
 

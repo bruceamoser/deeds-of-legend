@@ -18,13 +18,13 @@ Use twice per scene. If you also know Reckless Charge, its uses count against th
 
 ---
 
-**Tier / minimum level:** 25 · **DP:** Class choice · **Requirements to learn:** Class Blade; minimum level 25
+**Tier / minimum level:** 3 · **DP:** Class choice · **Requirements to learn:** Class Blade; minimum level 3
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-blade-press-on
 

@@ -22,7 +22,7 @@ Study the foe. Until the start of your next turn, your next weapon attack agains
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-intellect-prepared-explanation
 

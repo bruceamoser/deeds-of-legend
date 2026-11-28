@@ -46,14 +46,17 @@ def main():
     parser.add_argument('--hero-physical-dr', required=True, type=int)
     parser.add_argument('--hero-hp-growth', required=True, type=int)
     parser.add_argument('--hero-fortitude', required=True, type=int)
-    parser.add_argument('--level', required=True, type=int, choices=range(1, 101),
-                        metavar='1–100')
+    parser.add_argument('--level-one-sp', type=int, required=True,
+                        help='Level 1 maximum SP, including known bonuses.')
+    parser.add_argument('--level', required=True, type=int, choices=range(1, 11),
+                        metavar='1–10')
     args = parser.parse_args()
     if min(args.hero_attack) < 1 or args.hero_hp_growth < 1:
         parser.error('Attack damage and HP growth must be positive.')
     hero_hp = 10 + args.level * args.hero_hp_growth + args.hero_fortitude
+    hero_sp = args.level_one_sp + 2 * (args.level - 1)
     writer = csv.writer(sys.stdout)
-    writer.writerow(['creature', 'level', 'hero_hp', 'creature_hp', 'cv',
+    writer.writerow(['creature', 'level', 'hero_hp', 'hero_max_sp', 'creature_hp', 'cv',
                      'physical_attacks_equivalent', 'primary_damage_per_target',
                      'hero_hp_percent_per_primary_hit'])
     for file in sorted(Path(__file__).with_name('creatures').glob('*.md')):
@@ -66,7 +69,7 @@ def main():
         physical = field(card, 'Reference type') == 'physical'
         outgoing = damage(outcomes(args.defense_attribute, banes(card, 'Threat')),
                           primary[::-1], args.hero_physical_dr if physical else 0)
-        writer.writerow([file.stem, args.level, hero_hp, hp, field(card, 'CV'),
+        writer.writerow([file.stem, args.level, hero_hp, hero_sp, hp, field(card, 'CV'),
                          f'{hp / incoming:.2f}', f'{outgoing:.2f}',
                          f'{100 * outgoing / hero_hp:.2f}'])
 

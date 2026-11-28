@@ -24,7 +24,7 @@ Make one Brawn roll using the least favorable net Boons/Banes among the targets.
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-blade-pressure-point
 

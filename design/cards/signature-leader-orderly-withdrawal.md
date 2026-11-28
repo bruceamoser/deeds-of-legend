@@ -18,13 +18,13 @@ Attack with Guile: deal 2/4/6 physical damage on Weak/Standard/Strong. On Standa
 
 ---
 
-**Tier / minimum level:** 25 · **DP:** Class choice · **Requirements to learn:** Class Leader; minimum level 25
+**Tier / minimum level:** 3 · **DP:** Class choice · **Requirements to learn:** Class Leader; minimum level 3
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-leader-orderly-withdrawal
 

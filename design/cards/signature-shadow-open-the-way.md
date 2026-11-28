@@ -16,13 +16,13 @@ When your roll makes progress on a lock, trap or barrier, you may make that work
 
 ---
 
-**Tier / minimum level:** 25 · **DP:** Class choice · **Requirements to learn:** Class Shadow; minimum level 25
+**Tier / minimum level:** 3 · **DP:** Class choice · **Requirements to learn:** Class Shadow; minimum level 3
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-shadow-open-the-way
 

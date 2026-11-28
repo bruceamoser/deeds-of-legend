@@ -20,7 +20,7 @@ for ident in ORDER:
    path['entries'].append({'id':eid,'name':name,'dp':int(m[1]),'level':int(m[2]),'effect':effect.strip(),'requires':[path['id']+':'+str(i)] if i else [ident]})
   assert len(path['entries'])==7,(ident,title)
   assert [e['dp'] for e in path['entries']]==[1,2,2,3,4,4,5]
-  assert [e['level'] for e in path['entries']]==[1,1,1,25,25,25,65]
+  assert [e['level'] for e in path['entries']]==[1,1,1,3,3,3,7]
   base=path['entries'][0]['name'].removesuffix(' I')
   assert [e['name'] for e in path['entries'][:3]]==[base+' '+n for n in ['I','II','III']]
   d['paths'].append(path)

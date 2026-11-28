@@ -4,11 +4,11 @@ These conventions apply to the current catalog.
 
 ## Learn, declare, resolve
 
-Each nonmagical path teaches an ability I, then II and III improve that same ability. Those effects add together unless a new total replaces an earlier total. The fourth entry, at level 25, teaches a distinct ability; the next two improve it. The seventh entry is a level-65 mastery. Sequential prices are 1/2/2/3/4/4/5 DP. North develops a Main Action, west a Maneuver, east a Reaction, and south a distinctive capability. Reactions may be used outside combat. Every hero can make basic melee and ranged attacks. Arms and Marksmanship develop those fighting skills further.
+Each nonmagical path teaches an ability I, then II and III improve that same ability. Those effects add together unless a new total replaces an earlier total. The fourth entry, at level 3, teaches a distinct ability; the next two improve it. The seventh entry is a level-7 mastery. Sequential prices are 1/2/2/3/4/4/5 DP. North develops a Main Action, west a Maneuver, east a Reaction, and south a distinctive capability. Reactions may be used outside combat. Every hero can make basic melee and ranged attacks. Arms and Marksmanship develop those fighting skills further.
 
 A magical discipline opens four spellbooks. Each book follows seven sequential sections for 1/2/2/3/4/4/5 DP, with gates 1/1/1/3/3/3/7. Sections I–IV each teach two spells; V, VI and VII each teach one spell. The seventh section is mastery. Spell 1 costs 0 SP to cast. Spellcraft provides Soul Capacity, Mind Capacity and Recovery training alongside the Channeling book. Capacity increases add to one shared SP pool.
 
-Masteries follow their own path’s level-25 studies. Both martial and magical paths culminate in one level-65 mastery.
+Masteries follow their own path’s level-3 studies. Both martial and magical paths culminate in one level-7 mastery.
 
 Choose class signatures at their milestones without spending DP.
 
@@ -109,7 +109,7 @@ of handling it, then specify its actual additive effects and use requirements.
 
 ## Development breadth
 
-Each discipline has four sequential paths. The first three learned entries build one ability; the endpoint adds a new capability at level 25. Combined abilities require every exact endpoint, level 65 and 3/4/5 DP for two/three/four disciplines. Class signatures keep class-and-level requirements. See [learning](rules/learning.md).
+Each discipline has four sequential paths. The first three learned entries build one ability; the endpoint adds a new capability at level 3. Combined abilities require every exact endpoint, level 7 and 3/4/5 DP for two/three/four disciplines. Class signatures keep class-and-level requirements. See [learning](rules/learning.md).
 
 ## Concrete language review
 
@@ -201,7 +201,7 @@ action efficiency, reliability, scope, positioning or a distinctive permission.
 A vivid name alone does not establish that advantage. Compare the whole procedure,
 including costs, targets and limits, rather than only damage.
 
-Each milestone at levels 1, 25 and 65 offers one independent signature choice without spending DP. Write its complete action, target, costs and effects on its own card. A signature may add a short benefit when the hero also knows another named signature. Such an interaction does not grant that other signature or make it a prerequisite; refer to its name instead of repeating its rules.
+Each milestone at levels 1, 3 and 7 offers one independent signature choice without spending DP. Write its complete action, target, costs and effects on its own card. A signature may add a short benefit when the hero also knows another named signature. Such an interaction does not grant that other signature or make it a prerequisite; refer to its name instead of repeating its rules.
 
 Signature records retain Type: Signature
 and use Tags for their functional roles; action cost remains a separate field.
@@ -222,6 +222,6 @@ not reduced by Stability. Any exception must be explicit on the card.
 
 ## Approved playtest catalog, November 16, 2026
 
-The earlier independent Adept and Master catalog has been replaced by seven-step discipline paths with level-65 masteries. Class signatures are milestone choices, not additional DP purchases.
+The earlier independent Adept and Master catalog has been replaced by seven-step discipline paths with level-7 masteries. Class signatures are milestone choices, not additional DP purchases.
 Ability entries omit empty Duration, Equipment and Limits fields; any specific
 expiry, equipment or use limit remains in the rules or its printed field.

@@ -24,7 +24,7 @@ Choose a patron or supernatural compact with the DA when learning this signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-odd-the-bargain
 

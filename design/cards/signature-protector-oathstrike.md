@@ -24,7 +24,7 @@ Once on your turn, declare Oathstrike and pay 1 SP before a melee weapon attack 
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-protector-oathstrike
 

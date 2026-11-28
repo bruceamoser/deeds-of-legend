@@ -1,16 +1,9 @@
-# Bestiary calibration for levels 1–100
+# Deeds of Legend bestiary calibration
 
-## Advancement milestones
-
-Advanced discipline entries, advanced spellbook sections, and the second class
-signature open at level 25. Masteries, final spellbook sections, and the third
-class signature open at level 65. Entry order and costs still apply. Grit awards
-are a separate recovery decision.
-
-Benchmark parties at levels 1, 10, 24, 25, 50, 64, 65, 80, and 100.
-Use the adjacent levels to isolate what the new abilities change. Assign each
-creature an intended range and encounter role. A creature's range helps the DA
-choose an encounter and puts no restriction on when it can appear.
+Benchmark four-hero parties at levels 1, 3, 7, and 10. Compare hero HP, SP,
+and available abilities at each level. Levels 3 and 7 remain the existing
+advancement milestones. Compare healing available and spent, including SP
+spent on healing versus offensive or utility spells.
 
 ## Creature HP, actions, and CV
 
@@ -36,11 +29,10 @@ choose an encounter and puts no restriction on when it can appear.
   rates across encounters. Track results with and without a healer.
 
 A hero with 4 combined ancestry and class HP and Fortitude +1 has 15 HP at
-level 1, 111 at level 25, 271 at level 65, and 411 at level 100, before explicit
-benefits. An enemy dealing 5 HP per turn threatens one third of that hero's
-starting HP in one turn. At level 100, the same attack takes about 1% of maximum HP.
-Increasing enemy HP can preserve its time on the field as party damage rises.
-Look at damage, usable actions, and target access to establish pressure.
+level 1, 23 at level 3, 39 at level 7, and 51 at level 10, before explicit
+benefits. The hero also gains 2 maximum SP each level after 1. Size creature
+damage against hero HP, then account for how the party uses its growing SP
+reserve across the adventuring day.
 
 ## Descriptors and creature families
 
@@ -107,20 +99,20 @@ profiles. This example isolates hero HP growth by using the same reference
 attack and defenses at every level.
 
 ```sh
-python3 design/bestiary/calibrate.py --level 100 --hero-hp-growth 4 \
-  --hero-fortitude 1 --hero-physical-dr 1 --attack-attribute 1 \
+python3 design/bestiary/calibrate.py --level 10 --hero-hp-growth 4 \
+  --hero-fortitude 1 --level-one-sp 6 --hero-physical-dr 1 --attack-attribute 1 \
   --defense-attribute 1 --hero-attack 3 5 7
 ```
 
-| Profile | HP | Seed CV | Equivalent reference attacks to defeat | Level 1 HP per primary hit | Level 100 HP per primary hit |
+| Profile | HP | Seed CV | Equivalent reference attacks to defeat | Level 1 HP per primary hit | Level 10 HP per primary hit |
 |---|---:|---:|---:|---:|---:|
-| Trail Hound | 8 | 5 | 1.60 | 8.83% | 0.32% |
-| Blink Hound | 11 | 9 | 2.20 | 14.41% | 0.53% |
-| Frost Hound | 15 | 16 | 3.00 | 33.33% | 1.22% |
-| Goblin Scrapper | 8 | 8 | 1.82 | 14.41% | 0.53% |
-| Shield Soldier | 16 | 17 | 5.33 | 21.08% | 0.77% |
-| Bridge Troll | 26 | 24 | 6.50 | 30.64% | 1.12% |
-| Red Dragon | 56 | 104 | 25.90 | 50.25% | 1.83% |
+| Trail Hound | 8 | 5 | 1.60 | 8.83% | 2.60% |
+| Blink Hound | 11 | 9 | 2.20 | 14.41% | 4.24% |
+| Frost Hound | 15 | 16 | 3.00 | 33.33% | 9.80% |
+| Goblin Scrapper | 8 | 8 | 1.82 | 14.41% | 4.24% |
+| Shield Soldier | 16 | 17 | 5.33 | 21.08% | 6.20% |
+| Bridge Troll | 26 | 24 | 6.50 | 30.64% | 9.01% |
+| Red Dragon | 56 | 104 | 25.90 | 50.25% | 14.78% |
 
 The comparison uses the creature's printed primary damage and the reference
 hero's physical resistance. It measures expected damage to one target. It

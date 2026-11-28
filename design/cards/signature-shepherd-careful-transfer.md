@@ -18,13 +18,13 @@ This is a spell.
 
 ---
 
-**Tier / minimum level:** 25 · **DP:** Class choice · **Requirements to learn:** Class Shepherd; minimum level 25
+**Tier / minimum level:** 3 · **DP:** Class choice · **Requirements to learn:** Class Shepherd; minimum level 3
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-shepherd-careful-transfer
 

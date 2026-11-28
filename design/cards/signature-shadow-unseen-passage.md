@@ -18,13 +18,13 @@ Once per scene, while you are in dim light or darkness, become Hidden until you 
 
 ---
 
-**Tier / minimum level:** 65 · **DP:** Class choice · **Requirements to learn:** Class Shadow; minimum level 65
+**Tier / minimum level:** 7 · **DP:** Class choice · **Requirements to learn:** Class Shadow; minimum level 7
 
 **Type:** Signature
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-shadow-unseen-passage
 

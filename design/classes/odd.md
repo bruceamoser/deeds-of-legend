@@ -24,7 +24,7 @@ Pay the listed price to begin studying another discipline. Then follow the costs
 
 ## Signature development
 
-Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may switch signatures under the ordinary retraining rules. Choose a replacement from your class’s options for the same milestone, then apply any interactions between the signatures you know.
 
@@ -35,13 +35,13 @@ You may switch signatures under the ordinary retraining rules. Choose a replacem
 - [Borrowed Tongue](../cards/signature-odd-sideways-thinking.md)
 - [Use Their Voice](../cards/signature-odd-useful-interruption.md)
 
-## Level 25 choices
+## Level 3 choices
 
 - [Pact’s Claim](../cards/signature-odd-pacts-claim.md)
 - [Out of Body](../cards/signature-odd-wrong-place-for-that.md)
 - [A Door Where There Wasn’t](../cards/signature-odd-change-the-question.md)
 
-## Level 65 choices
+## Level 7 choices
 
 - [The Price Deferred](../cards/signature-odd-the-price-deferred.md)
 - [Borrowed Life](../cards/signature-odd-strange-but-effective.md)

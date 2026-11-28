@@ -1,6 +1,6 @@
 # Masteries
 
-A discipline’s mastery is the seventh step of one learned path, available at level 65. Follow that path’s printed requirements and DP costs. Powerful magical techniques appear in [advanced spell learning](spell-masteries.md), attached to a single spellbook. These abilities no longer require intersections of several disciplines.
+A discipline’s mastery is the seventh step of one learned path, available at level 7. Follow that path’s printed requirements and DP costs. Powerful magical techniques appear in [advanced spell learning](spell-masteries.md), attached to a single spellbook. These abilities no longer require intersections of several disciplines.
 
 Follow each technique to its complete learned path. The [spellbook mastery index](spell-masteries.md) lists the seventh section of every magical book.
 

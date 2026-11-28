@@ -24,7 +24,7 @@ Once per scene, assume the appearance of a familiar Small or Medium ground beast
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-shepherd-borrowed-shape
 

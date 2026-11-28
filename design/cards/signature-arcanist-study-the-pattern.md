@@ -24,7 +24,7 @@ Study the effect once per scene. Roll your class’s casting attribute and learn
 
 **Tags:** Skill / Signature
 
-**Limits:** One signature choice at each of levels 1, 25 and 65.
+**Limits:** One signature choice at each of levels 1, 3 and 7.
 
 **ID:** signature-arcanist-study-the-pattern
 

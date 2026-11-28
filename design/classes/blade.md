@@ -24,7 +24,7 @@ Pay the listed price to begin studying another discipline. Then follow the costs
 
 ## Signature development
 
-Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may switch signatures under the ordinary retraining rules. Choose a replacement from your class’s options for the same milestone, then apply any interactions between the signatures you know.
 
@@ -35,13 +35,13 @@ You may switch signatures under the ordinary retraining rules. Choose a replacem
 - [Measured Guard](../cards/signature-blade-measured-guard.md)
 - [Cleave](../cards/signature-blade-pressure-point.md)
 
-## Level 25 choices
+## Level 3 choices
 
 - [Press On](../cards/signature-blade-press-on.md)
 - [Return Stroke](../cards/signature-blade-return-stroke.md)
 - [Not So Fast](../cards/signature-blade-fell-the-balance.md)
 
-## Level 65 choices
+## Level 7 choices
 
 - [Relentless Pursuit](../cards/signature-blade-relentless-pursuit.md)
 - [Twitch Reflexes](../cards/signature-blade-sweeping-entry.md)

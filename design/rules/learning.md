@@ -2,7 +2,7 @@
 
 Your culture, background and class each give you a discipline to study. To begin another, spend the 1, 2 or 3 DP listed for your class. Choose a path in that discipline and learn its entries in order, paying the listed DP. You can study several paths. To learn an entry, meet its level requirement and learn the earlier entries in that path.
 
-When you learn an improvement, apply it along with the benefits you already learned for that ability. If it gives a new value for damage, range or another number, use that value in place of the old one. Advanced entries become available at level 25 and masteries at level 65. Read each entry to see whether it teaches a new ability or improves one you already know.
+When you learn an improvement, apply it along with the benefits you already learned for that ability. If it gives a new value for damage, range or another number, use that value in place of the old one. Advanced entries become available at level 3 and masteries at level 7. Read each entry to see whether it teaches a new ability or improves one you already know.
 
 To study a spellbook, learn its sections in order and add the spells marked for each section. See [Magic and spellbooks](magic.md) for the section costs and levels. In Spellcraft, study Soul Capacity or Mind Capacity to hold more SP, Recovery to restore spent SP, or Channeling to transfer it.
 

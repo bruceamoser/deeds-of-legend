@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "choiceLevels": [
     1,
-    25,
-    65
+    3,
+    7
   ],
   "selection": "Each selected signature grants only its own ability. Optional named synergies apply when both signatures are separately known.",
   "signatures": [
@@ -20,7 +20,7 @@
       "name": "Create a Window",
       "classId": "class-arcanist",
       "lineId": "arcanist:bent-trajectory",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (no roll)\n\n**Target / range / shape:** One willing ally during their turn, before their chosen step or attack resolves. Choose two visible, unoccupied squares within 6 squares of you.\n\nThe two squares become connected windows until the end of the ally’s turn. The ally can use the windows once at any point during their turn, either to move through one and out the other, spending 1 square of movement, or to make one attack through one window, measuring range and cover from the other. The ally must be able to see the window they use. The windows vanish at the end of the ally’s turn. This movement does not provoke opportunity attacks.\n\n**Duration:** Until the end of the ally’s turn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP. The windows give the ally a route for its own movement or attack.\n\n**Frequency:** Once per round."
     },
     {
@@ -28,7 +28,7 @@
       "name": "Choose the Edge",
       "classId": "class-arcanist",
       "lineId": "arcanist:bent-trajectory",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (use each spell’s casting attribute)\n\n**Target / range / shape:** Your own single-target, instantaneous spell that requires a roll, before its roll.\n\nOnce per scene, choose two distinct legal targets. Resolve the spell separately against each, paying its SP cost once. This shapes the original casting rather than casting a second spell. Take 2 Banes on defense rolls until the start of your next turn. Use the spell’s ordinary range, action, casting requirements and effects for both resolutions.\n\n**Duration:** Spell resolves immediately; defense penalty ends at the start of your next turn.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -44,7 +44,7 @@
       "name": "Reading the Weave",
       "classId": "class-arcanist",
       "lineId": "arcanist:study-the-pattern",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Class\n\n**Target / range / shape:** One known ongoing magical effect within 5 squares.\n\nStudy the effect once per scene. Roll your class’s casting attribute and learn 1/2/3 facts on Weak/Standard/Strong, chosen from its purpose, remaining duration, and source category (creature, object, place or independent spell). Gain 1 Boon to your next roll applying a learned fact this scene. The DA describes what the effect reveals, not unknown true names or hidden personal history.\n\nYour next cancellation roll against that effect this scene also gains 1 Boon. The examination reveals whether a specific remedy exists and the kind of evidence needed to discover it. Use the learned facts with your cancellation abilities or to seek the remedy.\n\n**Duration:** Facts remain known; each Boon expires when used or at scene end.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP."
     },
     {
@@ -52,7 +52,7 @@
       "name": "Open the Circle",
       "classId": "class-arcanist",
       "lineId": "arcanist:study-the-pattern",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self and willing allies within 2 squares when used.\n\nEach recipient gains 1 Boon to defenses against spells until the start of your next turn. During that time, each recipient gains Stability 2.\n\n**Duration:** Until the start of your next turn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP. If you also know Study the Pattern or Reading the Weave, you can communicate facts already learned with either while creating the ward; others learn exactly the facts you know.\n\n**Frequency:** A new ward replaces your previous ward."
     },
     {
@@ -68,7 +68,7 @@
       "name": "Arcane Deflection",
       "classId": "class-arcanist",
       "lineId": "arcanist:deliberate-spark",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (roll the triggering defense normally)\n\n**Target / range / shape:** Your defense against a spell, declared before rolling.\n\nOnce per scene, roll the defense and determine the spell’s damage before your resistance and other reductions. Prevent that spell event’s damage to you. Its other effects still apply. Choose a corner of your square; push each creature in a square sharing that corner and in line of effect, including yourself, directly away from that corner by the prevented damage amount, to a maximum of 3 squares. A creature spanning several squares is pushed once. Resolve Stability and collisions normally. This is a magical defensive effect, not another casting.\n\n**Duration:** The triggering damage and immediate push.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -76,7 +76,7 @@
       "name": "Folded Aegis",
       "classId": "class-arcanist",
       "lineId": "arcanist:deliberate-spark",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self.\n\nFor 2 hours, you are wrapped in magical heavy armor. You gain physical resistance 3, fire resistance 3 and cold resistance 3. Use the highest matching resistance for each damage type, to the normal cap of 3. The armor is weightless and needs no armor training.\n\n**Duration:** 2 hours.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP, usable once between safe overnight rests. Its duration is fixed and requires no Sustain. Cancellation ends the armor; the cancellation progress target is 2."
     },
     {
@@ -92,7 +92,7 @@
       "name": "Press On",
       "classId": "class-blade",
       "lineId": "blade:reckless-charge",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Brawn\n\n**Target / range / shape:** Self, then one enemy within melee reach.\n\nMove up to 2 squares toward a visible enemy, following ordinary opportunity attack rules. Make one Basic Melee attack with your ready melee weapon against a creature you can reach. After the attack, you may step 1 square to a legal empty square without provoking. The attack and step are part of this Maneuver and leave your Main Action available. Take 1 Bane to defenses until the start of your next turn; repeated uses do not multiply that penalty.\n\n**Duration:** Movement and attack immediate; defense penalty until your next turn.\n\n**Equipment / acquisition:** A ready melee weapon.\n\nUse twice per scene. If you also know Reckless Charge, its uses count against these same two uses; learning both does not add a third charge."
     },
     {
@@ -100,7 +100,7 @@
       "name": "Relentless Pursuit",
       "classId": "class-blade",
       "lineId": "blade:reckless-charge",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (no roll)\n\n**Target / range / shape:** A visible enemy within 2 squares when it begins voluntary movement.\n\nAfter it finishes moving, move up to your Speed toward it without provoking. If you end adjacent, make one free Basic Melee attack against it using Brawn with 1 Boon. On a Weak result, apply Slowed 1. On a Standard result, apply Slowed 2. On a Strong result, apply Slowed 3. Slowed uses normal decay.\n\n**Duration:** Immediate pursuit and attack.\n\n**Equipment / acquisition:** A melee weapon is required for the attack; grants one ordinary melee weapon, Bulk 1, if absent.\n\nUse this Reaction once per scene. Follow legal movement routes and end in a supported free square; barriers still obstruct pursuit."
     },
     {
@@ -116,7 +116,7 @@
       "name": "Return Stroke",
       "classId": "class-blade",
       "lineId": "blade:measured-guard",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (roll the triggering defense normally)\n\n**Target / range / shape:** Self, before a defense against an adjacent enemy.\n\nDeclare this guard before defending and gain 1 Boon to the defense. Resolve the triggering attack. After a Standard or Strong defense, if the attacker is still within your melee reach and you can attack, make one Basic Melee attack against it. The counterattack is part of this Reaction and does not use your Main Action. A granted counterattack cannot trigger another granted attack.\n\n**Duration:** The triggering defense and immediate counterattack.\n\n**Equipment / acquisition:** A ready melee weapon."
     },
     {
@@ -124,7 +124,7 @@
       "name": "Twitch Reflexes",
       "classId": "class-blade",
       "lineId": "blade:measured-guard",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Passive · **Attribute:** None\n\n**Target / range / shape:** Self.\n\nEach round you have one additional Reaction usable for an opportunity attack. Your normal Reaction remains available for any reaction you know. If you also know Measured Guard or Return Stroke, you may spend this additional Reaction on either instead. Use one of these guards against a given attack.\n\n**Duration:** Permanent.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -140,7 +140,7 @@
       "name": "Not So Fast",
       "classId": "class-blade",
       "lineId": "blade:cleave",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** Brawn\n\n**Target / range / shape:** An enemy voluntarily entering your melee reach from outside it.\n\nMake one Basic Melee attack with your melee weapon. On Standard or Strong, its movement ends and it cannot move again until the start of its next turn. On Weak, resolve the attack’s damage normally and the creature continues moving. This uses your ordinary Reaction.\n\n**Duration:** Attack immediate; movement restriction until the target’s next turn.\n\n**Equipment / acquisition:** A ready melee weapon."
     },
     {
@@ -148,7 +148,7 @@
       "name": "Dance Through Steel",
       "classId": "class-blade",
       "lineId": "blade:cleave",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** Up to three distinct adjacent enemies.\n\nChoose up to three distinct adjacent enemies and roll Agility once using the least favorable net Boons/Banes among them.\n\n- **Weak:** Deal 4 physical damage to each.\n- **Standard:** Deal 4 physical damage to each, then you may move up to 1 square without provoking.\n- **Strong:** Deal 6 physical damage to each, then you may move up to 2 squares without provoking.\n\nThis is one signature attack against all chosen targets. Choose all targets before rolling.\n\n**Duration:** Damage and movement resolve immediately.\n\n**Equipment / acquisition:** Requires a melee weapon; grants one ordinary melee weapon, Bulk 1, if absent.\n\nUse this attack once per scene."
     },
     {
@@ -164,7 +164,7 @@
       "name": "Diagnose the Failure",
       "classId": "class-intellect",
       "lineId": "intellect:spot-the-leverage",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None\n\n**Target / range / shape:** An ally within 5 squares that rolled Weak on an attack or objective attempt, before resolving it.\n\nOnce per scene, communicate an applicable correction the ally can perceive and understand. The ally rerolls with 1 additional Boon and uses the new result, including its natural dice. Resolve damage, conditions or progress only after that replacement roll.\n\n**Duration:** The replacement roll.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -172,7 +172,7 @@
       "name": "Test the Hypothesis",
       "classId": "class-intellect",
       "lineId": "intellect:spot-the-leverage",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · One minute · **Attribute:** None (no roll)\n\n**Time:** One minute.\n\n**Target / range / shape:** Self and up to three allies who can hear and understand you.\n\nSpend one minute forming a plan from the evidence and observations available. State the plan. The DA confirms what is true, what remains uncertain, and one contradiction or risk. You and each chosen ally gain 2 Boons to your next roll that directly follows the plan.\n\n**Duration:** The plan and its stated limits remain known; each Boon expires when used or at the end of the scene.\n\n**Equipment / acquisition:** None.\n\nKeep one plan at a time. A new plan replaces the previous plan and its unused Boons.\n\n**Frequency:** Once per scene."
     },
     {
@@ -188,7 +188,7 @@
       "name": "Twofold Making",
       "classId": "class-intellect",
       "lineId": "intellect:make-it-last",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Ritual — 1 hour · **Attribute:** None\n\n**Target / range / shape:** One ordinary item you own within reach.\n\n**Magic:** Bound-item spell · **SP:** 1\n\nPay 1 SP and bind the item with one property chosen when bound: a lamp gives controllable ordinary torchlight; a tool returns to its bearer’s empty hand with a Maneuver from within 3 squares along a clear path; or a shield lets its bearer spend a Reaction once per scene to reduce one attack’s damage by 1 after rolling defense, respecting the attack’s minimum damage. A weapon may instead have this property: once per scene, before a weapon attack, its bearer converts that attack’s physical damage to fire or cold. Choose the type before rolling. Its damage amount and other effects are unchanged; this adds no second damage component. The converted attack is magical.\n\nYou may maintain two bound items on different ordinary objects. A binding lasts until you end or replace it, even if the item is lent or lost. Cancellation target 3 ends its magic but leaves the ordinary item and occupied binding; restore its magic with a new ritual and SP. Lending, replacing or re-binding an item does not refresh its limited use.\n\n**Duration:** Indefinite; no Sustain.\n\n**Equipment / acquisition:** Suitable tools and the actual ordinary item.\n\nIf you also know Make It Last, both signatures use this same two-item binding limit; their capacities do not add."
     },
     {
@@ -196,7 +196,7 @@
       "name": "Masterwork Bond",
       "classId": "class-intellect",
       "lineId": "intellect:make-it-last",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Ritual — 1 hour · **Attribute:** None\n\n**Target / range / shape:** One ordinary item you own within reach.\n\n**Magic:** Bound-item spell · **SP:** 1\n\nPay 1 SP and bind the item with one property chosen when bound: a lamp gives controllable ordinary torchlight; a tool returns to its bearer’s empty hand with a Maneuver from within 3 squares along a clear path; or a shield lets its bearer spend a Reaction once per scene to reduce one attack’s damage by 1 after rolling defense, respecting the attack’s minimum damage. You may maintain three bound items on different ordinary objects.\n\nOne of those items may instead carry this masterwork property: once between your safe overnight rests, its wearer can spend a Reaction before one defense roll to gain 2 Boons. Track that use against your bond. A binding lasts until you end or replace it, even if the item is lent or lost. Cancellation target 3 ends its magic but leaves the ordinary item and occupied binding; restore its magic with a new ritual and SP. Lending, replacing or re-binding an item does not refresh its limited use.\n\n**Duration:** Indefinite; no Sustain.\n\n**Equipment / acquisition:** Suitable tools and the actual ordinary item.\n\nIf you also know Make It Last or Twofold Making, all your bindings share this three-item limit. Twofold Making’s weapon property is available only if you also know that signature."
     },
     {
@@ -212,7 +212,7 @@
       "name": "Predict the Motion",
       "classId": "class-intellect",
       "lineId": "intellect:angle-of-attack",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None\n\n**Target / range / shape:** One visible foe within 5 squares.\n\nStudy the foe. Until the start of your next turn, your next weapon attack against it may use Knowledge instead of its ordinary attribute. Use that attack’s actual range, weapon requirements, damage and effects. While this study lasts, you may also use Knowledge instead of Brawn or Agility to defend against that foe’s attacks; other defense attributes remain unchanged. You may study once on your turn; a new study replaces the previous one.\n\n**Duration:** Until the start of your next turn.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -220,7 +220,7 @@
       "name": "Shatter the Guard",
       "classId": "class-intellect",
       "lineId": "intellect:angle-of-attack",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None\n\n**Target / range / shape:** One visible foe within 5 squares.\n\nStudy the foe. Until the start of your next turn, your next weapon attack against it may use Knowledge instead of its ordinary attribute. Use that attack’s actual range, weapon requirements, damage and effects. You may study once on your turn; a new study replaces the previous one.\n\nOnce per scene, after resolving that studied weapon attack, reduce one of the target’s existing resistances by 1, minimum 0, until scene end. Each target can suffer this reduction only once from Shatter the Guard, regardless of source. Immunity is unchanged.\n\n**Duration:** Study until the start of your next turn; resistance reduction until scene end.\n\n**Equipment / acquisition:** None.\n\nIf you also know Predict the Motion, its defense benefit applies while this study lasts."
     },
     {
@@ -236,7 +236,7 @@
       "name": "Press the Opening",
       "classId": "class-leader",
       "lineId": "leader:follow-my-signal",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None\n\n**Target / range / shape:** One willing ally within 4 squares that can perceive your signal.\n\nOnce per scene, the ally makes one Basic Melee or Basic Ranged attack with its actual weapon and ordinary range. The attack uses the ally’s roll and is part of your Maneuver. A Strong melee attack may also push its target 1 square directly away from the ally. A granted attack cannot grant another attack.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -244,7 +244,7 @@
       "name": "Coordinated Rush",
       "classId": "class-leader",
       "lineId": "leader:follow-my-signal",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** Two willing allies within 4 squares that can perceive your signal.\n\nEach ally may move up to 3 squares without provoking, then make one Basic Melee or Basic Ranged attack against a legal target with its actual weapon. Resolve one ally completely before the other. On a Strong melee result, the attack may also push its target 1 directly away from the attacking ally.\n\n**Duration:** Immediate movement and attacks.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. Granted attacks cannot grant further attacks."
     },
     {
@@ -260,7 +260,7 @@
       "name": "Lead by Example",
       "classId": "class-leader",
       "lineId": "leader:lead-the-way",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Guile\n\n**Target / range / shape:** One creature within reach of your melee weapon.\n\nAttack with Guile: deal 2/4/6 physical damage on Weak/Standard/Strong. On Standard or Strong, each ally within 5 squares that can see or hear you may step 1 square without provoking. On Strong, those allies also gain 1 Boon to their next attack against the target before the start of your next turn.\n\n**Duration:** Attack and steps immediate; Boons until used or your next turn.\n\n**Equipment / acquisition:** A ready melee weapon.\n\n**Frequency:** Once on your turn."
     },
     {
@@ -268,7 +268,7 @@
       "name": "Watch the Rear",
       "classId": "class-leader",
       "lineId": "leader:lead-the-way",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (no roll)\n\n**Target / range / shape:** One willing ally within 5 squares that can hear you, before its defense against an attack.\n\nGrant 2 Boons to that defense. After the entire attack resolves, the ally may move up to 3 squares without provoking if still able.\n\n**Duration:** The triggering defense and subsequent movement.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -284,7 +284,7 @@
       "name": "Blow the Horn",
       "classId": "class-leader",
       "lineId": "leader:stand-together",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** Every enemy within 5 squares that can hear you.\n\nMake one Guile roll and apply the result to each target. On a Weak result, apply Frightened 1. On a Standard result, apply Frightened 1 and Dazed 1. On a Strong result, apply Frightened 2 and Dazed 1.\n\n**Duration:** Conditions use normal decay.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. Roll using the least favorable applicable Boons/Banes. Apply hearing requirements and condition immunities normally."
     },
     {
@@ -292,7 +292,7 @@
       "name": "Refuse the Rout",
       "classId": "class-leader",
       "lineId": "leader:stand-together",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self and up to three willing allies within 4 squares that can hear you.\n\nEach recipient reduces one Frightened or Dazed condition by up to 2, to a minimum of 0, and gains 1 Boon to its next defense before the start of your next turn. Each may immediately move 1 square without provoking. Resolve movement in an order you choose. This applies to ordinary conditions.\n\n**Duration:** Condition reduction and movement are immediate; Boons expire when used or the start of your next turn.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. A starred condition requires its own stated remedy."
     },
     {
@@ -308,7 +308,7 @@
       "name": "Pact’s Claim",
       "classId": "class-odd",
       "lineId": "odd:the-bargain",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One visible creature within 8 squares.\n\nCast a binding bolt for 2/3/5 force damage on Weak/Standard/Strong. Before rolling, you may choose to bind as well as wound: on Standard, reduce the damage by 1 and apply Slowed 1; on Strong, reduce the damage by 1 and apply Slowed 2. Weak deals its ordinary damage. Apply resistance and attack minimum normally; Slowed decays normally.\n\n**Duration:** Attack immediate; Slowed uses ordinary decay.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell costing 0 SP. If you also know The Bargain, you may use its once-per-scene defense-Bane bargain on this bolt; that remains the same limited use."
     },
     {
@@ -316,7 +316,7 @@
       "name": "The Price Deferred",
       "classId": "class-odd",
       "lineId": "odd:the-bargain",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None\n\n**Target / range / shape:** Self, when you would receive your third death failure.\n\n**Magic:** Magical pact reprieve (not a spell)\n\nOnce between safe overnight rests, delay your death until the start of your next turn. You remain at 0 HP with three failures and make no further death rolls during this delay. Stabilization or healing above 0 clears the danger under ordinary recovery rules. At the start of your next turn, if you still have three failures, you die unless you spend Grit immediately. You can use this specific Reaction while Dying, even if unconscious.\n\n**Duration:** Until the start of your next turn.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -332,7 +332,7 @@
       "name": "Out of Body",
       "classId": "class-odd",
       "lineId": "odd:borrowed-tongue",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self.\n\nYour body falls prone and cannot act, move or take Reactions. It has 3 defense Banes. Your spirit appears in your square or an adjacent free square.\n\nThe spirit has Speed 5, can speak, can pass through nonmagical solid objects and creatures, and is not a legal target for ordinary attacks. It cannot attack, cast spells, use equipment or physically interact with objects. Its movement does not provoke opportunity attacks. Magical attacks can target it; resolve them against your normal defenses, and damage to the spirit is damage to your body. If your body drops to 0 HP, the projection ends.\n\nAt the end of your turn, choose one:\n\n- **Snap Back:** Your spirit returns to your body.\n- **Manifest:** Your body appears in the spirit’s square or the nearest free square that is not separated from your body by a solid barrier, prone. The projection ends.\n\nIf no legal Manifest square exists, you can only Snap Back.\n\n**Duration:** Until the end of your turn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP, usable once per scene. Attacks explicitly described as magical and spells may target the spirit; ordinary attacks target your body instead."
     },
     {
@@ -340,7 +340,7 @@
       "name": "Borrowed Life",
       "classId": "class-odd",
       "lineId": "odd:borrowed-tongue",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None\n\n**Target / range / shape:** Self.\n\n**Magic:** Spell · **SP:** 0\n\nOnce between safe overnight rests, invite a spirit’s expertise for the scene. Choose one named tool practice or one specific noncombat objective approach, such as interpreting old boundary stones. Gain 3 Boons to rolls using that expertise. The spirit lends mannerisms and speech while you remain in control. Use your own equipment and learned capabilities; the expertise is not weapon training or a spell repertoire.\n\n**Duration:** Until scene end.\n\n**Equipment / acquisition:** A free hand."
     },
     {
@@ -356,7 +356,7 @@
       "name": "A Door Where There Wasn’t",
       "classId": "class-odd",
       "lineId": "odd:use-their-voice",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self; one nonmagical barrier within reach.\n\nA door-sized opening appears in the barrier. Only you and your worn or carried gear can pass through it. The opening closes immediately after you pass through or at the end of your next turn.\n\n**Duration:** Until you pass through or the end of your next turn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 1 SP, usable once per scene. The barrier can be at most 1 square thick, and you must see a safe, empty destination on its far side. Movement through the opening uses ordinary movement. Cancellation target 3 closes the opening."
     },
     {
@@ -364,7 +364,7 @@
       "name": "The Unseen Procession",
       "classId": "class-odd",
       "lineId": "odd:use-their-voice",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** You and each ally within 5 squares; each enemy within 5 squares.\n\nOnce per scene, spectral figures fill the area. You and each ally gain 1 Boon to your next defense and may move 1 square without provoking. Each enemy gains 1 Bane to its next attack.\n\n**Duration:** Until the end of your next turn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP. When the same attack would suffer both this spell’s attack Bane and its recipient’s defense Boon, apply only one of them."
     },
     {
@@ -380,7 +380,7 @@
       "name": "Over My Body",
       "classId": "class-protector",
       "lineId": "protector:step-between",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (no roll)\n\n**Target / range / shape:** One ally within 3 squares.\n\nWhen a single-target attack against an ally within 3 squares would bring them to 0 HP, or would damage an ally at 0 HP with two failure marks, move up to 2 squares to a square adjacent to that ally and take the damage instead. If that damage would bring you to 0 HP, stay at 1 HP.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\n**Frequency:** Once per scene; uses your Reaction."
     },
     {
@@ -388,7 +388,7 @@
       "name": "Take the Wound",
       "classId": "class-protector",
       "lineId": "protector:step-between",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** None (no roll)\n\n**Target / range / shape:** One ally within 5 squares.\n\nTrigger: an ally within 5 squares would take damage that reduces it to 0 HP. Take the entire damage event instead, applying your own weaknesses and resistances once. The ally takes none of that event’s damage or attached conditions; you take its attached conditions. If you fall to 0, resolve your own Dying procedure.\n\n**Duration:** Immediate. Attached conditions follow their usual timing.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. A triggering attack may be redirected only once; resolve your own resistance once after redirection."
     },
     {
@@ -404,7 +404,7 @@
       "name": "Restoring Hands",
       "classId": "class-protector",
       "lineId": "protector:healing-hands",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** Self or one living creature you touch.\n\nRestore 3/5/7 HP on Weak/Standard/Strong. Apply the recipient’s Life resistance, minimum 1 healing when HP is missing, and its maximum HP. Healing above 0 ends Dying and clears death marks normally. Also reduce one ordinary Bleeding, Burning or Freezing condition by 1 on Weak or Standard, or by 2 on Strong. Choose the condition when healing. A starred condition still needs its own stated remedy.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand touching the recipient.\n\nThis is a spell costing 1 SP."
     },
     {
@@ -412,7 +412,7 @@
       "name": "Sheltering Hands",
       "classId": "class-protector",
       "lineId": "protector:healing-hands",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** Self or one living creature you touch.\n\nRestore 3/5/7 HP on Weak/Standard/Strong. Apply the recipient’s Life resistance, minimum 1 healing when HP is missing, and its maximum HP. Healing above 0 ends Dying and clears death marks normally. On Strong, also reduce one ordinary Bleeding, Burning or Freezing condition by 1. A starred condition still needs its own stated remedy.\n\nAfter this healing, the recipient gains 2 Boons to its next defense before the start of your next turn. Once between safe overnight rests, as part of this healing action you may also stabilize a second adjacent Dying ally: it remains at 0 HP, clears its death marks and stops Dying.\n\n**Duration:** Healing and stabilization immediate; defense Boons until used or your next turn.\n\n**Equipment / acquisition:** A free hand touching the healing recipient.\n\nThis is a spell costing 1 SP.\n\nIf you also know Restoring Hands, apply its condition reduction of 1/1/2 on Weak/Standard/Strong instead of this signature’s Strong-only reduction. This remains one healing action, not two castings."
     },
     {
@@ -428,7 +428,7 @@
       "name": "Rebuking Light",
       "classId": "class-protector",
       "lineId": "protector:oathstrike",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Passive modifier to a melee weapon attack · **Attribute:** Use that attack’s attribute\n\n**Target / range / shape:** An enemy that damaged one of your allies this scene.\n\nOnce on your turn, declare this modifier and pay 1 SP before a melee weapon attack against that enemy. Add 1/2/3 radiant damage to the attack on Weak/Standard/Strong. On Standard or Strong, also push the target 1 square directly away from you. On Strong, also apply Dazed 1. Resolve each damage component’s resistance, then apply the minimum once to the whole attack. Resolve Stability, collisions and condition immunity normally.\n\n**Duration:** The attack and immediate push; Dazed uses normal decay.\n\n**Equipment / acquisition:** The actual melee weapon required by the attack.\n\nThis magical weapon modifier is not a separate spell casting and requires no free hand beyond the weapon’s requirements."
     },
     {
@@ -436,7 +436,7 @@
       "name": "Radiant Threshold",
       "classId": "class-protector",
       "lineId": "protector:oathstrike",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** A straight line starting from a point you can see within 5 squares.\n\nRoll your class’s casting attribute. Weak: 3 squares long; 1 radiant damage. Standard: 5 squares long; 2 radiant damage. Strong: 7 squares long; 3 radiant damage. The line is 1 square wide and lasts until the start of your next turn. You and allies you choose when you create it are unaffected. A creature takes the damage when the line appears in its square, when it enters a square of the line, or when it starts its turn there. A creature can take this damage only once per round. The line does not block movement.\n\n**Duration:** Until the start of your next turn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 2 SP, usable once per scene. You may have one threshold at a time; creating another ends it. Each creature takes its zone damage at most once per round. Damage dealt by occupying/crossing the persistent zone is non-attack damage and can be reduced to 0."
     },
     {
@@ -452,7 +452,7 @@
       "name": "Hamstring",
       "classId": "class-shadow",
       "lineId": "shadow:blade-in-the-back",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** One creature within melee reach that has not noticed you or is adjacent to one of your allies.\n\nMake an Agility roll against the target. On Weak, deal 3 physical damage and apply Slowed 1. On Standard, deal 4 physical damage and apply Bleeding 1 and Slowed 2. On Strong, deal 6 physical damage and apply Bleeding 2 and Slowed 3. This is one attack, not an additional attack. Apply condition immunity and normal decay.\n\n**Duration:** Attack immediate; conditions use normal decay.\n\n**Equipment / acquisition:** A melee weapon."
     },
     {
@@ -460,7 +460,7 @@
       "name": "The Half-Second",
       "classId": "class-shadow",
       "lineId": "shadow:blade-in-the-back",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Reaction · **Attribute:** Agility\n\n**Target / range / shape:** The triggering creature within the ordinary range of your ready weapon; use Basic Melee reach or Basic Ranged range as appropriate.\n\nTrigger: another creature you can see declares an action. Make an Agility attack roll with a weapon against the target. Weak: 3 physical damage. The triggering action resolves. Standard: 5 physical damage. The triggering action is interrupted and lost. Strong: 7 physical damage, and the target has Dazed 1. The triggering action is interrupted and lost.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A weapon.\n\nUse this Reaction once per scene. Declare it before the target resolves its triggering action; resolve this signature first. It grants no further attacks."
     },
     {
@@ -476,7 +476,7 @@
       "name": "Open the Way",
       "classId": "class-shadow",
       "lineId": "shadow:fade-behind",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Passive · **Attribute:** None\n\n**Target / range / shape:** A lock, trap or barrier you work on with ordinary actions or a learned technique.\n\nWhen your roll makes progress on a lock, trap or barrier, you may make that work quiet and leave no obvious trace of your tools on Standard or Strong. On Weak, make the normal progress with the ordinary noise and marks. Observers watching you can still see your work. Use the underlying action’s time, tools, progress and other effects.\n\n**Duration:** The attempt.\n\n**Equipment / acquisition:** Suitable tools for the task."
     },
     {
@@ -484,7 +484,7 @@
       "name": "One with the Dark",
       "classId": "class-shadow",
       "lineId": "shadow:fade-behind",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self.\n\nOnce per scene, while you are in dim light or darkness, become Hidden until you attack, are revealed, or enter bright light. While Hidden this way, you always roll with 3 Boons to stay hidden or remain concealed. You can move normally; the DA judges whether the concealment and your route are plausible.\n\n**Duration:** Until you attack, are revealed, or enter bright light.\n\n**Equipment / acquisition:** None.\n\n**Frequency:** Once per scene."
     },
     {
@@ -500,7 +500,7 @@
       "name": "Read the Room",
       "classId": "class-shadow",
       "lineId": "shadow:fast-talk",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** One creature within 5 squares that you can see.\n\nMake a Guile roll against the target. An intent is what the creature wants from this exchange or what it means to do next. Weak: learn one intent. Standard: learn one intent, and gain 1 Boon to your next social roll against it. Strong: learn one intent, and gain 2 Boons to your next social roll against it.\n\n**Duration:** The scene.\n\n**Equipment / acquisition:** None.\n\nInformation about intention does not compel the target to follow that intention.\n\n**Frequency:** Once per scene per creature."
     },
     {
@@ -508,7 +508,7 @@
       "name": "The Cutting Word",
       "classId": "class-shadow",
       "lineId": "shadow:fast-talk",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** One creature within 10 squares that can see or hear you.\n\nMake a Guile roll against the target. The jab can be a spoken barb, a gesture, or a look. Weak: the target has Dazed 1. Standard: the target has Dazed 1 and Frightened 1. Strong: the target has Dazed 2 and Frightened 1, and it cannot take Reactions until the end of its next turn.\n\n**Duration:** Conditions use their normal decay.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. Apply condition immunity normally."
     },
     {
@@ -524,7 +524,7 @@
       "name": "Triage",
       "classId": "class-shepherd",
       "lineId": "shepherd:mend",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell."
     },
     {
@@ -532,7 +532,7 @@
       "name": "The Shepherd's Call",
       "classId": "class-shepherd",
       "lineId": "shepherd:mend",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Ritual — 10 minutes · **Attribute:** None (no roll)\n\n**Target / range / shape:** Up to three willing characters.\n\nMark each target with a physical sigil. The first time a marked character would be reduced to 0 HP, it remains at 1 HP instead; the mark then disappears. An unused mark fades at the coming dawn. A character can bear only one mark from this ability.\n\n**Duration:** Until used or dawn.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a ritual spell costing 0 SP, usable once between safe overnight rests. Unused sigils expire at dawn; a creature may bear one sigil at a time."
     },
     {
@@ -548,7 +548,7 @@
       "name": "The Fold",
       "classId": "class-shepherd",
       "lineId": "shepherd:steady-voice",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** A 3 × 3 area centered on a point within 5 squares.\n\nCall divine energy. The area becomes the Fold until the end of your next turn. You and each ally in the Fold gain 1 Boon to all rolls. The Fold does not move. As a Maneuver on a later turn, you can sustain the Fold until the end of your next turn. Sustaining costs the Maneuver and requires you to be able to act.\n\n**Duration:** Until the end of your next turn; sustained one round at a time.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP. Sustain with a Maneuver and 0 SP, for up to 1 minute; it occupies your one sustained-spell allowance.\n\n**Frequency:** Once per scene to create; later upkeep spends a Maneuver."
     },
     {
@@ -556,7 +556,7 @@
       "name": "The Shared Cup",
       "classId": "class-shepherd",
       "lineId": "shepherd:steady-voice",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None (no roll)\n\n**Target / range / shape:** Two willing creatures within 5 squares, one donor and one recipient. You can be either.\n\nMove up to 6 HP from the donor to the recipient. The donor must remain above 0 HP. The recipient cannot exceed maximum HP. Move the same amount out of the donor’s HP and into the recipient’s HP, ignoring Life resistance. If the recipient rises above 0 HP, clear both death roll tallies and end Dying and HP-caused unconsciousness.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand for casting.\n\nThis is a spell costing 0 SP, usable once on your turn. The donor must stay above 0 HP. Transfer only existing HP into missing HP, ignoring Life resistance on this transfer; the amount removed equals the amount restored."
     },
     {
@@ -572,7 +572,7 @@
       "name": "Shape of the Wild",
       "classId": "class-shepherd",
       "lineId": "shepherd:borrowed-shape",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None\n\n**Target / range / shape:** Self.\n\nOnce per scene, assume the appearance of a familiar Small or Medium ground beast for 10 minutes. Keep your HP, attributes, conditions, resources and Speed. Your equipment melds and provides no effects or resistance. Your form has physical resistance 1 and a natural attack: Main Action, Brawn, adjacent target, 2/3/5 physical damage on Weak/Standard/Strong. You speak only animal calls and cannot cast spells or use equipment. Return to your own shape with a Maneuver or automatically at 0 HP. Changing form never restores HP.\n\nChoose one adaptation when transforming: swim at your Speed and breathe water; climb at your Speed; or remain a ground beast and gain 1 Boon to tracking rolls that rely on scent. It lasts for this transformation. Changing it requires another casting and follows this signature’s once-per-scene limit.\n\n**Duration:** Fixed 10 minutes; no Sustain.\n\n**Equipment / acquisition:** A free hand to cast before transforming.\n\nThis is a spell costing 1 SP. If you also know Borrowed Shape, both signatures share the same once-per-scene transformation use."
     },
     {
@@ -580,7 +580,7 @@
       "name": "Great Shape",
       "classId": "class-shepherd",
       "lineId": "shepherd:borrowed-shape",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None\n\n**Target / range / shape:** Self.\n\nOnce per scene, transform for 10 minutes into a familiar Small, Medium or Large ground beast, or a Small flying beast. Choose a legal space large enough for the form. Keep your HP, attributes, conditions, resources and Speed, and gain physical resistance 1. Your equipment melds and provides no effects or resistance. You speak only animal calls and cannot cast spells or use equipment. Return to your own shape with a Maneuver or automatically at 0 HP. Changing form never restores HP.\n\nA Small or Medium ground beast has a natural Main Action attack using Brawn against an adjacent target for 2/3/5 physical damage. A Large ground beast has a natural Main Action attack using Brawn against an adjacent target for 3/4/6 physical damage; Strong also pushes the target 1 square directly away. A Small flying beast gains fly Speed equal to your Speed and a natural Main Action attack using Brawn against an adjacent target for 2/3/5 physical damage. Returning to your own form while airborne leaves you subject to falling normally.\n\n**Duration:** Fixed 10 minutes; no Sustain.\n\n**Equipment / acquisition:** A free hand to cast before transforming.\n\nThis is a spell costing 1 SP. If you also know Borrowed Shape or Shape of the Wild, all share the same once-per-scene transformation use. Shape of the Wild’s adaptation is available only if you also know that signature."
     },
     {
@@ -596,7 +596,7 @@
       "name": "Pain Feeds the Fire",
       "classId": "class-unbalanced",
       "lineId": "unbalanced:go-berserk",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self.\n\nEnter a rage until the end of the scene. While raging, gain 1 Boon to attack rolls, 1 Bane to defense rolls, and physical resistance 1. You can end the rage at will. It also ends if you fall unconscious or enter Dying.\n\nWhen an enemy damages you during this rage, gain 1 Boon to your next attack before the end of your next turn. Repeated damage does not accumulate these Boons. Damage you or an ally deliberately deal to you, and hazards you deliberately enter to hurt yourself, do not trigger it. Hostile forced movement into a hazard does trigger it.\n\n**Duration:** Rage until scene end or until ended; damage-triggered Boon until your next attack or the end of your next turn.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. If you also know Go Berserk, both signatures share that rage use."
     },
     {
@@ -604,7 +604,7 @@
       "name": "Deathless Rage",
       "classId": "class-unbalanced",
       "lineId": "unbalanced:go-berserk",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None (no roll)\n\n**Target / range / shape:** Self.\n\nEnter a rage until the end of the scene. While raging, gain 1 Boon to attack rolls, 1 Bane to defense rolls, and physical resistance 1. You can end the rage at will. It also ends if you fall unconscious or enter Dying.\n\nOnce per scene, when damage would reduce you to 0 HP during this rage, remain at 1 HP. If you regain HP before the end of your next turn, the reprieve ends and you keep that HP. Otherwise, fall to 0 HP and begin Dying at the end of that turn. Further damage can still bring you to 0 during the reprieve. If you survive reaching 0, record a scar as usual.\n\n**Duration:** Rage until scene end or until ended; reprieve until the end of your next turn.\n\n**Equipment / acquisition:** None.\n\nUse this rage once per scene. If you also know Go Berserk or Pain Feeds the Fire, all share that rage use. Pain Feeds the Fire’s damage-triggered Boon applies only if you also know that signature."
     },
     {
@@ -620,7 +620,7 @@
       "name": "Rampage",
       "classId": "class-unbalanced",
       "lineId": "unbalanced:charge",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** Self; a straight line up to your Speed.\n\nThis ability consumes your Main Action and your movement for the turn. Move up to your Speed in a straight line. Each enemy within 1 square of your path takes 2 physical damage and is pushed 1 square directly away from the path. Then make a Brawn roll against one enemy adjacent to you at the end of the movement. Weak: 3 physical damage. Standard: 4 physical damage, and it is Prone. Strong: 6 physical damage, and it is Prone. If you cannot move at least 2 squares in a straight line, you cannot use this ability. You cannot move again after the charge.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\nA creature takes the path damage at most once per use. The endpoint attack is a separate damage event.\n\n**Frequency:** Once per scene."
     },
     {
@@ -628,7 +628,7 @@
       "name": "Earthbreaker",
       "classId": "class-unbalanced",
       "lineId": "unbalanced:charge",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** Self; each enemy within 2 squares.\n\nMake a Brawn roll and apply it to every enemy in range. Weak: 2 physical damage, and push 1 square directly away from you. Standard: 4 physical damage, push 2 squares, and it is Prone. Strong: 6 physical damage, push 3 squares, and it is Prone and Dazed 1. Structures and unattended objects in the area take double damage. Resolve collisions normally. This does not move you.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\nUse ordinary object HP, resistance and collision rules. Fixed barriers stop forced movement even if the damage breaks them.\n\n**Frequency:** Once per scene."
     },
     {
@@ -644,7 +644,7 @@
       "name": "Over the Top",
       "classId": "class-unbalanced",
       "lineId": "unbalanced:grab-and-hurl",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None (no roll)\n\n**Target / range / shape:** One willing ally your size or smaller within reach.\n\nThrow the ally up to 4 squares in a direction you choose, ignoring difficult terrain and passing over occupied squares. The ally must land standing in a free square. If it lands adjacent to an enemy, it may immediately make one Basic Melee attack against that enemy with 1 Boon. That attack is part of your action, not the ally's turn. The ally takes no damage from the throw.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand; the ally needs a ready melee weapon or free hand for its Basic Melee attack.\n\nUse once per scene. The landing square must be legal and empty; a granted attack cannot grant further attacks."
     },
     {
@@ -652,7 +652,7 @@
       "name": "The Cannonball",
       "classId": "class-unbalanced",
       "lineId": "unbalanced:grab-and-hurl",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** One creature within 4 squares.\n\nMove up to 4 squares in a straight line toward the target, ignoring difficult terrain. If you end adjacent to it, make a Brawn roll. Weak: 4 physical damage to the target. You take 3 physical damage and are Prone. Standard: 8 physical damage, and the target is Prone. You take 2 physical damage. Strong: 12 physical damage, and the target is Prone and Dazed 1. You take 1 physical damage and are Dazed 1. If you cannot move at least 2 squares, you cannot use this ability. Resolve collisions normally.\n\n**Duration:** Immediate; Prone and Dazed use their normal rules.\n\n**Equipment / acquisition:** None.\n\nUse once per scene. Its self-inflicted damage is non-attack damage, reduced by matching resistance to a minimum of 0; it is not an HP payment. It cannot trigger Pain Feeds the Fire."
     },
     {
@@ -668,7 +668,7 @@
       "name": "Volley",
       "classId": "class-warden",
       "lineId": "warden:steady-aim",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** A 2 × 2 area within 10 squares.\n\nRequires a ranged weapon and ammunition. Make one Agility roll and apply it to each creature in the area. Weak: 1 physical damage. Standard: 2 physical damage. Strong: 3 physical damage. Roll once using the worst applicable Boon or Bane among the targets. Each target applies resistance separately. A creature can be affected once per use.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A ranged weapon and ammunition."
     },
     {
@@ -676,7 +676,7 @@
       "name": "Mark the Quarry",
       "classId": "class-warden",
       "lineId": "warden:steady-aim",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** One visible creature within 12 squares.\n\nRequires a ranged weapon and ammunition. Make a Basic Ranged attack as part of this action. After the attack resolves, the target is marked for one day with the glowing dust of a cave mushroom. While marked, you and each ally who can see it gain 2 Boons to any attack against it, ignore partial cover from it, and the target cannot hide. The mark deals no additional damage.\n\n**Duration:** One day.\n\n**Equipment / acquisition:** A ranged weapon and ammunition.\n\nThis ordinary mark is a physical luminous substance. An attack always applies it unless the target cannot be reached; damage immunity does not prevent marking. Cleaning it off takes 1 minute. Completely covering the mark suspends its visual benefits until exposed.\n\n**Frequency:** Once between safe overnight rests."
     },
     {
@@ -692,7 +692,7 @@
       "name": "Wild Partnership",
       "classId": "class-warden",
       "lineId": "warden:beast-speech",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Maneuver · **Attribute:** None\n\n**Target / range / shape:** A willing living beast within 6 squares that can perceive your signal.\n\nOnce per scene, the beast may move up to its Speed and perform one ordinary nonattack task such as fetching, tracking or carrying. This is the beast’s activity for the round rather than an additional turn. Outside these commands the DA portrays its ordinary independent behavior.\n\n**Duration:** Immediate movement and task, or the ordinary time that task needs.\n\n**Equipment / acquisition:** None."
     },
     {
@@ -700,7 +700,7 @@
       "name": "Call the Wild",
       "classId": "class-warden",
       "lineId": "warden:beast-speech",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** None\n\n**Target / range / shape:** One willing wild companion arriving in a visible empty square within 6 squares.\n\n**Magic:** Spell · **SP:** 2\n\nOnce per scene, call your bonded companion with 2 SP. Its profile is: Size Medium; HP 16; Speed 6; physical resistance 1; Brawn +1, Fortitude +1, Agility +1, Guile 0, Knowledge −1, Reason 0; Stability 0. Its natural Main Action attack uses Brawn against an adjacent target for 2/4/6 physical damage; Strong also applies Prone. It has the ordinary movement and basic actions its body can perform. You control its rolls. Once on your turn, command it within 6 squares: your Main Action grants it one Main Action and movement; your Maneuver grants it one Maneuver and movement. It receives no separate combat turn and has no Reaction. Without a command it defends normally but takes no combat actions. It is a living creature, can heal, and uses the normal Dying rules at 0 HP. You can have one bonded companion. Further castings recall that same creature with its current HP and conditions; casting neither restores nor revives it. It remains when uncommanded. If it dies or is released, finding a new willing companion requires a safe overnight rest and the DA’s appropriate wilderness fiction; the bond, not each casting, determines the creature.\n\n**Duration:** Indefinite companionship; summoning is immediate and requires no Sustain.\n\n**Equipment / acquisition:** A free hand."
     },
     {
@@ -716,7 +716,7 @@
       "name": "Through Bramble",
       "classId": "class-warden",
       "lineId": "warden:twin-strike",
-      "level": 25,
+      "level": 3,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** One or two creatures within melee reach.\n\nMake one attack with each of two light melee weapons, one in each hand. Each attack uses your normal attack procedure and deals 1/2/3 physical damage on Weak/Standard/Strong. You can target the same creature with both attacks or one creature with each. After the attacks, gain 1 Boon to defense until the start of your next turn.\n\nOnce on your turn, after resolving both attacks, you may step 1 square to a legal empty square without spending movement or provoking opportunity attacks. Use ordinary terrain and movement restrictions for that step.\n\n**Duration:** Attacks and step immediate; defense Boon until the start of your next turn.\n\n**Equipment / acquisition:** Two light melee weapons, one in each hand."
     },
     {
@@ -724,7 +724,7 @@
       "name": "Death from the Blind Spot",
       "classId": "class-warden",
       "lineId": "warden:twin-strike",
-      "level": 65,
+      "level": 7,
       "rulesMarkdown": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** One creature you have damaged or tracked this scene.\n\nThis ability consumes your Main Action and your movement for the turn. Move up to 6 squares to a square adjacent to the target, ignoring difficult terrain and without provoking. Then make one melee attack with 1 Boon. Weak: 6 physical damage. Standard: 9 physical damage, and the target is Prone. Strong: 12 physical damage, and the target is Prone and Dazed 1. If you cannot reach a square adjacent to the target, you cannot use this ability.\n\n**Duration:** Immediate; Prone and Dazed use their normal rules.\n\n**Equipment / acquisition:** A melee weapon.\n\n**Frequency:** Once per scene."
     }
   ]

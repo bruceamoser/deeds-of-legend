@@ -24,7 +24,7 @@ Pay the listed price to begin studying another discipline. Then follow the costs
 
 ## Signature development
 
-Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may switch signatures under the ordinary retraining rules. Choose a replacement from your class’s options for the same milestone, then apply any interactions between the signatures you know.
 
@@ -35,13 +35,13 @@ You may switch signatures under the ordinary retraining rules. Choose a replacem
 - [Charge](../cards/signature-unbalanced-shoulder-through.md)
 - [Grab and Hurl](../cards/signature-unbalanced-laugh-at-the-fall.md)
 
-## Level 25 choices
+## Level 3 choices
 
 - [Pain Feeds the Fire](../cards/signature-unbalanced-raging-recoil.md)
 - [Rampage](../cards/signature-unbalanced-crush-the-barrier.md)
 - [Over the Top](../cards/signature-unbalanced-fling-the-captive.md)
 
-## Level 65 choices
+## Level 7 choices
 
 - [Deathless Rage](../cards/signature-unbalanced-break-their-grip.md)
 - [Earthbreaker](../cards/signature-unbalanced-scatter-the-line.md)

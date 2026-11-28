@@ -89,5 +89,5 @@
  #v(6pt)#grid(columns:(1fr,1fr),gutter:6pt,field("DP SPENT"),field("DP SAVED"))
  #strip("Ready to play")
  #text(size:9pt)[Record HP, SP, Grit, Speed and capacity. Gather equipment for your techniques, add starting coins and shop. Keep your favorite abilities and spells on the encounter sheet.]
- #v(8pt)#text(size:9pt)[Each later level grants 6 + the new level DP, HP growth and +2 maximum SP. Levels 25 and 65 each offer one signature choice. Levels 3 and 7 each grant one lifetime Grit. Learn your path or spellbook in order. Check each entry’s DP and required level.]
+ #v(8pt)#text(size:9pt)[Each later level grants 6 + the new level DP, HP growth and +2 maximum SP. Levels 3 and 7 each offer one signature choice and one lifetime Grit. Learn your path or spellbook in order. Check each entry’s DP and required level.]
 ])

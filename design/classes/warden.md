@@ -24,7 +24,7 @@ Pay the listed price to begin studying another discipline. Then follow the costs
 
 ## Signature development
 
-Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may switch signatures under the ordinary retraining rules. Choose a replacement from your class’s options for the same milestone, then apply any interactions between the signatures you know.
 
@@ -35,13 +35,13 @@ You may switch signatures under the ordinary retraining rules. Choose a replacem
 - [Beast Speech](../cards/signature-warden-read-the-passing.md)
 - [Twin Strike](../cards/signature-warden-follow-my-footsteps.md)
 
-## Level 25 choices
+## Level 3 choices
 
 - [Volley](../cards/signature-warden-stay-on-the-scent.md)
 - [Wild Partnership](../cards/signature-warden-wild-partnership.md)
 - [Through Bramble](../cards/signature-warden-through-bramble.md)
 
-## Level 65 choices
+## Level 7 choices
 
 - [Mark the Quarry](../cards/signature-warden-turn-the-hunt.md)
 - [Call the Wild](../cards/signature-warden-bring-them-through.md)

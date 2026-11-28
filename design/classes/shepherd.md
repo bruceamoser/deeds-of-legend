@@ -24,7 +24,7 @@ Pay the listed price to begin studying another discipline. Then follow the costs
 
 ## Signature development
 
-Choose one signature at each of levels 1, 25 and 65 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
+Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
 You may switch signatures under the ordinary retraining rules. Choose a replacement from your class’s options for the same milestone, then apply any interactions between the signatures you know.
 
@@ -35,13 +35,13 @@ You may switch signatures under the ordinary retraining rules. Choose a replacem
 - [Steady Voice](../cards/signature-shepherd-ease-the-burden.md)
 - [Borrowed Shape](../cards/signature-shepherd-borrowed-shape.md)
 
-## Level 25 choices
+## Level 3 choices
 
 - [Triage](../cards/signature-shepherd-careful-transfer.md)
 - [The Fold](../cards/signature-shepherd-bring-them-near.md)
 - [Shape of the Wild](../cards/signature-shepherd-shape-of-the-wild.md)
 
-## Level 65 choices
+## Level 7 choices
 
 - [The Shepherd's Call](../cards/signature-shepherd-a-hand-in-darkness.md)
 - [The Shared Cup](../cards/signature-shepherd-restore-composure.md)
