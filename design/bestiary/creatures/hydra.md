@@ -1,10 +1,10 @@
-# Hydra (CV 59)
+# Hydra (CV 68)
 
 *Several long necks rise from a low swamp body, each head tasting a different current of air.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
-**HP:** 42 · **Speed:** 6; swim 6 · **Size:** 2 (2x2 squares) · **Armor DR:** 1
+**HP:** 46 · **Speed:** 6; swim 6 · **Size:** 2 (2x2 squares) · **Armor DR:** 1
 
 **Evasion:** 1 Boon · **Threat:** 1 Bane · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Many-necked strike | Agility | 10 + Grappled 2 / 7 + Grappled 1 / 4 |
+| Many-necked strike | Agility | 12 + Grappled 2 / 8 + Grappled 1 / 4 |
 | Driving strike | Agility | 6 + Push 3 / 4 + Push 1 / 2 |
 
 | Maneuvers | Effect |
@@ -91,20 +91,20 @@ When a visible enemy within 2 squares starts an action that normally provokes an
 **ID:** creature-hydra
 
 
-**Category:** Beast · **Role:** Holder · **CV:** 59
+**Category:** Beast · **Role:** Holder · **CV:** 68
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Many-necked strike | Brawn | 1 Boon | 4 physical damage. | 7 physical damage. Grappled 1. | 10 physical damage. Grappled 2. |
+| Many-necked strike | Brawn | 1 Boon | 4 physical damage. | 8 physical damage. Grappled 1. | 12 physical damage. Grappled 2. |
 | Driving strike | Brawn | 1 Boon | 2 physical damage. | 4 physical damage. Push 1. | 6 physical damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 4/8/12
 
 **Reference type:** physical
 
@@ -116,7 +116,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=4.596, O=13.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=4.596, O=16.383. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [brace ground](../../monster-abilities/brace-ground.md), [driving blow](../../monster-abilities/driving-blow.md), [Second Head Watches](../../monster-abilities/second-head-watches.md), [seizing limbs](../../monster-abilities/seizing-limbs.md).
 

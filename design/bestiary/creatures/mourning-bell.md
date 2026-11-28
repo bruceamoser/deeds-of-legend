@@ -1,10 +1,10 @@
-# Mourning Bell (CV 52)
+# Mourning Bell (CV 55)
 
 *A bronze funeral bell suspended within a drifting shroud of mist, with no visible clapper or bearer. Its tone carries the grief of people denied a proper farewell.*
 
 **Attributes:** Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +1; Reason +2
 
-**HP:** 26 · **Speed:** 0; fly 5 · **Size:** 1 (medium) · **Armor DR:** 2
+**HP:** 29 · **Speed:** 0; fly 5 · **Size:** 1 (medium) · **Armor DR:** 2
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 0
 
@@ -81,7 +81,7 @@ After an attack resolves and deals HP damage to this creature, one visible attac
 **ID:** creature-mourning-bell
 
 
-**Category:** Spirit · **Role:** Area controller · **CV:** 52
+**Category:** Spirit · **Role:** Area controller · **CV:** 55
 
 **Difficulty rationale:** An agile or elusive body warrants attack Banes. Its dangerous attack imposes defense Banes.
 

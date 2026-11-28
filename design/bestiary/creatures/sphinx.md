@@ -1,4 +1,4 @@
-# Sphinx (CV 40)
+# Sphinx (CV 44)
 
 *A lion-bodied keeper with a thoughtful human face rests among inscriptions repaired more often than the surrounding walls.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Verdict of stone | Reason | 9 + Dazed 2 / 6 + Dazed 1 / 3 |
+| Verdict of stone | Reason | 11 + Dazed 2 / 7 + Dazed 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -80,19 +80,19 @@ Before one attack from a visible attacker against this creature is rolled, impos
 **ID:** creature-sphinx
 
 
-**Category:** Beast · **Role:** Disabler · **CV:** 40
+**Category:** Beast · **Role:** Disabler · **CV:** 44
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Verdict of stone | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 9 mental damage. Dazed 2. |
+| Verdict of stone | Reason | 1 Boon | 3 mental damage. | 7 mental damage. Dazed 1. | 11 mental damage. Dazed 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/6/9
+**Reference damage:** 3/7/11
 
 **Reference type:** mental
 
@@ -104,7 +104,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.404, O=6.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.404, O=8.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [Seen It Already](../../monster-abilities/seen-it-already.md), [stunning strike](../../monster-abilities/stunning-strike.md), [watch the opening](../../monster-abilities/watch-the-opening.md).
 

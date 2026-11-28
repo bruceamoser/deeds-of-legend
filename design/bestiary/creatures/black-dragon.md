@@ -1,10 +1,10 @@
-# Black Dragon (CV 84)
+# Black Dragon (CV 104)
 
 *Dark scales shine like wet slate around the long horns of a dragon that smells of peat smoke and drowned timber.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1
 
-**HP:** 48 · **Speed:** 7; swim 8; fly 9 · **Size:** 2 (2x2 squares) · **Armor DR:** 2
+**HP:** 55 · **Speed:** 7; swim 8; fly 9 · **Size:** 2 (2x2 squares) · **Armor DR:** 2
 
 **Evasion:** None · **Threat:** 2 Banes · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Caustic breath | Fortitude | 10 + Slowed 2 / 7 + Slowed 1 / 4 |
+| Caustic breath | Fortitude | 13 + Slowed 2 / 9 + Slowed 1 / 5 |
 | Raking claws | Agility | 8 + Push 3 / 5 + Push 1 / 3 |
 
 | Maneuvers | Effect |
@@ -91,20 +91,20 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-black-dragon
 
 
-**Category:** Dragon · **Role:** Pursuit controller · **CV:** 84
+**Category:** Dragon · **Role:** Pursuit controller · **CV:** 104
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Caustic breath | Brawn | 2 Boons | 4 physical damage. | 7 physical damage. Slowed 1. | 10 physical damage. Slowed 2. |
+| Caustic breath | Brawn | 2 Boons | 5 physical damage. | 9 physical damage. Slowed 1. | 13 physical damage. Slowed 2. |
 | Raking claws | Brawn | 2 Boons | 3 physical damage. | 5 physical damage. Push 1. | 8 physical damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 5/9/13
 
 **Reference type:** physical
 
@@ -116,7 +116,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=15.036. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=20.048. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [driving blow](../../monster-abilities/driving-blow.md), [hampering strike](../../monster-abilities/hampering-strike.md), [Sound the Depths](../../monster-abilities/submerge.md), [Tail Retort](../../monster-abilities/tail-retort.md).
 

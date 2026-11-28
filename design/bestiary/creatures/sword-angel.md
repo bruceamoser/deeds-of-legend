@@ -1,10 +1,10 @@
-# Sword Angel (CV 46)
+# Sword Angel (CV 53)
 
 *A winged champion bears an unadorned blade and armor marked with the places where it chose to stand between others.*
 
 **Attributes:** Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +2; Reason +2
 
-**HP:** 34 · **Speed:** 6; fly 8 · **Size:** 1 (medium) · **Armor DR:** 2\*
+**HP:** 37 · **Speed:** 6; fly 8 · **Size:** 1 (medium) · **Armor DR:** 2\*
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 1
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Merciful edge | Agility | 9 + Push 3 / 6 + Push 1 / 3 |
+| Merciful edge | Agility | 11 + Push 3 / 7 + Push 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -80,19 +80,19 @@ Before one adjacent enemy makes a melee attack against this creature, impose 1 B
 **ID:** creature-sword-angel
 
 
-**Category:** Celestial · **Role:** Displacer · **CV:** 46
+**Category:** Celestial · **Role:** Displacer · **CV:** 53
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Merciful edge | Reason | 1 Boon | 3 radiant damage. | 6 radiant damage. Push 1. | 9 radiant damage. Push 3. |
+| Merciful edge | Reason | 1 Boon | 3 radiant damage. | 7 radiant damage. Push 1. | 11 radiant damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/6/9
+**Reference damage:** 3/7/11
 
 **Reference type:** radiant
 
@@ -104,7 +104,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.404, O=6.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.404, O=8.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [driving blow](../../monster-abilities/driving-blow.md), [shield hunker](../../monster-abilities/shield-hunker.md), [Turn the Blade](../../monster-abilities/turn-the-blade.md).
 

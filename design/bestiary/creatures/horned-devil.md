@@ -1,10 +1,10 @@
-# Horned Devil (CV 46)
+# Horned Devil (CV 53)
 
 *A horned enforcer wears chains arranged like official regalia and carries a ledger protected from every spark.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
-**HP:** 38 · **Speed:** 6; fly 7 · **Size:** 1 (medium) · **Armor DR:** 2
+**HP:** 42 · **Speed:** 6; fly 7 · **Size:** 1 (medium) · **Armor DR:** 2
 
 **Evasion:** None · **Threat:** 2 Banes · **Stability:** 1
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Barbed chain | Agility | 10 + Pull 3 / 7 + Pull 1 / 4 |
+| Barbed chain | Agility | 12 + Pull 3 / 8 + Pull 1 / 4 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -82,19 +82,19 @@ After a visible enemy voluntarily moves from adjacent to this creature and ends 
 **ID:** creature-horned-devil
 
 
-**Category:** Fiend · **Role:** Position hunter · **CV:** 46
+**Category:** Fiend · **Role:** Position hunter · **CV:** 53
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Barbed chain | Brawn | 2 Boons | 4 physical damage. | 7 physical damage. Pull 1. | 10 physical damage. Pull 3. |
+| Barbed chain | Brawn | 2 Boons | 4 physical damage. | 8 physical damage. Pull 1. | 12 physical damage. Pull 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 4/8/12
 
 **Reference type:** physical
 
@@ -106,7 +106,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=7.518. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=9.024. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [binding circle](../../monster-abilities/binding-circle.md), [dragging strike](../../monster-abilities/dragging-strike.md), [Hook the Retreat](../../monster-abilities/hook-the-retreat.md).
 

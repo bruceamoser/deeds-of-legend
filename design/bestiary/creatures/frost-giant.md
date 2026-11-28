@@ -1,4 +1,4 @@
-# Frost Giant (CV 44)
+# Frost Giant (CV 47)
 
 *Braids stiff with frost hang over a giant's blue-gray mail, and its breath turns nearby grass white.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Rimed axe | Fortitude | 10 + Freezing 2 / 7 + Freezing 1 / 4 |
+| Rimed axe | Fortitude | 12 + Freezing 2 / 8 + Freezing 1 / 4 |
 | Thrown stone | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
@@ -87,20 +87,20 @@ Before one physical ranged attack from a visible attacker against this creature 
 **ID:** creature-frost-giant
 
 
-**Category:** Giant · **Role:** Cold controller · **CV:** 44
+**Category:** Giant · **Role:** Cold controller · **CV:** 47
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Rimed axe | Brawn | 1 Boon | 4 cold damage. | 7 cold damage. Freezing 1. | 10 cold damage. Freezing 2. |
+| Rimed axe | Brawn | 1 Boon | 4 cold damage. | 8 cold damage. Freezing 1. | 12 cold damage. Freezing 2. |
 | Thrown stone | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. | 7 physical damage. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 4/8/12
 
 **Reference type:** cold
 
@@ -112,7 +112,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.000, O=7.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.000, O=9.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [Bat Aside the Missile](../../monster-abilities/bat-aside-the-missile.md), [brace ground](../../monster-abilities/brace-ground.md), [elemental burn](../../monster-abilities/elemental-burn.md).
 

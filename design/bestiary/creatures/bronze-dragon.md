@@ -1,10 +1,10 @@
-# Bronze Dragon (CV 90)
+# Bronze Dragon (CV 111)
 
 *Salt has darkened the ridges of a bronze dragon whose curiosity draws it toward ships, arguments and unfinished songs.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1
 
-**HP:** 48 · **Speed:** 7; swim 8; fly 9 · **Size:** 2 (2x2 squares) · **Armor DR:** 2
+**HP:** 55 · **Speed:** 7; swim 8; fly 9 · **Size:** 2 (2x2 squares) · **Armor DR:** 2
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Thunderous breath | Fortitude | 10 + Deafened 2 / 7 + Deafened 1 / 4 |
+| Thunderous breath | Fortitude | 13 + Deafened 2 / 9 + Deafened 1 / 5 |
 | Raking claws | Agility | 8 + Push 3 / 5 + Push 1 / 3 |
 
 | Maneuvers | Effect |
@@ -91,20 +91,20 @@ After an adjacent attacker's attack resolves and deals HP damage to this creatur
 **ID:** creature-bronze-dragon
 
 
-**Category:** Dragon · **Role:** Sound disruptor · **CV:** 90
+**Category:** Dragon · **Role:** Sound disruptor · **CV:** 111
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Thunderous breath | Brawn | 1 Boon | 4 physical damage. | 7 physical damage. Deafened 1. | 10 physical damage. Deafened 2. |
+| Thunderous breath | Brawn | 1 Boon | 5 physical damage. | 9 physical damage. Deafened 1. | 13 physical damage. Deafened 2. |
 | Raking claws | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. Push 1. | 8 physical damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 4/7/10
+**Reference damage:** 5/9/13
 
 **Reference type:** physical
 
@@ -116,7 +116,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.404, O=13.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.404, O=18.383. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [deafening strike](../../monster-abilities/deafening-strike.md), [driving blow](../../monster-abilities/driving-blow.md), [Ride the Current](../../monster-abilities/read-the-current.md), [Tail Retort](../../monster-abilities/tail-retort.md).
 

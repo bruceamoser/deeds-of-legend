@@ -1,4 +1,4 @@
-# Chorus Maw (CV 37)
+# Chorus Maw (CV 41)
 
 *A low mound of mouths and mismatched eyes repeats fragments of conversations that no living witness remembers.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Many-mouthed chorus | Reason | 7 + Dazed 2 / 5 + Dazed 1 / 3 |
+| Many-mouthed chorus | Reason | 9 + Dazed 2 / 6 + Dazed 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -75,19 +75,19 @@ Move up to 2 squares using a printed movement mode without provoking. Normal ter
 **ID:** creature-chorus-maw
 
 
-**Category:** Aberration · **Role:** Disabler · **CV:** 37
+**Category:** Aberration · **Role:** Disabler · **CV:** 41
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Many-mouthed chorus | Reason | 1 Boon | 3 mental damage. | 5 mental damage. Dazed 1. | 7 mental damage. Dazed 2. |
+| Many-mouthed chorus | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 9 mental damage. Dazed 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/5/7
+**Reference damage:** 3/6/9
 
 **Reference type:** mental
 
@@ -97,7 +97,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=5.000, O=11.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=5.000, O=13.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [echo step](../../monster-abilities/echo-step.md), [stunning strike](../../monster-abilities/stunning-strike.md).
 

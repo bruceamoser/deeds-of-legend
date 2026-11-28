@@ -1,10 +1,10 @@
-# Winter Wolf (CV 46)
+# Winter Wolf (CV 53)
 
 *A white wolf speaks through teeth furred with frost and leaves no melted prints even on sunlit snow.*
 
 **Attributes:** Brawn +0; Fortitude +0; Agility +2; Guile +1; Knowledge +0; Reason +1
 
-**HP:** 26 · **Speed:** 8 · **Size:** 1 (medium) · **Armor DR:** 0\*
+**HP:** 29 · **Speed:** 8 · **Size:** 1 (medium) · **Armor DR:** 0\*
 
 **Evasion:** 1 Bane · **Threat:** 1 Bane · **Stability:** 0
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Rime breath | Fortitude | 8 + Freezing 2 / 5 + Freezing 1 / 3 |
+| Rime breath | Fortitude | 10 + Freezing 2 / 6 + Freezing 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -87,19 +87,19 @@ Make up to 3 connected empty ground squares within 3 squares difficult terrain f
 **ID:** creature-winter-wolf
 
 
-**Category:** Beast · **Role:** Cold controller · **CV:** 46
+**Category:** Beast · **Role:** Cold controller · **CV:** 53
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Rime breath | Brawn | 1 Boon | 3 cold damage. | 5 cold damage. Freezing 1. | 8 cold damage. Freezing 2. |
+| Rime breath | Brawn | 1 Boon | 3 cold damage. | 6 cold damage. Freezing 1. | 10 cold damage. Freezing 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/5/8
+**Reference damage:** 3/6/10
 
 **Reference type:** cold
 
@@ -111,7 +111,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=4.404, O=11.901. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=4.404, O=14.497. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [blood scent](../../monster-abilities/blood-scent.md), [elemental burn](../../monster-abilities/elemental-burn.md), [Follow the Pack](../../monster-abilities/follow-the-pack.md), [Lay the Rime](../../monster-abilities/lay-the-rime.md).
 

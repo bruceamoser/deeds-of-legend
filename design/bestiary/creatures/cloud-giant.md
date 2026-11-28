@@ -1,4 +1,4 @@
-# Cloud Giant (CV 36)
+# Cloud Giant (CV 39)
 
 *A pale giant wears layers of embroidered cloth that drift in a breeze no one else can feel.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Cloudstone mace | Agility | 9 + Push 3 / 6 + Push 1 / 3 |
+| Cloudstone mace | Agility | 11 + Push 3 / 7 + Push 1 / 3 |
 | Thrown stone | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
@@ -82,20 +82,20 @@ Place a veil in up to 3 connected visible squares within 3 squares until its nex
 **ID:** creature-cloud-giant
 
 
-**Category:** Giant · **Role:** Displacer · **CV:** 36
+**Category:** Giant · **Role:** Displacer · **CV:** 39
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Cloudstone mace | Brawn | 1 Boon | 3 physical damage. | 6 physical damage. Push 1. | 9 physical damage. Push 3. |
+| Cloudstone mace | Brawn | 1 Boon | 3 physical damage. | 7 physical damage. Push 1. | 11 physical damage. Push 3. |
 | Thrown stone | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. | 7 physical damage. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/6/9
+**Reference damage:** 3/7/11
 
 **Reference type:** physical
 
@@ -105,7 +105,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=3.404, O=5.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=3.404, O=7.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [driving blow](../../monster-abilities/driving-blow.md), [mist veil](../../monster-abilities/mist-veil.md).
 

@@ -4,7 +4,7 @@
 
 **Attributes:** Brawn +1; Fortitude +1; Agility +0; Guile +0; Knowledge +0; Reason +1
 
-**HP:** 16 · **Speed:** 5 · **Size:** 1 (medium) · **Armor DR:** 2
+**HP:** 14 · **Speed:** 5 · **Size:** 1 (medium) · **Armor DR:** 2
 
 **Evasion:** None · **Threat:** None · **Stability:** 0
 
@@ -99,7 +99,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Expected targets:** 1
 
-**Utility factor:** 1.3
+**Utility factor:** 1.4
 
 **Action review (#1279):** U 1.2 → 1.3: Maneuver allowance +0, Reaction allowance +0.1. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.
 

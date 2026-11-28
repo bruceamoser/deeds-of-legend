@@ -1,4 +1,4 @@
-# Gate Archon (CV 47)
+# Gate Archon (CV 51)
 
 *A broad celestial sentinel wears a gate's geometry in its armor, with keys that ring only when a boundary is crossed.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Threshold hammer | Fortitude | 9 + Push 3 / 6 + Push 1 / 3 |
+| Threshold hammer | Fortitude | 11 + Push 3 / 7 + Push 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -82,19 +82,19 @@ Before one visible willing ally within 3 squares takes damage from an attack, gr
 **ID:** creature-gate-archon
 
 
-**Category:** Celestial · **Role:** Displacer · **CV:** 47
+**Category:** Celestial · **Role:** Displacer · **CV:** 51
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Threshold hammer | Reason | 1 Boon | 3 radiant damage. | 6 radiant damage. Push 1. | 9 radiant damage. Push 3. |
+| Threshold hammer | Reason | 1 Boon | 3 radiant damage. | 7 radiant damage. Push 1. | 11 radiant damage. Push 3. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 3/6/9
+**Reference damage:** 3/7/11
 
 **Reference type:** radiant
 
@@ -106,7 +106,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.162, O=6.894. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.162, O=8.191. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [binding circle](../../monster-abilities/binding-circle.md), [driving blow](../../monster-abilities/driving-blow.md), [Sheltering Light](../../monster-abilities/sheltering-light.md).
 

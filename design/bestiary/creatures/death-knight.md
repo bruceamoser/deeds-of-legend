@@ -1,4 +1,4 @@
-# Death Knight (CV 60)
+# Death Knight (CV 65)
 
 *Burned heraldry marks a knight whose armor has become a walking tomb. Every salute is exact, every promise remembered.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Oath-blackened sword | Fortitude | 11 + Frightened 2 of this creature / 8 + Frightened 1 of this creature / 5 |
+| Oath-blackened sword | Fortitude | 13 + Frightened 2 of this creature / 9 + Frightened 1 of this creature / 5 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -82,19 +82,19 @@ Before one adjacent enemy makes a melee attack against this creature, impose 1 B
 **ID:** creature-death-knight
 
 
-**Category:** Undead · **Role:** Fear controller · **CV:** 60
+**Category:** Undead · **Role:** Fear controller · **CV:** 65
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Oath-blackened sword | Brawn | 2 Boons | 5 Life damage. | 8 Life damage. Frightened 1 of this creature. | 11 Life damage. Frightened 2 of this creature. |
+| Oath-blackened sword | Brawn | 2 Boons | 5 Life damage. | 9 Life damage. Frightened 1 of this creature. | 13 Life damage. Frightened 2 of this creature. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 
 ### CV worksheet
 
-**Reference damage:** 5/8/11
+**Reference damage:** 5/9/13
 
 **Reference type:** Life
 
@@ -106,7 +106,7 @@ Use the attributes above for defenses named by incoming attacks. Same targeting,
 
 **Regeneration per turn:** 0
 
-Reference I=2.162, O=9.518. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
+Reference I=2.162, O=11.024. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.
 
 **Ability sources:** [dread cry](../../monster-abilities/dread-cry.md), [lifeless body](../../monster-abilities/lifeless-body.md), [shield hunker](../../monster-abilities/shield-hunker.md), [Turn the Blade](../../monster-abilities/turn-the-blade.md).
 

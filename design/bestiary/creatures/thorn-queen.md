@@ -1,4 +1,4 @@
-# Thorn Queen (CV 36)
+# Thorn Queen (CV 40)
 
 *A regal woodland fey with branchlike antlers and a gown of living leaves and briars. Her authority binds a particular place and its promises, not every creature of the forest.*
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Thorn lash | Agility | 8/6/4 |
+| Thorn lash | Agility | 10/7/4 |
 | Root snare | Agility | 0 + Difficult terrain until next turn; Slowed 2 / 0 + Difficult terrain until next turn; Slowed 1 / 0 + Difficult terrain until next turn |
 
 | Maneuvers | Effect |
@@ -93,13 +93,13 @@ Choose up to 3 connected difficult-terrain ground squares within 3 squares; they
 **ID:** creature-thorn-queen
 
 
-**Category:** Fey · **Role:** Territory controller · **CV:** 36
+**Category:** Fey · **Role:** Territory controller · **CV:** 40
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Thorn lash | Guile | 1 Boon | 4 physical damage. | 6 physical damage. | 8 physical damage. |
+| Thorn lash | Guile | 1 Boon | 4 physical damage. | 7 physical damage. | 10 physical damage. |
 | Root snare | Reason | 1 Boon | No damage. Difficult terrain until next turn. | No damage. Difficult terrain until next turn; Slowed 1. | No damage. Difficult terrain until next turn; Slowed 2. |
 
 The incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.
@@ -109,7 +109,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** An agile or elusive body warrants attack Banes. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 4/6/8
+**Reference damage:** 4/7/10
 
 **Reference type:** physical
 
@@ -121,7 +121,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=3.404, O=5.596. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=3.404, O=6.894. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [Barbed Recoil](../../monster-abilities/barbed-recoil.md), [Weave the Roots](../../monster-abilities/root-bridge.md), [root snare](../../monster-abilities/root-snare.md).
 

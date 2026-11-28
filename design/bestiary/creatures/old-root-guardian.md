@@ -1,10 +1,10 @@
-# Old Root Guardian (CV 52)
+# Old Root Guardian (CV 60)
 
 *An ancient living tree with a broad trunk, heavy root limbs and a crown large enough to shelter birds. It is a guardian of a particular grove, capable of patience as well as immense force.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility -1; Guile +0; Knowledge +1; Reason +2
 
-**HP:** 40 · **Speed:** 4 · **Size:** 3 (3x3 squares) · **Armor DR:** 2
+**HP:** 44 · **Speed:** 4 · **Size:** 3 (3x3 squares) · **Armor DR:** 2
 
 **Evasion:** 1 Boon · **Threat:** 1 Bane · **Stability:** 2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Branch sweep | Agility | 9 + Push each 4 / 6 + Push each 2 / 4 |
+| Branch sweep | Agility | 11 + Push each 4 / 7 + Push each 2 / 4 |
 | Root snare | Agility | 0 + Difficult terrain until next turn; Slowed 2 / 0 + Difficult terrain until next turn; Slowed 1 / 0 + Difficult terrain until next turn |
 
 | Maneuvers | Effect |
@@ -92,13 +92,13 @@ Choose up to 3 connected difficult-terrain ground squares within 3 squares; they
 **ID:** creature-old-root-guardian
 
 
-**Category:** Plant · **Role:** Ancient guardian · **CV:** 52
+**Category:** Plant · **Role:** Ancient guardian · **CV:** 60
 
 ### Creature-roll reference
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Branch sweep | Brawn | 1 Boon | 4 physical damage. | 6 physical damage. Push each 2. | 9 physical damage. Push each 4. |
+| Branch sweep | Brawn | 1 Boon | 4 physical damage. | 7 physical damage. Push each 2. | 11 physical damage. Push each 4. |
 | Root snare | Reason | 1 Boon | No damage. Difficult terrain until next turn. | No damage. Difficult terrain until next turn; Slowed 1. | No damage. Difficult terrain until next turn; Slowed 2. |
 
 The incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.
@@ -108,7 +108,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Difficulty rationale:** A slow or broad exposed body gives the attacker a Boon. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 4/6/9
+**Reference damage:** 4/7/11
 
 **Reference type:** physical
 
@@ -120,7 +120,7 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 **Regeneration per turn:** 0
 
-Reference I=3.596, O=11.901. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=3.596, O=14.497. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [Weave the Roots](../../monster-abilities/root-bridge.md), [root snare](../../monster-abilities/root-snare.md), [sweeping attack](../../monster-abilities/sweeping-attack.md).
 
