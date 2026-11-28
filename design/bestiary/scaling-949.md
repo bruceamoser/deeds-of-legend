@@ -99,3 +99,41 @@ the published roster.
 5. Recompute each profile's CV, retest mixed encounters and party sizes, and
    update the worksheet, DA guide, and generated Foundry catalog from the
    reviewed creature sources.
+
+## First roster-wide comparison
+
+Run the comparison for each benchmark and repeat with the party's own attack
+profiles. This example isolates hero HP growth by using the same reference
+attack and defenses at every level.
+
+```sh
+python3 design/bestiary/calibrate.py --level 100 --hero-hp-growth 4 \
+  --hero-fortitude 1 --hero-physical-dr 1 --attack-attribute 1 \
+  --defense-attribute 1 --hero-attack 3 5 7
+```
+
+| Profile | HP | Seed CV | Equivalent reference attacks to defeat | Level 1 HP per primary hit | Level 100 HP per primary hit |
+|---|---:|---:|---:|---:|---:|
+| Trail Hound | 8 | 5 | 1.60 | 8.83% | 0.32% |
+| Blink Hound | 11 | 9 | 2.20 | 14.41% | 0.53% |
+| Frost Hound | 15 | 16 | 3.00 | 33.33% | 1.22% |
+| Goblin Scrapper | 8 | 8 | 1.82 | 14.41% | 0.53% |
+| Shield Soldier | 16 | 17 | 5.33 | 21.08% | 0.77% |
+| Bridge Troll | 26 | 24 | 6.50 | 30.64% | 1.12% |
+| Red Dragon | 56 | 104 | 25.90 | 50.25% | 1.83% |
+
+The comparison uses the creature's printed primary damage and the reference
+hero's physical resistance. It measures expected damage to one target. It
+excludes regeneration, reactions, defense Maneuvers, nonphysical resistances,
+conditions, simultaneous targets, and healing. Equivalent attacks are HP
+divided by expected damage, which is a comparison measure rather than the
+expected number of attacks in a live fight.
+
+The first hound encounter to test is a Trail Hound and two Blink Hounds
+(23 CV). Compare it to a Frost Hound and a Trail Hound (21 CV) on the same
+map. Record how many attacks the party can reach, how often the Blink Hounds
+escape an attacker's reach, and how many heroes change routes due to Slowed.
+For the shield formation, record separately whether Shield Hunker and Defend
+were active. For the troll, record regeneration before and after discovery of its
+counter. For the dragon, record actual targets per action, the number of
+effective hero attacks, and where terrain changes either count.

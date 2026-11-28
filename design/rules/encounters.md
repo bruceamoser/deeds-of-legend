@@ -55,7 +55,7 @@ estimate unreliable. Record uncertainty rather than publishing false precision.
 4. Test 3-, 4- and 5-character parties and easy/hard/extreme multipliers. Include
    open and obstructed terrain; party-size scaling may need an enemy-count warning.
 5. Add control, healing and summons one feature at a time; refine U or replace the
-   seed metric if it fails. Then repeat at levels 3 and 7 and intermediate levels.
+   seed metric if it fails. Then repeat across levels 1–100, including immediately before and after levels 25 and 65.
 
 Until those tests exist, CV and B(L) remain uncalibrated. The procedure is ready to
 support bestiary development; numerical encounter guarantees are not.
