@@ -132,7 +132,6 @@ deliberate omissions and the limits of its CV estimates.
 | [Stunning Strike](stunning-strike.md) | Main Action |
 | [Sweeping Attack](sweeping-attack.md) | Main Action |
 | [Tail Retort](tail-retort.md) | Reaction |
-| [Slip the Leash](blink-hound-slip-the-leash.md) | Reaction |
 | [Take the Scent](trail-hound-take-the-scent.md) | Maneuver |
 | [Threatening Roar](hill-ogre-threatening-roar.md) | Maneuver |
 | [Thunderclap](thunderclap.md) | Maneuver |

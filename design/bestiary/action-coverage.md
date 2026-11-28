@@ -288,8 +288,6 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Thought Leech](creatures/thought-leech.md) | 1 → 1 | 0 → 0 | 20 → 20 | Borrowed voices and disabling attacks are already a complete parasite package. |
 | [Lich — Tomb Sage](creatures/tomb-sage.md) | 0 → 1 | 1 → 2 | 45 → 50 | Add Reproach the Caster, Study the Opening. |
 | [Trail Hound](creatures/trail-hound.md) | 1 → 1 | 0 → 0 | 5 → 5 | Scent tracking is its useful specialty; keep a level-1 tracking companion simple. |
-| [Frost Hound](creatures/frost-hound.md) | 1 → 1 | 0 → 0 | 16 → 16 | Frost variant trades on distinct movement control. |
-| [Blink Hound](creatures/blink-hound.md) | 1 → 1 | 0 → 1 | 9 → 9 | Blink variant trades on distinct movement control. |
 | [Unicorn](creatures/unicorn.md) | 1 → 1 | 0 → 1 | 24 → 25 | Add Sheltering Light. |
 | [Vampire Spawn](creatures/vampire-spawn.md) | 1 → 1 | 0 → 1 | 22 → 24 | Add Recoil into Shadow. |
 | [Veteran Captain](creatures/veteran-captain.md) | 2 → 2 | 0 → 1 | 27 → 29 | Add Cover a Companion. |
