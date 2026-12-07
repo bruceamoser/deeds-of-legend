@@ -51,6 +51,10 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Focus:** The creature uses a living root in place of a free hand.
+
+**Cost:** 2 SP.
+
 **Limit:** Grounded creatures only. Terrain lasts until the start of this creature’s next turn; conditions decay normally. No entry damage or repeated attack.
 
 ### Weave the Roots
@@ -60,6 +64,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 Choose up to 3 connected difficult-terrain ground squares within 3 squares; they count as normal terrain until its next turn. Requires soil or living vegetation; cannot bridge empty space or bypass occupied squares.
 
 ### General details
+
+**Spell reserve:** 6 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

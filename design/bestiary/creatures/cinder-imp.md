@@ -18,7 +18,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 | Main Actions | Defense | Damage |
 |---|---|---|
-| Basic Melee | Agility | 5/3/2 |
+| Basic Melee | Agility | 3/2/1 |
 | Tail sting | Agility | 4 + Poisoned 2 / 2 + Poisoned 1 / 1 |
 
 | Maneuvers | Effect |

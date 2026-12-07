@@ -38,6 +38,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Cost:** 1 SP.
+
 ### Rattle of the Grave
 
 *A dry sound rises from the corpse, like someone knocking from inside a coffin.*
@@ -45,6 +47,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 One creature within 2 squares that can hear it gains Frightened 1 of this creature. Once per turn; no damage.
 
 ### General details
+
+**Spell reserve:** 4 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

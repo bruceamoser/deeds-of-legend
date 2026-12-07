@@ -43,6 +43,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Cost:** 2 SP.
+
 ### Seen It Already
 
 *It starts moving a heartbeat before the strike, following a future the attacker has not yet reached.*
@@ -56,6 +58,8 @@ Before one attack from a visible attacker against this creature is rolled, impos
 Its next attack before the end of this turn imposes 1 additional Bane on player defense, or gains 1 Boon when player-controlled. One attack only; no stacking with itself.
 
 ### General details
+
+**Spell reserve:** 10 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

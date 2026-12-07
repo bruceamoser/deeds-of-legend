@@ -42,11 +42,15 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Cost:** 1 SP.
+
 ### Spell Screen
 
 Before one spell against it resolves, impose 1 Bane on that player attack (or give its controller 1 defense Boon). For one player AoE roll, include this when choosing worst-case modifiers. Does not cancel the spell.
 
 ### General details
+
+**Spell reserve:** 5 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 
@@ -62,7 +66,7 @@ Before one spell against it resolves, impose 1 Bane on that player attack (or gi
 
 **Purpose:** Protect a secret, settle a debt, or prove an underestimated talent.
 
-**Tactics and retreat:** Burn a clustered approach and use Spell Screen against a rival caster.
+**Tactics and retreat:** Burn the first foe in the doorway and use Spell Screen against a rival caster.
 
 **Counterplay and conversation:** Close the distance or offer a way out that preserves their pride.
 

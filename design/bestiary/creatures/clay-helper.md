@@ -18,7 +18,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 | Main Actions | Defense | Damage |
 |---|---|---|
-| Basic Melee | Agility | 5/3/2 |
+| Basic Melee | Agility | 2/1/1 |
 | Clay palm | Agility | 3/2/1 |
 
 | Maneuvers | Effect |
@@ -34,6 +34,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 ### Clay palm
 
 **Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.
+
+Instead of striking, the helper can use this Main to clear one adjacent square of loose rubble or push an unattended object of up to 4 Bulk one square along the ground. It needs both hands and cannot move an occupied object.
 
 ### General details
 
@@ -53,7 +55,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Purpose:** Complete one simple assigned task.
 
-**Tactics and retreat:** Use Force to clear a route; strike only if commanded or threatened.
+**Tactics and retreat:** Use Clay palm to clear a route; strike only if commanded or threatened.
 
 **Counterplay and conversation:** Give a valid instruction or show the maker’s token.
 

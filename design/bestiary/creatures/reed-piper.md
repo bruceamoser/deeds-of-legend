@@ -42,6 +42,10 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Focus:** The creature uses its reed pipe in place of a free hand.
+
+**Cost:** 1 SP.
+
 ### Keep the Rhythm
 
 *A familiar rhythm cuts through panic and brings one companion back to the moment.*
@@ -49,6 +53,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 One willing ally within 3 squares that can hear it reduces either Frightened or Dazed by 1. Once per turn. This does not recalculate action categories already selected at turn start.
 
 ### General details
+
+**Spell reserve:** 4 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 
