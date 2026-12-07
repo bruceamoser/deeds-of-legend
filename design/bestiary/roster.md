@@ -88,7 +88,7 @@ Use the [family finder](families.md) for classic names and related variants, or 
 | [Glass Sentinel](creatures/glass-sentinel.md) | Spell guard | 16 | 15 | Construct 3 |
 | [Iron Gatekeeper](creatures/iron-gatekeeper.md) | Heavy guardian | 34 | 44 | Construct 7 |
 | [Stone Golem](creatures/stone-golem.md) | Displacer | 40 | 45 | Construct 7 |
-| [Walking Furnace](creatures/walking-furnace.md) | Area artillery | 30 | 34 | Construct 7 |
+| [Walking Furnace](creatures/walking-furnace.md) | Area artillery | 30 | 41 | Construct 7 |
 
 ## Dragon
 

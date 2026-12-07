@@ -40,6 +40,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Limit:** Spell: provokes when cast beside an enemy.
 
+**Cost:** 1 SP.
+
 ### Scatter Embers
 
 *A spray of glowing cinders hangs between the creature and its pursuer.*
@@ -47,6 +49,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 One adjacent creature gains Burning 1. Once per turn; no immediate damage. The condition uses normal resistance and decay.
 
 ### General details
+
+**Spell reserve:** 4 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.
 

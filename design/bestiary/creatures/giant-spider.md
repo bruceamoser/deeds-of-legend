@@ -73,7 +73,7 @@ Move up to 3 squares along existing web on a supporting surface, using its print
 
 **Purpose:** Keep prey from reaching the edge of its web.
 
-**Tactics and retreat:** Cast web from above, then bite a slowed target; abandon a burning web.
+**Tactics and retreat:** Start on a web that can bear its weight. Use Web cast from above to slow one target, then scuttle along the existing strands to bite. Abandon a burning web.
 
 **Counterplay and conversation:** Cut a clear route and threaten the supporting strands.
 

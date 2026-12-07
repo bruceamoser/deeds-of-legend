@@ -106,6 +106,17 @@ Cards define exceptional capabilities and area dimensions. Use the shared
 [session rules](../rules/session-resolution.md) for ordinary hiding, falling,
 interruption and movement; creature categories add no unprinted rules.
 
+An ordinary creature with a printed spell reserve starts with that many SP. Track its
+remaining SP between encounters. A safe overnight rest refills the reserve.
+Use a free hand or the focus specified by the spell. Check the spell’s cost and legal target when declaring it. Resolve any opportunity
+attack for casting. If the caster remains capable, the target is still legal and
+the reserve covers the cost, pay once and resolve the spell. An interrupted cast
+costs no SP. A creature that cannot afford a spell can choose another legal Main,
+including Basic Melee. An unsummoned creature uses its own reserve whoever controls it.
+
+Use the separate summoned form’s card and its command and payment instructions.
+Ordinary creature reserves belong to the unsummoned profile.
+
 **Summoned healing:** the controller pays a summoned
 healer’s printed SP cost instead of the summon, once, before resolution. The controller
 must have enough SP. The summon uses its

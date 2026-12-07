@@ -1,4 +1,4 @@
-# Walking Furnace (CV 34)
+# Walking Furnace (CV 41)
 
 *A mobile foundry furnace on thick iron legs, with a bellows chest and a hinged firebox mouth. Old production orders still govern the heat and weight of its machinery.*
 
@@ -19,8 +19,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Iron ram | Agility | 7/5/3 |
 | Furnace breath | Agility | 8 + Burning 2 / 6 + Burning 1 / 4 |
+| Iron ram | Agility | 7/5/3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -34,10 +34,6 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 ## Details
 
-### Iron ram
-
-**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.
-
 ### Furnace breath
 
 *Its chest swells and light leaks between its teeth; there is one terrible instant to scatter.*
@@ -47,6 +43,10 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 **Weak defense:** Burning 2. **Standard defense:** Burning 1.
 
 **Limit:** Cannot use this attack on consecutive turns, regardless of result.
+
+### Iron ram
+
+**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.
 
 ### Stoke the Core
 
@@ -95,13 +95,13 @@ After an adjacent attacker deals HP damage to this creature, spend Reaction to a
 **ID:** creature-walking-furnace
 
 
-**Category:** Construct · **Role:** Area artillery · **CV:** 34
+**Category:** Construct · **Role:** Area artillery · **CV:** 41
 
 **Difficulty rationale:** A slow or broad exposed body gives the attacker a Boon. Its dangerous attack imposes defense Banes.
 
-**Reference damage:** 3/5/7
+**Reference damage:** 4/6/8
 
-**Reference type:** physical
+**Reference type:** fire
 
 **Expected targets:** 1
 
@@ -109,9 +109,11 @@ After an adjacent attacker deals HP damage to this creature, spend Reaction to a
 
 **Action review (#1279):** U 1.55 → 1.8: Maneuver allowance +0.1, Reaction allowance +0.15. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.
 
+The reference uses Furnace breath against one target. Across two turns with Stoke, one target in the cone followed by an Iron ram averages 6.596 immediate damage per turn against the reference hero. Catching two targets with breath raises this to 10.394. The breath cannot be used on consecutive turns.
+
 **Regeneration per turn:** 0
 
-Reference I=3.596, O=4.596. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
+Reference I=3.596, O=6.596. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
 **Ability sources:** [breath](../../monster-abilities/breath.md), [Heated Hide](../../monster-abilities/heated-hide.md), [lifeless body](../../monster-abilities/lifeless-body.md), [Stoke the Core](../../monster-abilities/stoke-the-core.md).
 

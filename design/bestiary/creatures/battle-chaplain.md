@@ -39,7 +39,9 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 ### Battle Mending
 
-One adjacent living ally; free hand. Pay 1 SP first; the creature has a 6 SP reserve and must have enough to pay. A player rolls this creature’s Reason: Weak heals 3, Standard 6, Strong 9 HP. Life resistance reduces healing, minimum 1. This spell provokes. Against a healing-harmed target instead, use Fortitude defense: Weak takes 9, Standard 6, Strong 3 Life damage. Same cost; no healing riders.
+**Cost:** 1 SP.
+
+One adjacent living ally; free hand. A player rolls this creature’s Reason: Weak heals 3, Standard 6, Strong 9 HP. Life resistance reduces healing, minimum 1. Resolve any opportunity attack first. If the caster can still cast and pay, spend the SP before resolving the spell. Against a healing-harmed target instead, use Fortitude defense: Weak takes 9, Standard 6, Strong 3 Life damage. Same cost; no healing riders.
 
 ### Warding Light
 
@@ -48,6 +50,8 @@ One adjacent living ally; free hand. Pay 1 SP first; the creature has a 6 SP res
 One willing ally within 3 squares reduces Frightened by 1. Until this creature’s next turn, that ally also has 1 Boon on its next defense against a mental attack; for an NPC ally, impose 1 Bane on that player attack. Consumed even if canceled; does not stack with itself.
 
 ### General details
+
+**Spell reserve:** 6 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

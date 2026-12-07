@@ -43,6 +43,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Cost:** 2 SP.
+
 ### Answering Lament
 
 *Its outline shudders with the injury and a grieving note rises from somewhere behind the attacker.*
@@ -50,6 +52,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 After an attack resolves and deals HP damage to this creature, one visible attacker within 3 squares that can hear it gains Frightened 2 of this creature. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible.
 
 ### General details
+
+**Spell reserve:** 8 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

@@ -47,6 +47,10 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Focus:** The creature uses its gaze in place of a free hand.
+
+**Cost:** 2 SP.
+
 **Limit:** The target may avert its eyes before this resolves until its next turn: this gaze cannot target it, but it has 1 Bane on attacks against this creature and defenses against its attacks. No permanent petrification.
 
 ### Warning Hiss
@@ -56,6 +60,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 Before one adjacent enemy that can hear it makes a melee attack against this creature, impose 1 Bane on that attack. Against an NPC attack, grant 1 Boon to its defense instead. No Frightened condition, extra gaze or counterattack is granted.
 
 ### General details
+
+**Spell reserve:** 6 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

@@ -43,6 +43,10 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Focus:** The creature uses its singing voice in place of a free hand.
+
+**Cost:** 2 SP.
+
 ### Sound the Depths
 
 *It slips beneath the surface with scarcely a ripple.*
@@ -56,6 +60,8 @@ Move up to 2 squares using its printed swim speed without provoking from one vis
 One willing ally within 3 squares that can hear it reduces either Frightened or Dazed by 1. Once per turn. This does not recalculate action categories already selected at turn start.
 
 ### General details
+
+**Spell reserve:** 6 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

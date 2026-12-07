@@ -41,6 +41,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Limit:** Spell: provokes when cast beside an enemy.
 
+**Cost:** 2 SP.
+
 ### Ride the Current
 
 *It catches a moving seam of water and lets the current carry its weight.*
@@ -54,6 +56,8 @@ While in water, move up to 3 squares using its printed swim speed without provok
 Before one spell attack against this creature resolves, impose 1 Bane on that attack roll (or grant 1 defense Boon to its player controller). The protection belongs to this creature. For a player’s single AoE attack roll, include it when finding the worst target modifiers, as normal; do not make a separate roll or rescore outcomes for other targets. If players defend separately against an NPC area, it benefits only its own recipient. This is defensive interference, not cancellation; the resulting spell outcome still resolves.
 
 ### General details
+
+**Spell reserve:** 8 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.
 

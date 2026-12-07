@@ -18,7 +18,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 | Main Actions | Defense | Damage |
 |---|---|---|
-| Basic Melee | Agility | 5/3/2 |
+| Basic Melee | Agility | 3/2/1 |
 | Clutching hands | Agility | 3 + Grappled 2 / 2 + Grappled 1 / 1 |
 
 | Maneuvers | Effect |

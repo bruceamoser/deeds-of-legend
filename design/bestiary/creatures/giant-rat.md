@@ -18,7 +18,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 | Main Actions | Defense | Damage |
 |---|---|---|
-| Basic Melee | Agility | 5/3/2 |
+| Basic Melee | Agility | 3/2/1 |
 | Sewer bite | Agility | 4 + Bleeding 2 / 2 + Bleeding 1 / 1 |
 
 | Maneuvers | Effect |

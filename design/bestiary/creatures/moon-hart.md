@@ -44,7 +44,9 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 ### Battle Mending
 
-One adjacent living ally; free hand (the hart’s antlers provide this). Pay 3 SP first; the creature has a 6 SP reserve and must have enough to pay. A player rolls this creature’s Reason: Weak heals 5, Standard 10, Strong 15 HP. Life resistance reduces healing, minimum 1. This spell provokes. Against a healing-harmed target instead, use Fortitude defense: Weak takes 15, Standard 10, Strong 5 Life damage. Same cost; no healing riders.
+**Cost:** 3 SP.
+
+One adjacent living ally; free hand (the hart’s antlers provide this). A player rolls this creature’s Reason: Weak heals 5, Standard 10, Strong 15 HP. Life resistance reduces healing, minimum 1. Resolve any opportunity attack first. If the caster can still cast and pay, spend the SP before resolving the spell. Against a healing-harmed target instead, use Fortitude defense: Weak takes 15, Standard 10, Strong 5 Life damage. Same cost; no healing riders.
 
 ### Sheltering Light
 
@@ -59,6 +61,8 @@ Before one visible willing ally within 3 squares takes damage from an attack, gr
 One willing ally within 3 squares reduces Frightened by 1. Until this creature’s next turn, that ally also has 1 Boon on its next defense against a mental attack; for an NPC ally, impose 1 Bane on that player attack. Consumed even if canceled; does not stack with itself.
 
 ### General details
+
+**Spell reserve:** 6 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 

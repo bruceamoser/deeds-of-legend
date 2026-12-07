@@ -44,6 +44,8 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Spell:** Provokes when cast beside an enemy.
 
+**Cost:** 3 SP.
+
 ### Spell Screen
 
 Before one spell against it resolves, impose 1 Bane on that player attack (or give its controller 1 defense Boon). For one player AoE roll, include this when choosing worst-case modifiers. Does not cancel the spell.
@@ -61,6 +63,8 @@ After a spell attack resolves and deals HP damage to this creature, its visible 
 Its next attack before the end of this turn imposes 1 additional Bane on player defense, or gains 1 Boon when player-controlled. One attack only; no stacking with itself.
 
 ### General details
+
+**Spell reserve:** 12 SP
 
 **Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.
 
@@ -80,7 +84,7 @@ Its next attack before the end of this turn imposes 1 additional Bane on player 
 
 **Purpose:** Finish one impossible piece of research, whatever the living must pay.
 
-**Tactics and retreat:** Disrupt approaching heroes with Mind Hammer and protect itself with Spell Screen; bargain for a missing text.
+**Tactics and retreat:** Disrupt approaching heroes with Unwritten memory and protect itself with Spell Screen; bargain for a missing text.
 
 **Counterplay and conversation:** Remove its research from the chamber or offer knowledge it cannot take by force.
 

@@ -60,7 +60,7 @@ After an adjacent attacker deals HP damage with a non-free attack, apply Burning
 
 **Purpose:** Carry fire from a dying vent to a new opening.
 
-**Tactics and retreat:** Touch clustered foes and use Heated Hide if struck in melee.
+**Tactics and retreat:** Lash a foe within two squares and use Heated Hide if struck in melee.
 
 **Counterplay and conversation:** Clear combustible cover and keep it away from the settlement’s fuel.
 

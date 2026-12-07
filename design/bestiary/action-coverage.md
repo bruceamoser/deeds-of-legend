@@ -291,7 +291,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Unicorn](creatures/unicorn.md) | 1 → 1 | 0 → 1 | 24 → 25 | Add Sheltering Light. |
 | [Vampire Spawn](creatures/vampire-spawn.md) | 1 → 1 | 0 → 1 | 22 → 24 | Add Recoil into Shadow. |
 | [Veteran Captain](creatures/veteran-captain.md) | 2 → 2 | 0 → 1 | 27 → 29 | Add Cover a Companion. |
-| [Walking Furnace](creatures/walking-furnace.md) | 0 → 1 | 0 → 1 | 29 → 34 | Add Stoke the Core, Heated Hide. |
+| [Walking Furnace](creatures/walking-furnace.md) | 0 → 1 | 0 → 1 | 29 → 41 | Add Stoke the Core, Heated Hide. The subsequent reserve and CV review uses Furnace breath as the reference attack. |
 | [Walking Thorn](creatures/walking-thorn.md) | 1 → 1 | 0 → 1 | 17 → 19 | Add Barbed Recoil. |
 | [Warhorse](creatures/warhorse.md) | 1 → 1 | 0 → 0 | 13 → 14 | Revise Driving Stride. |
 | [Water Elemental](creatures/water-elemental.md) | 1 → 1 | 0 → 0 | 22 → 22 | Revise Ride the Current. |
