@@ -130,9 +130,14 @@ attack used for opportunity attacks; do not substitute a specialty attack.
 
 | Creatures | Basic Melee damage |
 |---|---|
-| Cave Bat; Raven | 2/1/1 |
-| Adder; Skeleton Archer; Clockwork Scout; Emberling; Goblin Scrapper; Grave Wisp; Hearth Brownie; Hedge Sprite; Kobold Trapkeeper; Lantern Spirit; Rill Sprite; Trail Hound | 4/2/1 |
+| Adder; Cave Bat; Clay Helper; Raven | 2/1/1 |
+| Cinder Imp; Giant Rat; Zombie Shambler | 3/2/1 |
+| Skeleton Archer; Clockwork Scout; Emberling; Goblin Scrapper; Grave Wisp; Hearth Brownie; Hedge Sprite; Kobold Trapkeeper; Lantern Spirit; Rill Sprite; Trail Hound | 4/2/1 |
 | All other creatures in this bestiary | 5/3/2 |
+
+## Creature spell reserves
+
+An ordinary creature starts with its printed SP. For example, a Mourning Bell starts with 12 SP and each Funeral toll costs 3. Declare the spell while the caster has enough SP and a legal target. Resolve any opportunity attack, then recheck the caster and target. If the spell can still go ahead, pay the cost once and resolve it. When the bell is spent it can still use Basic Melee. Record its remaining SP between encounters. A safe overnight rest refills the reserve. A summoned form uses the payment instructions on its own card.
 
 ## Damage defenses in order
 
