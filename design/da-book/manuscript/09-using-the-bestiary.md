@@ -293,4 +293,3 @@ resistance or moral alignment.
 
 The monster ability appendix supports preparation and adaptation. The creature
 card remains complete enough to run without chasing that appendix during a turn.
-Use the indexes to find creatures by name, CV, family, habitat or role.

@@ -5,8 +5,7 @@ recipe can turn future ingredients into something useful. An introduction can
 open a door that no weapon would open safely. Choose rewards that make the next
 adventure more interesting and acknowledge what the company accomplished.
 
-Use the [ordinary market](../../market.md) as the common price reference. HOL uses
-**coins**, with no metal denominations. Prices do not increase merely because a
+Use the [ordinary market](../../market.md) for prices. Count money in **coins** regardless of metal. Prices do not increase merely because a
 hero gains a level.
 
 ## Begin with useful scale

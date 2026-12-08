@@ -5,11 +5,7 @@ for years. One hero returns with a scar. Another has spent the last Grit they we
 saving for a desperate hour. The road is open again, but the people who opened it
 have changed.
 
-A campaign follows both kinds of consequence: what the heroes change in the world
-and what their adventures leave with them. Let victories last, let costs matter,
-and make room for the players to choose what comes next.
-
-## Award levels for meaningful progress
+## When to award a level
 
 Use milestones when the heroes resolve an important problem, achieve a shared
 goal or reach a significant turning point. A negotiated settlement can qualify

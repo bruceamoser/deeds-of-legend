@@ -7,14 +7,12 @@ Their answer is where the adventure begins.
 
 As the **Dungeon Architect**, or **DA**, you portray the world beyond the heroes.
 You give its inhabitants purposes, reveal what the characters can perceive, and
-apply the rules when an uncertain choice has consequences. The players decide
-what their heroes attempt. Together, your decisions turn a prepared situation
-into a story none of you could have written alone.
+apply the rules when an uncertain choice has consequences. The players decide what their heroes attempt.
 
 You do not need to prepare every road beyond the gate. You need to know who holds
 the lantern, what they want, and what might happen when someone answers it.
 
-## A world worth entering
+## Describing the scene
 
 Give the players something they can act upon. A ruined watchtower becomes useful
 when its beacon is still burning, someone is trapped beneath it, and the only
@@ -63,8 +61,7 @@ should not determine whether their silver-tongued hero gets to use an ability.
 | A possible opposition | A few creature cards whose motives fit the place. |
 | A consequence of delay | The stranded travelers move to a less safe shelter. |
 
-This is enough to begin. Keep the names, nearby locations and creature cards within
-reach. Leave room to discover what the players consider important.
+Keep the names, nearby locations and creature cards within reach.
 
 ## The rhythm of Deeds of Legend
 
@@ -99,7 +96,7 @@ player should not need to guess that you prepared a scene for their expertise.
 
 Let a good plan work. If the heroes bring the documents an official needs, obtain
 permission and take the safe road, do not move the ambush onto that road merely
-to preserve a fight. Preparation earns its value through what it changes.
+to preserve a fight.
 
 ## When the unexpected happens
 
@@ -113,12 +110,11 @@ it briefly, apply it to comparable situations, and note a question for later
 review if it is likely to recur. If a mistaken ruling materially changes a player's
 decision, offer to revisit that decision before proceeding.
 
-## Close the session with something to carry forward
+## At the end of the session
 
 Ask what the heroes intend to do next. Record people helped or harmed, promises,
 new information, treasure and unresolved threats. Confirm HP, SP, treatment allowances, scars,
-Grit and supplies with the players. Their plans tell you what to prepare; the
-consequences tell you what the world does while they prepare.
+Grit and supplies with the players. Use their plans to prepare the next session.
 
 For a first outing, [The Bell at the Crossing](03a-bell-at-the-crossing.md) provides
 a small place, a solvable problem and several people with reasons to care. Use it

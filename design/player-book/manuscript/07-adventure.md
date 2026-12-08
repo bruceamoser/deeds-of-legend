@@ -62,9 +62,9 @@ individual procedures and daily limits remain in force.
 
 ## Travel and the outdoors
 
-Ordinary travel does not require routine rolls, and HOL has no exhaustion track.
+For ordinary travel, track time and supplies. There is no exhaustion track.
 The DA calls for a roll when weather, pursuit, a dangerous route or another specific
-circumstance creates a consequence. Supplies and time still matter. Decide what your
+circumstance creates a consequence. Decide what your
 company carries, shares, buys or obtains with its abilities.
 
 Foraging expertise comes from an appropriate environment card. It is not a universal

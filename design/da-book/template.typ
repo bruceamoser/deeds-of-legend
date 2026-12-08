@@ -34,7 +34,11 @@
  [#heading(level:1,title)#label(key)]
 }
 #let xref(key,body)=link(label(key),body)
-#let pageref(key)=context link(label(key),str(counter(page).at(label(key)).first()))
+// During release pagination, use fixed-width folios so the index cannot move its own targets.
+#let folios = if "folios" in sys.inputs { json(bytes(sys.inputs.folios)) }
+#let pageref(key) = box(width: 15pt, align(right, link(label(key),
+  if folios == none { context str(counter(page).at(label(key)).first()) }
+  else { str(folios.at(key, default: "000")) })))
 #let note(body)=block(width:100%,inset:8pt,fill:ivory,stroke:(left:2pt+gold),above:5pt,below:7pt,breakable:false)[#set text(size:10pt)
 #body]
 #let rule-table(cols,head,rows,widths:auto,font-size:9.3pt,pad:4pt,blank:false,compact:false)={
@@ -47,7 +51,7 @@
  layout(size=>{let h=measure(block(width:size.width,t)).height;block(breakable:h>650pt,above:if compact {2pt} else {4pt},below:if compact {3pt} else {6pt},t)})
 }
 #let picture(path,height:150pt,fit:"contain",caption:[]) = block(above:8pt,below:14pt,breakable:false)[
- #context [#metadata((path:path,page:here().page())) <art-placement>]
+ #metadata((path:path)) <art-placement>
  #image(path,width:100%,height:height,fit:fit)
  #if caption!=[] {v(3pt);text(size:8.5pt,fill:forest,caption)}
 ]
@@ -57,6 +61,12 @@
  for i in range(0,items.len()+1) {let a=hs.slice(0,i).sum(default:0pt);let b=hs.slice(i).sum(default:0pt);if calc.abs(a - b) <= gap {best=i;gap=calc.abs(a - b)}}
  grid(columns:(1fr,1fr),gutter:16pt,[#for it in items.slice(0,best) {block(below:2pt,it)}],[#for it in items.slice(best) {block(below:2pt,it)}])
 }
+#let reference-columns(items) = columns(2, gutter:18pt)[
+ #set text(size:10pt)
+ #set par(leading:.27em,spacing:.42em)
+ #show heading.where(level:3): h => block(above:5pt,below:3pt,text(size:11pt,weight:"bold",fill:forest,h.body))
+ #for it in items { it; parbreak() }
+]
 #let reading-columns(items)=context {
  // Keep this context at the call site when its first grid needs a new page.
  block(height:0pt,above:0pt,below:0pt)[#metadata(none)]
@@ -89,7 +99,7 @@
  }
 }
 #let summon-mark(category,tier,key)=link(label(key))[
- #context [#metadata((key:key,page:here().page())) <summon-marker>]
+ #metadata((key:key)) <summon-marker>
  #grid(columns:(16pt,auto),gutter:4pt,align:horizon,
   circle(radius:7pt,stroke:.7pt+gold,align(center+horizon,text(size:12pt,fill:gold)[✧])),
   text(size:8.5pt,fill:ivory,weight:"bold",category+" "+tier))
@@ -110,9 +120,9 @@
  set par(leading:.2em,spacing:.4em)
  show heading.where(level:2):set text(size:12pt)
  show heading.where(level:3):it=>block(above:4pt,below:3pt,text(size:10pt,weight:"bold",fill:forest,it.body))
- let head=[#context [#metadata((key:key,page:here().page(),edge:"start")) <card-edge>]#card-title(title,key,badge:badge)#block(inset:8pt)[#top#actions]]
+ let head=[#metadata((key:key,edge:"start")) <card-edge>#card-title(title,key,badge:badge)#block(inset:8pt)[#top#actions]]
  let body=block(inset:(x:8pt,y:5pt))[#balanced(details,width:248pt)#if notes!=none {v(5pt);notes}]
- let whole=block(width:100%,stroke:.7pt+gold,radius:3pt,fill:rgb("#fbf8ef"),breakable:false,below:8pt)[#head#body#context [#metadata((key:key,page:here().page(),edge:"end")) <card-edge>]]
+ let whole=block(width:100%,stroke:.7pt+gold,radius:3pt,fill:rgb("#fbf8ef"),breakable:false,below:8pt)[#head#body#metadata((key:key,edge:"end")) <card-edge>]
  layout(size=>{
   let h=measure(block(width:size.width,whole)).height
   [#metadata((key:key,height:h/1pt,kind:"creature"))  <card-size>]
@@ -121,7 +131,7 @@
     block(breakable:false)[
      #whole
      #v(8pt)
-     #context [#metadata((path:art,page:here().page())) <art-placement>]
+     #metadata((path:art)) <art-placement>
      #align(center,image(art,height:630pt - h,width:100%,fit:"contain"))
     ]
    } else {whole}
@@ -135,12 +145,12 @@
  })
 }
 #let reference-card(title,key,body)=block(width:100%,stroke:.6pt+gold,fill:rgb("#fbf8ef"),radius:2pt,breakable:false,above:5pt,below:6pt)[
- #context [#metadata((key:key,page:here().page(),edge:"start")) <card-edge>]
+ #metadata((key:key,edge:"start")) <card-edge>
  #card-title(title,key,small:true)
  #block(inset:7pt)[
  #set text(size:9.2pt)
  #set par(leading:.23em,spacing:.4em)
  #show heading.where(level:3):it=>block(above:4pt,below:3pt,text(size:10pt,weight:"bold",it.body))
  #body]
- #context [#metadata((key:key,page:here().page(),edge:"end")) <card-edge>]
+ #metadata((key:key,edge:"end")) <card-edge>
 ]

@@ -110,7 +110,9 @@ def chunks(s,p,wide=False):
   result.append(render(pending+part,p,wide=wide));pending=''
  if pending:result.append(render(pending,p,wide=wide))
  return result
-def reading(s,p):return '#reading-columns(('+','.join('['+c+']' for c in chunks(s,p))+',))\n'
+def reading(s,p,compact=False):
+ layout='reference-columns' if compact else 'reading-columns'
+ return '#'+layout+'(('+','.join('['+c+']' for c in chunks(s,p))+',))\n'
 def clean_editorial(s):
  return '\n'.join(l for l in s.splitlines() if not l.startswith(('**Status:**','**ID:**','[Creature procedure]','[DA creature card]')))
 def cref(p,title=None):return '#xref('+q(key(p))+')['+inline_text(title or name(p).split(' (CV')[0])+']'
@@ -122,8 +124,6 @@ for src in M['chapters']:
  p=D/src;n=p.name.split('-')[0];label='ADVENTURE' if n=='03a' else 'CHAPTER '+str(int(n))
  body.append('#chapter('+q(label)+','+q(name(p))+','+q(key(p))+')\n')
  s=p.read_text()
- s=s.replace('**New adventure content:** names, placements, rewards and local obstacle targets\nare manuscript proposals for review. They do not establish universal rules.','The names, placements, rewards and obstacle targets belong to this adventure. They do not establish universal rules.')
- s=s.replace('**Review status:** the example hazards below are new content. Their damage, targets,\nareas and timings are proposed values for these entries only. They are not universal\ntrap damage or calibrated additions to encounter CV.','The damage, targets, areas and timings below apply to these entries only. They are not universal trap damage or calibrated additions to encounter CV.')
  if p.name in chapter_art:body.append(art(chapter_art[p.name],h=110,fit='contain'))
  for inline_source in M.get('inline_sections',{}).get(src,[]):
   marker='<!-- shared: '+inline_source+' -->'
@@ -132,10 +132,10 @@ for src in M['chapters']:
   body.append(reading(before,p))
   ip=D/inline_source
   body.append('#heading(level:2)['+inline_text(name(ip))+']\n#metadata('+q(key(ip))+')<'+key(ip)+'>\n'+reading(ip.read_text(),ip))
- body.append(reading(s,p))
+ body.append(reading(s,p,compact=n=='05'))
  for supplement in M.get('shared_sections',{}).get(src,[]):
   sp=D/supplement
-  body.append('#pagebreak(weak:true)\n#heading(level:2,outlined:true)['+inline_text(name(sp))+']\n#metadata('+q(key(sp))+')<'+key(sp)+'>\n'+reading(clean_editorial(sp.read_text()),sp))
+  body.append('#heading(level:2,outlined:true)['+inline_text(name(sp))+']\n#metadata('+q(key(sp))+')<'+key(sp)+'>\n'+reading(clean_editorial(sp.read_text()),sp))
  if n=='03a':
   body.append('#heading(level:2)[The crossing at a glance]\n'+art('crossing-routes.svg',h=290,caption='Connected locations. The service route lets the rescuers avoid the painted threshold.'))
   body.append('#pagebreak(weak:true)\n#heading(level:2)[The false toll: battle map]\n'+art('toll-yard.svg',h=440,caption='Starting positions are suggestions. Roll initiative normally if a fight begins.'))
@@ -143,6 +143,11 @@ for src in M['chapters']:
  if n=='09':
   body.append('#block(breakable:false)[#heading(level:2)[Read the movement before moving the figures]\n'+art('stability-sequence.svg',h=235)+art('summon-tether.svg',h=245)+']\n')
  if n=='10':
+  families=[]
+  for family in M['families']:
+   first=D/family['sources'][0]
+   families.append([cref(first,family['name']),str(len(family['sources'])),cref(first),'#pageref('+q(key(first))+')'])
+  body.append('#heading(level:2)[Creature families]\n'+table(['Family','Creatures','First entry','Page'],families,widths='(1fr,66pt,1.5fr,35pt)',font=10))
   for family in M['families']:
    # Family navigation is a bookmark; the first card starts immediately below the family label.
    body.append('#pagebreak(weak:true)\n#heading(level:2,outlined:true)['+inline_text(family['name'])+']\n')
@@ -180,7 +185,7 @@ for src in M['appendices']:
   for i,group in enumerate([['Session preparation'],['Encounter record'],['NPC and faction record','Location record'],['Recovery record','Turn and outcome reminder']]):
    if i:body.append('#pagebreak(weak:true)\n')
    for title in group:body.append(render(tools_by_heading[title],p,wide=True,worksheet=True))
- else:body.append(reading(s,p))
+ else:body.append(reading(s,p,compact=letter=='A'))
  if letter=='B':
   cards=[]
   for src2 in sorted(M['monster_abilities'],key=lambda s:assemble.title(s).casefold()):
@@ -197,6 +202,8 @@ for src in M['appendices']:
   for src2 in M['summons']:
    p2=D/src2;s2=clean_editorial(p2.read_text())
    s2='\n'.join(l for l in s2.splitlines() if not l.startswith(('Main command: Main + Maneuver;','**Summoned form — player reference.**')))
+   s2=s2.replace('**Healing:** Summoned energy form: cannot be healed; disappears at 0 HP without leaving a body.', '')
+   s2=s2.replace('Roll its printed attack attribute and read the attacker outcomes below. When it is attacked, roll the defense attribute named by the incoming attack. Passive defenses remain; no independent active effects.', '')
    # Wide tables keep each outcome readable; remaining material uses balanced details.
    pre,sep,rest=s2.partition('## Attacks — Main Action')
    if not sep:raise ValueError('Summon missing attacks: '+src2)
@@ -226,7 +233,7 @@ for label,sorter in [('Name',lambda r:r['name']),('CV',lambda r:(r['cv'],r['name
  tables=[table(['Creature','CV','Page'],rows[i:i+32],widths='(1fr,25pt,27pt)',font=9) for i in range(0,len(rows),32)]
  body.append('#reading-columns(('+','.join('['+t+']' for t in tables)+',))\n')
 for field,title in [('family','Family'),('habitat','Habitat'),('role','Role')]:
- body.append('#pagebreak(weak:true)\n#heading(level:2)[By '+title+']\n');groups={}
+ body.append('#heading(level:2)[By '+title+']\n');groups={}
  for r in records:
   for g in r[field].split(';'):groups.setdefault(g.strip().casefold(),[]).append(r)
  blocks=[]
@@ -234,17 +241,29 @@ for field,title in [('family','Family'),('habitat','Habitat'),('role','Role')]:
   blocks.append('#heading(level:3,outlined:false)['+inline_text(g.capitalize())+']\n'+''.join(cref(r['p'])+' #h(1fr)#pageref('+q(key(r['p']))+')#linebreak()\n' for r in sorted(rs,key=lambda r:r['name'])))
  body.append('#reading-columns(('+','.join('['+b+']' for b in blocks)+',))\n')
 (GEN/'body.typ').write_text('\n'.join(body))
-(GEN/'pdf-manifest.json').write_text(json.dumps({'sources':{s:hashlib.sha256((D/s).read_bytes()).hexdigest() for s in sources},'assets':[str(p.relative_to(ROOT)) for p in assets],'asset_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in assets},'build_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [BOOK/'book.typ',BOOK/'cover.typ',BOOK/'template.typ',BOOK/'build_pdf.py',BOOK/'creature_layout.py',BOOK/'source-manifest.json',ART_MANIFEST,ROOT/'release/version.json']} ,'links':links,'player_book_references':sorted(plain_links),'creatures':len(creatures),'monster_abilities':len(M['monster_abilities']),'summons':len(M['summons']),'wound_results':len(wound_rows)},indent=2)+'\n')
+(GEN/'pdf-manifest.json').write_text(json.dumps({'sources':{s:hashlib.sha256((D/s).read_bytes()).hexdigest() for s in sources},'assets':[str(p.relative_to(ROOT)) for p in assets],'asset_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in assets},'build_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [BOOK/'book.typ',BOOK/'cover.typ',BOOK/'template.typ',BOOK/'build_pdf.py',BOOK/'creature_layout.py',BOOK/'source-manifest.json',ART_MANIFEST,D/'publication.typ',ROOT/'release/version.json']} ,'links':links,'player_book_references':sorted(plain_links),'creatures':len(creatures),'monster_abilities':len(M['monster_abilities']),'summons':len(M['summons']),'wound_results':len(wound_rows)},indent=2)+'\n')
 args=argparse.ArgumentParser();args.add_argument('--compile',action='store_true');opts=args.parse_args()
 if opts.compile:
  typst=os.environ.get('TYPST') or shutil.which('typst') or '/tmp/hol-typst/typst-x86_64-unknown-linux-musl/typst'
  common=['--root',str(ROOT),'--font-path',str(D/'player-book/fonts')]
  raw=OUT/'da-guide-unoptimized.pdf';final=OUT/'heroes-of-legend-da-guide-bestiary.pdf'
+ # Resolve numeric folios before measuring tables with cross-references, then
+ # verify that the printed numbers still match every card's actual position.
+ edge_query='query(<card-edge>).filter(e => e.value.edge == "start").map(e => (e.value.key, e.location().page()))'
+ folios=dict(json.loads(subprocess.check_output([typst,'eval',*common,'--input','folios={}','--in',str(BOOK/'book.typ'),edge_query],text=True)))
+ ref_keys=set(re.findall(r'#pageref\("([^"]+)"\)',(GEN/'body.typ').read_text()))
+ if not ref_keys.issubset(folios):
+  raise ValueError('Missing page references: '+str(sorted(ref_keys-folios.keys())))
+ common+=['--input','folios='+json.dumps(folios,separators=(',',':'))]
  subprocess.run([typst,'compile',*common,str(BOOK/'book.typ'),str(raw)],check=True)
  metadata={}
  for tag in ['art-placement','card-size','card-edge','summon-marker']:
-  result=subprocess.check_output([typst,'eval',*common,'--in',str(BOOK/'book.typ'),f'query(<{tag}>).map(it => it.value)'],text=True)
+  value='it.value' if tag=='card-size' else 'it.value + (page:it.location().page(),)'
+  result=subprocess.check_output([typst,'eval',*common,'--in',str(BOOK/'book.typ'),f'query(<{tag}>).map(it => {value})'],text=True)
   metadata[tag]=json.loads(result)
+ final_folios={e['key']:e['page'] for e in metadata['card-edge'] if e['edge']=='start'}
+ if folios!=final_folios:
+  raise ValueError('Printed reference pages differ from final card positions')
  (GEN/'layout-metadata.json').write_text(json.dumps(metadata,indent=2)+'\n')
  bundled=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3'
  pdf_python=os.environ.get('PDF_PYTHON') or (str(bundled) if bundled.exists() else sys.executable)
