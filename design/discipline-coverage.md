@@ -1,5 +1,5 @@
 # Discipline coverage
 
-The active catalog contains eleven nonmagical disciplines, seven magical disciplines and Spellcraft. Each has four paths. The source validator checks sequential costs and level gates, first-entry origin grants, and exact prerequisites for two-, three- and four-discipline combinations.
+The active catalog contains 13 technique disciplines, seven disciplines with four spellbooks each, and Spellcraft. Spellcraft has three technique paths and one spellbook. Each culture, background and class supplies one starting field. Learn individual techniques and spellbook sections with DP.
 
-The older flat-card rank coverage model is retired. Learning graph validation is in player-book/nonmagical/build.py; PDF coverage is in player-book/audit.py.
+[Discipline index](disciplines.md) · [Learning rules](rules/learning.md) · [Class price review](revision/discipline-prices-1388.md)
