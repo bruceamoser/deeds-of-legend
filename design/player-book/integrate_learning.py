@@ -32,14 +32,14 @@ for p in sorted((D/'spellbooks').glob('*.md')):
  books.append(dict(title=lines[0][2:],key=key(p),**fields,rows=rows,spells=spells))
 (G/'spellbooks.json').write_text(json.dumps(books,ensure_ascii=False))
 magic='#pagebreak()\n#heading(level:1)[Magic and spellbooks]\n'+(G/'magic-rules.typ').read_text()+'\n#import "../spellbook-spreads.typ": spell-spread\n#let spellbooks = json("spellbooks.json")\n'
-magic+='#pagebreak()\n#heading(level:2)[Choose your magical studies]\nBegin studying a discipline for its class-listed DP cost, then choose a spellbook. Select a title to find its spells and casting instructions.\n#v(8pt)\n'
+directory_title='#heading(level:2)[Choose your magical studies]\nBegin studying a discipline for its class-listed DP cost, then choose a spellbook. Select a title to find its spells and casting instructions.\n#v(8pt)\n'
 directory=[]
-for d in ['Elements','Life','Mentalism','Divination','Invocation','Force','Wards']:
- panel='#block(breakable:false,above:5pt,below:12pt)[#metadata('+q(d)+')#label('+q(anchors[d.lower()])+')\n#grid(columns:(1fr,auto),[#text(font:"Cinzel",size:13pt,weight:"bold",fill:forest)['+d+']],[#discipline-mark('+q(d.lower())+',"",size:22pt)])\n#v(5pt)\n'
+for d in ['Elements','Life','Mentalism','Divination','Invocation','Force','Wards','Spellcraft']:
+ anchor='' if d=='Spellcraft' else '#metadata('+q(d)+')#label('+q(anchors[d.lower()])+')'
+ panel='#block(breakable:false,above:6pt,below:17pt)['+anchor+'\n#grid(columns:(1fr,auto),[#text(font:"Cinzel",size:13pt,weight:"bold",fill:forest)['+d+']],[#discipline-mark('+q(d.lower())+',"",size:22pt)])\n#v(5pt)\n'
  for book in [b for b in books if b['Discipline']==d]:
-  panel+='#block(above:3pt,below:3pt)[#grid(columns:(1fr,22pt),gutter:5pt,[#xref('+q(book['key'])+')['+book['title']+']],[#align(right)[#pageref('+q(book['key'])+')]])]\n'
+  panel+='#block(above:5pt,below:6pt)[#set text(size:11pt)\n#grid(columns:(1fr,22pt),gutter:5pt,[#xref('+q(book['key'])+')['+book['title']+']],[#align(right)[#pageref('+q(book['key'])+')]])]\n'
  directory.append('['+panel+'] ]')
-magic+='#reading-columns(('+','.join(directory)+',))\n'
 d='Spellcraft'
 magic+='#pagebreak()\n#heading(level:2)[Spellcraft]\n#metadata("Spellcraft")#label('+q(anchors['spellcraft'])+')\n'
 text=(D/'disciplines/spellcraft.md').read_text();panels=[]
@@ -55,9 +55,10 @@ for sec in re.split(r'^## ',text,flags=re.M)[1:]:
    n,meta,effect=e.strip().split('\n',2);dp,level=re.findall(r'\d+',meta)
    body.append(('#v(5pt)#line(length:100%,stroke:.4pt+gold)#v(5pt)\n' if body else '')+'#text(weight:"bold",'+q(n)+') #h(1fr) '+dp+' DP'+(' · Level '+level if int(level)>=3 else '')+'\n\n#text(size:9.5pt,'+q(effect)+')\n\n')
   panels.append('#catalog-card('+q(title+(' · Advanced practice' if advanced else ' · Foundations'))+','+q('spellcraft-'+title.lower().replace(' ','-')+('-advanced' if advanced else ''))+',icons:discipline-mark("spellcraft","",size:22pt))['+''.join(body)+']')
-magic+='#reading-columns(('+','.join('['+p+']' for p in panels)+',))\n'
-book=next(b for b in books if b['ID']=='channeling')
-magic+='#block(above:4pt,below:4pt)[#xref('+q(book['key'])+')['+book['title']+'] #h(1fr) #pageref('+q(book['key'])+')]\n'
+# Place the three paths side by side. Each path reads down from its first entry.
+columns=['['+panels[i]+'\n'+panels[i+1]+']' for i in range(0,len(panels),2)]
+magic+='#grid(columns:(1fr,1fr,1fr),gutter:9pt,'+','.join(columns)+')\n'
+magic+='#pagebreak(weak:true)\n'+directory_title+'#reading-columns(('+','.join(directory)+',))\n'
 # Every book begins on a left-hand page and occupies exactly one facing spread.
 for d in ['Elements','Life','Mentalism','Divination','Invocation','Force','Wards','Spellcraft']:
  for book in [b for b in books if b['Discipline']==d]:

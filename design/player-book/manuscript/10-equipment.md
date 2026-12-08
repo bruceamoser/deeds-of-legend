@@ -6,7 +6,7 @@ which hand will reach your potion when the fight goes badly.
 
 ## Coins and trade
 
-HOL uses one currency: **coins**. A listed price buys the described ordinary item or
+Prices are in **coins**. A listed price buys the described ordinary item or
 full supply. When you learn an ability that requires ordinary gear, receive a compatible item free of charge. Share it between abilities that use the same equipment. Each hero begins with paid food, water, lighting, and one lesser healing potion. Return unwanted provisions for their full price during creation.
 
 Useful intact gear sells for **half its listed value**, rounded down, or trades at

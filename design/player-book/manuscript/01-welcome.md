@@ -8,14 +8,14 @@ one very bad idea that might get everyone through this alive.
 through the choices they make. You might be a scholar who reads an opponent's stance
 like a page, a guardian who plants a shield in the only safe doorway, or a wanderer
 who calls the forest to your friends' defense. Your character is built from ancestry,
-experience, class and learned abilities. The combinations belong to you.
+experience, class and learned abilities.
 
 ## At the table
 
 Each player speaks and acts for one hero. One participant is the **Dungeon Architect**,
 or **DA**: the person who describes the world, portrays the people and creatures in
 it, presents danger, and adjudicates uncertain situations. The DA tells you what your
-hero can perceive. You say what you try. Together, you discover what happens.
+hero can perceive. You say what you try.
 
 You do not need to act in a voice, memorize this book, or find a single correct
 solution. Ask questions. Describe a practical approach. Listen to what your companions
@@ -26,19 +26,17 @@ Consumable supplies use d4, d6, d8, d10, d12 and d20 inventory dice. Bring a cha
 sheet, your learned abilities, something to record changes, and tokens or miniatures
 when a scene benefits from a square grid. A virtual tabletop can do the same work.
 
-## The promise of the game
+## Abilities in play
 
-Choose what your hero practices and how you want to help your companions. Study
+Study
 disciplines to learn techniques and spells. When you use one, its entry tells you
 the action to spend, the attribute to roll, its range and what each result does.
 Your sword's appearance is yours to invent; the attack describes what it accomplishes.
 
-Attacks connect. A poor roll changes how much harm and pressure an attack creates;
-it does not usually erase the turn. A stronger result may push an enemy away, expose
+Attacks connect even on a Weak roll. Read the damage and any other effects for your result. A stronger result may push an enemy away, expose
 a weakness, leave them burning, or put an ally where they need to be.
 
-You recover HP through healing and rest. Scars and spent Grit follow you. Victories
-can leave permanent scars. A hero who rises again is not untouched by what happened.
+Healing and rest restore HP. If you survive a fall to 0 HP, you choose a scar. Any Grit you spent stays spent.
 
 ## Learn one roll
 
@@ -65,7 +63,7 @@ Difficulty changes the dice you keep, not the Weak/Standard/Strong boundaries.
 > to cross a crumbling beam before the pursuers arrive. The rotten surface adds
 > 1 Bane; an ally's secured rope supplies 1 Boon. They cancel. Lira rolls 2, 4, 5:
 > 11 + 2 = 13, a Standard result. She reaches the far ledge as agreed before the roll.
-> If there were no danger or meaningful cost, the group could simply describe crossing.
+> If there were no danger or meaningful cost, describe the crossing without rolling.
 
 ## A moment of play
 
@@ -90,16 +88,9 @@ time to sound the horn. A Standard or Strong result opens it now.
 **DA:** The catch tears loose. The span drops with a crack, giving you a route across.
 The rider lowers the horn and draws a blade instead.
 
-This is play: make choices in the fiction, apply the rule that fits, and let the
-result change what can happen next. Force is an action Oren chooses. Brawn is the
-attribute the action tells him to roll.
+Oren chose the Force action. It told him to roll Brawn. Had the rider reached the horn first, the company would have crossed the bridge with reinforcements on the way.
 
-## Find your way through the book
-
-Read Create Your Hero to build from the beginning, or choose one of the six ready-to-play
-heroes near the back. Ancestries, origins and classes supply your first choices.
-Disciplines show how to qualify for learned abilities. Playing the Game explains
-combat; Beyond the Battlefield covers the rest of an adventurer's life.
+## Using your abilities
 
 Keep your own abilities close at hand. Use the Basic Actions chapter for things any
 hero can do, and check each action for any gear you need. When you want to try
@@ -113,4 +104,4 @@ ask to pause a scene or change an uncomfortable detail. Surviving at 0 leaves a 
 
 Choose names, something each hero wants, and a connection between companions. Decide
 how to share maps and record supplies. The DA should explain what your characters
-already know about the first destination. You can discover the rest in play.
+already know about the first destination.

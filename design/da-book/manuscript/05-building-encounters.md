@@ -108,11 +108,9 @@ most important part of an attack.
 
 Inspect the map from the players' side. Can they reach the enemy? Can they see it?
 Can they retreat? Can an ally get beside someone who needs stabilization? Does a
-large creature fit through the route you expect it to use? Check its actual footprint,
-not just the miniature you happen to own.
+large creature fit through the route you expect it to use? Check the footprint on its card.
 
-Show meaningful features before the choice that depends on them. A ledge can be
-dangerous without being hidden. A loose bridge rail should look loose. If a damaging
+Show the drop before the heroes choose the bridge. If the rail is loose, describe how it shifts under a hand. If a damaging
 hazard operates during combat, record its additional pressure separately; the
 creature budget does not already include it.
 

@@ -96,13 +96,19 @@
   #show heading.where(level:2): it => block(above:0pt,below:4pt,text(size:10pt,weight:"bold",fill:forest,it.body))
   #body
 ]
-#let cost-matrix(head,rows) = {
-  set text(size:10pt,hyphenate:false)
+#let cost-matrix(head,spellbooks,techniques) = {
+  set text(size:11pt,hyphenate:false)
   set par(leading:.2em)
-  table(columns:(87pt,)+(1fr,)*10,inset:(x:3pt,y:5pt),align:(x,y)=>if x==0 {left} else {center},
+  table(columns:(75pt,)+(1fr,)*(head.len() - 1),inset:(x:1.5pt,y:7.6pt),align:(x,y)=>if x==0 {left} else {center},
     stroke:.4pt+rgb("#cfc7b3"),fill:(x,y)=>if y==0 {forest} else if calc.odd(y) {ivory} else {paper},
-    table.header(..head.enumerate().map(((i,c))=>text(fill:ivory,weight:"bold",if i==0 {c} else {rotate(-90deg,reflow:true,c)}))),
-    ..rows.flatten())
+    table.header(..head.map(c=>block[
+      #show link: set text(fill:ivory)
+      #text(size:8.5pt,fill:ivory,weight:"bold",c)
+    ])),
+    table.cell(colspan:head.len(),fill:rgb("#d8dbc9"),align:left,inset:4pt)[*Spellbook disciplines*],
+    ..spellbooks.flatten(),
+    table.cell(colspan:head.len(),fill:rgb("#d8dbc9"),align:left,inset:4pt)[*Technique disciplines*],
+    ..techniques.flatten())
 }
 #let ability-directory(rows) = {
   set text(size:9pt,hyphenate:false)
@@ -164,10 +170,11 @@
 ]
 #let companion-card(title,key,asset,intro,body) = block(width:100%,stroke:.8pt+gold,radius:4pt,clip:true,fill:rgb("#fbf8ef"),breakable:false,above:6pt,below:8pt)[
   #card-heading(title,key,title-size:16pt)
-  #block(inset:9pt)[
+  #block(inset:7pt)[
+    #show heading.where(level:3): it => block(above:3pt,below:2pt,text(size:10pt,weight:"bold",it.body))
     #set text(size:9.5pt)
     #set par(leading:.3em,spacing:.45em)
-    #grid(columns:(1.5fr,1fr),gutter:12pt,[#intro],[#illustration(asset,height:165pt)])
+    #grid(columns:(1.5fr,1fr),gutter:12pt,[#intro],[#illustration(asset,height:130pt)])
     #v(5pt)#line(length:100%,stroke:.5pt+gold)#v(3pt)
     #body
   ]

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build, audit and package both starter-kit books. Never publishes a release."""
-import argparse, hashlib, json, os, shutil, subprocess, sys, zipfile
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -55,6 +55,10 @@ def main():
         front = subprocess.check_output(['pdftotext','-f','2','-l','2',str(destination),'-'],text=True)
         if 'StarterKitv'+version['version'] not in ''.join(front.split()):
             raise RuntimeError('PDF edition differs from release/version.json: '+name)
+        if not all(item in front for item in ('Bruce A. Moser', 'OmniscientForge LLC', 'Publication and credits')):
+            raise RuntimeError('Missing Deeds publication credits: '+name)
+        if re.search(r'\b(?:AI|Codex|ChatGPT|OpenAI)\b',front,re.I):
+            raise RuntimeError('Unexpected production attribution on publication page: '+name)
         records.append(dict(file=name,pages=pages,bytes=destination.stat().st_size,sha256=sha(destination)))
     notes = out/'READ-ME.txt'
     notes.write_text(f'Deeds of Legend Starter Kit v{version["version"]}\n\n'

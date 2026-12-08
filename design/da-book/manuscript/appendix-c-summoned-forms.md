@@ -5,7 +5,7 @@ the rating it allows. Follow the spell’s placement and duration. Give the chos
 profile to the player who controls the summon.
 
 Each profile prints the form's attributes, permitted actions and attacker outcomes.
-The controlling player handles its rolls. Command the form using its listed actions. A summon acts only through commands
+The controller rolls the form’s printed attack attribute and reads its attacker outcomes. When the form is attacked, roll the defense attribute named by the attack. Passive defenses still apply. An energy form cannot receive healing and disappears at 0 HP without leaving a body. Command the form using its listed actions. A summon acts only through commands
 and has no independent Reactions or opportunity attacks. The initial free Main command counts as its one command for that turn.
 
 Summoned creatures require constant interaction and concentration to maintain

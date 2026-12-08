@@ -8,29 +8,16 @@
   pagebreak()
 }
 #set document(title: "Deeds of Legend — Player’s Book", author: "Bruce A. Moser")
-#align(center)[
-  #v(35pt)
-  #text(font: "Almendra", size: 34pt, weight: "bold")[Deeds of Legend]
-  #v(12pt)
-  #text(font: "Cinzel", size: 18pt)[Player’s Book]
-  #v(10pt)
-  #text(size: 13pt)[Levels 1–10 · Playtest Edition]
-  #v(22pt)
-  #image("art/dol-crest.png", width: 130pt)
-  #v(20pt)
-  #text(font: "Cinzel", size: 13pt)[Game design by Bruce A. Moser]
-]
-#v(25pt)
-#block(width: 100%, inset: 12pt, fill: ivory)[
-  This book contains the player rules and choices for Deeds of Legend: character
-  creation, advancement, abilities, equipment, summoned companions and recovery.
-  The companion Dungeon Architect’s Guide & Bestiary is included in the starter kit.
-
-]
-#v(14pt)
-#text(size: 9pt)[Manuscript and layout prepared with Codex under Bruce’s direction.
-Artwork created with AI assistance.
-Starter Kit v#release.version · #release.date.]
+#import "../publication.typ": publication
+#publication([Player’s Book], [
+  Build a hero from ancestry, culture, background and class. Spend development points
+  on techniques and spellbooks, or take one of the six ready-to-play heroes to your first session.
+], (
+  ([Build your first character], "Create Your Hero"),
+  ([Compare discipline costs], "Classes"),
+  ([Look up a turn or defense roll], "Playing the Game"),
+  ([Choose a hero with a completed sheet], "Ready-to-Play Heroes"),
+), release, before: include "generated/before-first-game.typ")
 #pagebreak()
 #outline(title: [Contents], depth: 1)
 #tail-art("journey")

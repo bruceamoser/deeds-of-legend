@@ -5,7 +5,7 @@ the innkeeper knows their names, a workshop holds an unfinished commission, or
 a friend waits for news. You can build that connection with a few people and
 places before you know the region's ancient history.
 
-HOL does not require a particular world. Decide with your group what magic looks
+Decide with your group what magic looks
 like, how distant communities exchange news, and which powers shape local life.
 Keep those choices separate from rules that apply to every character.
 

@@ -61,7 +61,7 @@ each route costs in time, danger or access.
 At each location, prepare a short arrival description, what is happening, what
 can be learned, and what changes when the heroes interfere. Add a battle map only
 where positioning might matter. Show exits, cover, obstacles and hazards clearly.
-A secret route should lead somewhere useful, not merely skip a paragraph.
+Mark where a secret route emerges and who can see the exit.
 
 ## Clues should connect the adventure
 

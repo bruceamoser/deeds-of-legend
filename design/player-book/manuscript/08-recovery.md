@@ -1,8 +1,7 @@
 # Harm and Recovery
 
 Your HP measures how much danger you can endure before you fall. Rest, treatment
-and magic restore it. Grit is the courage that brings you back when ordinary
-endurance fails. Scars remember what happened after the numbers recover.
+and magic restore it. Spend Grit to get back on your feet. A scar records an incident in which you survived at 0 HP.
 
 ## HP and growing endurance
 
@@ -86,7 +85,7 @@ for recovery, apply that limit to Grit as well.
 > success. You roll Weak. Before death becomes final, you spend your last Grit.
 > Set HP to 9 and clear both tallies.
 
-## Scars tell the story
+## Choosing a scar
 
 Surviving an incident in which you reached 0 HP leaves a permanent descriptive
 scar. Choose it with the DA once the danger has passed: a pale seam, singed hair,
@@ -96,8 +95,7 @@ hit at 0. A later incident can add another.
 
 A scar changes no attribute, HP, movement, Boons, Banes or future death rolls. It
 cannot require a treatment track or remove a body part. Its emotional meaning
-belongs to the player. Treatment and healing restore capability without erasing
-history. See [Scars and Survival](../../rules/wounds.md) for prompts.
+belongs to the player. See [Scars and Survival](../../rules/wounds.md) for prompts.
 
 ## Brief Rest
 

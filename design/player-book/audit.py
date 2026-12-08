@@ -92,6 +92,11 @@ for row in (R/'design/rules/languages.md').read_text().splitlines():
   if norm(row.split('|')[1]) not in n:errors.append('Missing language choice: '+row)
 if body.count('#ability-directory(')!=1:errors.append('Expected one Basic Actions directory')
 if body.count('#class-panel(')!=10:errors.append('Expected ten styled class introductions')
+layout_pages=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True).split('\f')
+overview=[i for i,page in enumerate(layout_pages,1) if re.search(r'CHAPTER 4\s+Classes',page)]
+plate=[item['page'] for item in placements if item['asset']=='classes']
+if len(overview)!=1 or plate!=overview:
+ errors.append('Class overview and illustration must share a page')
 for cp in (R/'design/origins').glob('*.md'):
  choices=re.search(r'\*\*Discipline choices:\*\* (.+)\.',cp.read_text())
  if not choices:errors.append('Missing current origin choices: '+cp.stem)
@@ -144,6 +149,8 @@ for obsolete in ['Roll 3d6 plus one die per prior wound','One treatment attempt 
 bbox=subprocess.check_output(['pdftotext','-bbox',str(pdf),'-'],text=True)
 root=ET.fromstring(bbox);ns={'x':'http://www.w3.org/1999/xhtml'}
 pages=root.findall('.//x:page',ns);outside=[]
+from audit_prices import audit_prices
+errors.extend(audit_prices(R/'design',layout_pages,pages,ns))
 for page_num,page in enumerate(pages,1):
  if page_num==1:continue # The approved cover intentionally fills the page.
  for word in page.findall('.//x:word',ns):
