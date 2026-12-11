@@ -6,7 +6,7 @@
 
 **ID:** item-disguise-clothes
 
-**Market price:** 10 coins. **Bulk:** 1.
+**Market price:** 10 coins. **Bulk:** 0.
 
 One plausible outfit for a declared mundane role. No automatic identity, credential or Boon; a special disguise ability still follows its card.
 

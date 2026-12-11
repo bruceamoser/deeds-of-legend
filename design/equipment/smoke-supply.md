@@ -6,7 +6,7 @@
 
 **ID:** item-smoke-supply
 
-**Market price:** 15 coins. **Bulk:** 1.
+**Market price:** 15 coins. **Bulk:** 0.
 
 One single-use Smoke Flask, consumed when thrown. Requires [Smoke in a Bottle I](../disciplines/craft.md); use the range and duration of your learned improvements. Buying it grants no recipe or ability.
 

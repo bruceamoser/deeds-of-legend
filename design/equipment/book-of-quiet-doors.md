@@ -4,7 +4,7 @@
 
 ## Rules
 
-**ID:** item-book-of-quiet-doors. **Status:** Proposal — special equipment. **Form:** Tome. **Bulk:** 1.
+**ID:** item-book-of-quiet-doors. **Status:** Proposal — special equipment. **Form:** Tome. **Bulk:** 0.
 
 **Requirements:** Scholarship 1; identification required. **Action:** Main Action; ten minutes of study.
 

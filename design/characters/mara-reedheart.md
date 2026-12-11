@@ -72,7 +72,7 @@ This is the one free signature choice for level 1.
 
 **Growth I.** Learn Druidcraft, Entangle.
 
-**Wild Harvest I.** Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, maximum d8. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
+**Wild Harvest I.** Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, up to d8 for food or d6 for water. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
 
 **Gentle Hand I.** Maneuver · Reason. Reassure one nonmagical animal within 2 squares that can perceive you and add 1/2/3 progress toward calming its fear. Spend a Maneuver with a receptive animal or 1 minute per attempt with a wary or agitated one. Find an approach it can respond to in the circumstances.
 
@@ -101,9 +101,9 @@ Starting coins: **54** from the base 40 plus ancestry, culture, background and c
 | [Water Flask](../equipment/water-flask.md) | 3 | 1 | Carried |
 | [Food Bundle](../equipment/food-bundle.md) | 9 | 1 | Carried |
 | [Lighting Bundle](../equipment/lighting-bundle.md) | 5 | 1 | Carried |
-| [First-Aid Supplies](../equipment/first-aid-supplies.md) | 5 | 1 | Carried |
-| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 1 | Carried |
+| [First-Aid Supplies](../equipment/first-aid-supplies.md) | 5 | 0 | Carried |
+| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 0 | Carried |
 
-**Spent 49 coins; 5 coins remaining.** Inventory Bulk 7/10.
+**Spent 49 coins; 5 coins remaining.** Inventory Bulk 5/10.
 
 HP includes ancestry, class, Fortitude and chosen trait benefits. At level 1, SP includes 2 from level, ancestry SP, twice the positive class mental attribute, and any Soul Capacity or Mind Capacity benefits from Spellcraft. Record current resources separately from their maximums.

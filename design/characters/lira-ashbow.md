@@ -74,7 +74,7 @@ This is the one free signature choice for level 1.
 
 **Catch Your Balance I.** Reaction. When you would fall Prone, remain standing instead. You must be conscious and able to move. No roll.
 
-**Wild Harvest I.** Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, maximum d8. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
+**Wild Harvest I.** Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, up to d8 for food or d6 for water. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
 
 ## At the table
 
@@ -96,8 +96,8 @@ Starting coins: **58** from the base 40 plus ancestry, culture, background and c
 | [Food Bundle](../equipment/food-bundle.md) | 9 | 1 | Carried |
 | [Ordinary Melee Weapon](../equipment/ordinary-melee-weapon.md) | 12 | 1 | Carried |
 | [Lighting Bundle](../equipment/lighting-bundle.md) | 5 | 1 | Carried |
-| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 1 | Carried |
+| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 0 | Carried |
 
-**Spent 56 coins; 2 coins remaining.** Inventory Bulk 9/10.
+**Spent 56 coins; 2 coins remaining.** Inventory Bulk 8/10.
 
 HP includes ancestry, class, Fortitude and chosen trait benefits. At level 1, SP includes 2 from level, ancestry SP, twice the positive class mental attribute, and any Soul Capacity or Mind Capacity benefits from Spellcraft. Record current resources separately from their maximums.

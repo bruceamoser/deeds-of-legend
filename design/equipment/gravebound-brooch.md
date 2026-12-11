@@ -4,7 +4,7 @@
 
 ## Rules
 
-**ID:** item-gravebound-brooch. **Status:** Proposal — special equipment. **Form:** Brooch. **Bulk:** 1.
+**ID:** item-gravebound-brooch. **Status:** Proposal — special equipment. **Form:** Brooch. **Bulk:** 0.
 
 **Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.
 

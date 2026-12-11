@@ -4,7 +4,7 @@
 
 ## Rules
 
-**ID:** item-cincture-of-might. **Status:** Proposal — special equipment. **Form:** Belt. **Bulk:** 1.
+**ID:** item-cincture-of-might. **Status:** Proposal — special equipment. **Form:** Belt. **Bulk:** 0.
 
 **Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.
 

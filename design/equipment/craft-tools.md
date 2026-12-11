@@ -5,7 +5,7 @@
 ## Rules
 
 - **ID:** item-craft-tools
-- **Bulk:** 1
+- **Bulk:** 0
 - **Requirements / supply:** Reusable
 - **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.
 

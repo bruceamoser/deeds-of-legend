@@ -6,7 +6,7 @@
 
 **ID:** item-writing-kit
 
-**Market price:** 6 coins. **Bulk:** 1.
+**Market price:** 6 coins. **Bulk:** 0.
 
 Ink, paper and pen as a d6 supply. Check once per substantial writing or mapping session, not each sentence. No automatic map accuracy or scholarly knowledge.
 

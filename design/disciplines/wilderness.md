@@ -97,11 +97,11 @@ Reaction. When one visible natural hazard threatens a group within 6 squares, wa
 
 ### Wild Harvest I
 DP: 1 | Level: 1
-Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, maximum d8. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
+Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, up to d8 for food or d6 for water. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
 
 ### Wild Harvest II
 DP: 2 | Level: 1
-Wild Harvest raises the supply by 2/3/4 steps, maximum d8. Its ordinary shelter accommodates four people.
+Wild Harvest raises the supply by 2/3/4 steps, up to d8 for food or d6 for water. Its ordinary shelter accommodates four people.
 
 ### Wild Harvest III
 DP: 2 | Level: 1

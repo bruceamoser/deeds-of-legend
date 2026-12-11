@@ -94,8 +94,8 @@ Starting coins: **64** from the base 40 plus ancestry, culture, background and c
 | [Water Flask](../equipment/water-flask.md) | 3 | 1 | Carried |
 | [Food Bundle](../equipment/food-bundle.md) | 9 | 1 | Carried |
 | [Lighting Bundle](../equipment/lighting-bundle.md) | 5 | 1 | Carried |
-| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 1 | Carried |
+| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 0 | Carried |
 
-**Spent 44 coins; 20 coins remaining.** Inventory Bulk 9/13. Light Armor I ignores 1 worn armor Bulk for encumbrance.
+**Spent 44 coins; 20 coins remaining.** Inventory Bulk 8/13. Light Armor I ignores 1 worn armor Bulk for encumbrance.
 
 HP includes ancestry, class, Fortitude and chosen trait benefits. At level 1, SP includes 2 from level, ancestry SP, twice the positive class mental attribute, and any Soul Capacity or Mind Capacity benefits from Spellcraft. Record current resources separately from their maximums.

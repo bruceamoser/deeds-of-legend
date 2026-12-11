@@ -14,6 +14,6 @@ Roll Knowledge. Weak/Standard/Strong raises one bundle by 1/2/3 inventory steps,
 
 A Lesser Healing Bottle restores 6 HP before Life resistance. Use the universal potion action.
 
-Each finished bundle/bottle is Bulk 1.
+Each finished bottle has 0 Bulk.
 
 **ID:** recipe-lesser-healing-bottle
