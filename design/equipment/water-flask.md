@@ -8,9 +8,9 @@
 
 **Market price:** 3 coins. **Bulk:** 1.
 
-**Supply die:** d8.
+**Supply die:** d6.
 
-A full flask starts at d8. Check its supply die each time you drink. On a 1, step the die down. The drink that empties the flask still works. Refill it to d8 from an accessible safe water source. An empty flask still has Bulk 1.
+A full flask holds d6 water. At the end of a travel day, roll once for each person who drank from it. A 1 steps d6 down to d4 or empties a d4 flask. The last of the water still covers that day. An accessible source of safe water refills the flask to d6. An empty flask still has Bulk 1.
 
 Buying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.
 

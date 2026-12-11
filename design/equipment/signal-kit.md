@@ -6,7 +6,7 @@
 
 **ID:** item-signal-kit
 
-**Market price:** 4 coins. **Bulk:** 1.
+**Market price:** 4 coins. **Bulk:** 0.
 
 Whistle, small bell and ordinary signaling mirror. Works only where sound or reflected light can reach; no magical communication, special detection or bonus.
 

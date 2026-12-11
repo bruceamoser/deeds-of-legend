@@ -34,8 +34,7 @@ Choose compatible ammunition for each ranged weapon. Check that supply after fir
 
 ## Bulk and hands
 
-Record each carried item's **Bulk**. Most individual equipment entries and supply
-bundles use 1 Bulk; the entry tells you otherwise. A pack adds its own Bulk and does
+Record each carried item's **Bulk**. Bulky gear such as a bedroll or a coil of rope takes up pack space. Count its listed Bulk. Pocket-sized gear such as lock picks, a map or a healing bottle has 0 Bulk. Ordinary Travel Clothes also have 0 Bulk, worn or packed. A pack adds its own Bulk and does
 not erase its contents. Capacity is 10 + 3 × Brawn. Each Bulk above capacity reduces
 Speed by 1, to a minimum of 0.
 
@@ -57,8 +56,7 @@ where it is. The use you just completed still works.
 
 **d20 → d12 → d10 → d8 → d6 → d4 → out**
 
-Check at the interval printed on the supply. Check ammunition after use, water
-each time you drink, food for each person-day consumed, and lighting each hour. A d4 healing bottle has a one-in-four
+For each day on the road, check one food supply and one water supply per person who used them. A full Food Bundle starts at d8 and a full Water Flask at d6. Check ammunition after firing and lighting after each hour of use. A d4 healing bottle has a one-in-four
 chance of becoming empty after each use. It is not a promise of four doses.
 
 > **Example — the last swallow.** You drink a lesser healing bottle and restore its
@@ -69,7 +67,7 @@ chance of becoming empty after each use. It is not a promise of four doses.
 Recipes and abilities such as Wild Harvest raise a supply by the listed number
 of steps. Start at d4 when replenishing an empty supply and stop at the printed
 cap. Refills from a suitable source bring the supply up to its starting die.
-Unmeasured leftovers stay part of the same supply when transferred to another
+During downtime, a batch of crafted arrows raises an existing bundle one die size, up to d20. Unmeasured leftovers stay part of the same supply when transferred to another
 container.
 
 ## Special equipment and understanding

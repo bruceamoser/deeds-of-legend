@@ -6,9 +6,9 @@
 
 **ID:** item-travel-clothes
 
-**Market price:** 4 coins. **Bulk:** 1.
+**Market price:** 4 coins. **Bulk:** 0.
 
-A durable outfit with boots and cloak. One ordinary worn outfit is descriptive and contributes 0 Bulk; a carried spare is Bulk 1. Your hero begins with one plain outfit. Leaving it behind gives no extra coins.
+A durable outfit with boots and cloak. Travel Clothes have 0 Bulk whether worn or packed. Your hero begins with one plain outfit. Leaving it behind gives no extra coins.
 
 Buying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.
 

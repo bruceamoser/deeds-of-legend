@@ -6,7 +6,7 @@
 
 **ID:** item-padlock
 
-**Market price:** 5 coins. **Bulk:** 1.
+**Market price:** 5 coins. **Bulk:** 0.
 
 A mundane lock and key for a suitable closure. The DA sets any forced-entry or lock task from the situation; the price grants no universal difficulty.
 

@@ -19,8 +19,7 @@ hilt may be valuable decoration but does not hit harder.
 
 ## Price list
 
-The linked item is the source for its price, use and Bulk. Most entries are Bulk 1.
-A worn plain outfit is the explicit exception; an extra outfit is Bulk 1.
+The linked item is the source for its price, use and Bulk. Count gear that takes up space or adds appreciable weight. Ordinary Travel Clothes and pocket-sized gear such as Lock Tools have 0 Bulk.
 Containers add their own Bulk and never reduce their contents’ Bulk.
 
 ### Weapons, armor and tools
@@ -50,7 +49,7 @@ Containers add their own Bulk and never reduce their contents’ Bulk.
 |---|---:|---|
 | [Travel Pack](equipment/travel-pack.md) | 3 | Reusable |
 | [Sleeping Roll](equipment/sleeping-roll.md) | 4 | Reusable |
-| [Water Flask](equipment/water-flask.md) | 3 | d8 drinking water in a reusable flask |
+| [Water Flask](equipment/water-flask.md) | 3 | d6 drinking water in a reusable flask |
 | [Travel Clothes](equipment/travel-clothes.md) | 4 | one plain worn outfit free at creation |
 | [Weather Clothes](equipment/weather-clothes.md) | 10 | Reusable |
 | [Small Tent](equipment/small-tent.md) | 12 | Reusable |
@@ -100,10 +99,10 @@ cannot be converted into an exact number of arrows or spoonfuls.
 
 **Shop refills:** a shop can refill a supply to its printed starting die
 for its full listed supply price. Or buy a separate full supply at that price,
-which costs another Bulk. No discounted partial refill, die combining, decanting
+which adds the listed Bulk for that supply. No discounted partial refill, die combining, decanting
 into fresh full-die bottles or cash credit for unknown leftovers. Crafting can
 increase a supply by the steps stated in its recipe.
-Refill a flask to d8 from a safe water source for free. A town may charge 1 coin for a refill.
+Refill a flask to d6 from a safe water source for free. A town may charge 1 coin for a refill.
 
 ## Services and transport
 
@@ -168,11 +167,10 @@ Bulk exemption. Each person still chooses what to carry.
 
 - **Road essentials: 24 coins, 5 Bulk.** Pack 3 + sleeping roll 4 + filled water
   flask 3 + d8 food 9 + d6 lighting 5. One plain worn outfit is free.
-- **Self-contained explorer: 31 coins, 7 Bulk.** Road essentials + rope 5 and small
-  necessities 2. At Brawn −1, this alone fills capacity 7.
-- **Road essentials plus lesser healing: 44 coins, 6 Bulk.** Add a 20-coin d4 bottle.
-- **Explorer plus lesser healing: 51 coins, 8 Bulk.** Useful, but too much for a
-  Brawn −1 character without sharing a load or accepting a Speed penalty.
+- **Self-contained explorer: 31 coins, 6 Bulk.** Road essentials + rope 5 and small
+  necessities 2. A hero with Brawn −1 has room for 1 more Bulk.
+- **Road essentials plus lesser healing: 44 coins, 5 Bulk.** Add a 20-coin d4 bottle.
+- **Explorer plus lesser healing: 51 coins, 6 Bulk.** The healing bottle fits in a pocket.
 
 A spell light can replace a purchased lighting supply if the group accepts its
 limitations. Sharing rope, light and camp tools is a choice, not a free group

@@ -89,14 +89,14 @@ Starting coins: **63** from the base 40 plus ancestry, culture, background and c
 | Item | Coins | Bulk | Ready |
 |---|---:|---:|---|
 | [Ordinary Melee Weapon](../equipment/ordinary-melee-weapon.md) | Free | 1 | Held |
-| [Lock Tools](../equipment/lock-tools.md) | Free | 1 | Carried |
+| [Lock Tools](../equipment/lock-tools.md) | Free | 0 | Carried |
 | [Travel Pack](../equipment/travel-pack.md) | 3 | 1 | Carried |
 | [Sleeping Roll](../equipment/sleeping-roll.md) | 4 | 1 | Carried |
 | [Water Flask](../equipment/water-flask.md) | 3 | 1 | Carried |
 | [Food Bundle](../equipment/food-bundle.md) | 9 | 1 | Carried |
 | [Lighting Bundle](../equipment/lighting-bundle.md) | 5 | 1 | Carried |
-| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 1 | Carried |
+| [Lesser Healing Bottle](../equipment/lesser-healing-bottle.md) | 20 | 0 | Carried |
 
-**Spent 44 coins; 19 coins remaining.** Inventory Bulk 8/10.
+**Spent 44 coins; 19 coins remaining.** Inventory Bulk 6/10.
 
 HP includes ancestry, class, Fortitude and chosen trait benefits. At level 1, SP includes 2 from level, ancestry SP, twice the positive class mental attribute, and any Soul Capacity or Mind Capacity benefits from Spellcraft. Record current resources separately from their maximums.

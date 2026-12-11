@@ -6,7 +6,7 @@
 
 **ID:** item-clearing-tonic
 
-**Market price:** 30 coins. **Bulk:** 1.
+**Market price:** 30 coins. **Bulk:** 0.
 
 A d4 Clearing Tonic supply. With a free hand, spend a Maneuver to administer a dose to yourself or one adjacent willing or unconscious creature. Roll Knowledge: reduce either Poisoned by 2/3/4 or Dazed by 1/2/3 on Weak/Standard/Strong. Check the supply after use. It restores no HP. Owning it grants no recipe.
 

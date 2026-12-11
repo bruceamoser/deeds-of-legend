@@ -6,7 +6,7 @@
 
 **ID:** item-local-map
 
-**Market price:** 5 coins. **Bulk:** 1.
+**Market price:** 5 coins. **Bulk:** 0.
 
 A map and protective case. Contains the publicly known routes the seller actually knows; no secret discoveries or guaranteed accuracy.
 

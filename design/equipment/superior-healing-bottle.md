@@ -5,7 +5,7 @@
 ## Rules
 
 - **ID:** item-superior-healing-bottle
-- **Bulk:** 1
+- **Bulk:** 0
 - **Requirements / supply:** Inventory d4
 - **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.
 

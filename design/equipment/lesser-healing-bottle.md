@@ -5,7 +5,7 @@
 ## Rules
 
 - **ID:** item-lesser-healing-bottle
-- **Bulk:** 1
+- **Bulk:** 0
 - **Requirements / supply:** Inventory d4
 - **Acquisition:** Included among your paid starting provisions. Also available with coins, through a printed ability grant, or as treasure.
 

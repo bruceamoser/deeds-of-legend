@@ -4,7 +4,7 @@
 
 ## Rules
 
-**ID:** item-glass-of-fine-detail. **Status:** Proposal — special equipment. **Form:** Eyeglass. **Bulk:** 1.
+**ID:** item-glass-of-fine-detail. **Status:** Proposal — special equipment. **Form:** Eyeglass. **Bulk:** 0.
 
 **Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.
 

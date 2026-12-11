@@ -85,11 +85,9 @@ After using an inventory supply, roll its die. On 1, step down:
 **d20 → d12 → d10 → d8 → d6 → d4 → out**. The use that empties it still works.
 The die tracks remaining supply without counting every arrow or mouthful.
 
-A full Water Flask starts at d8. Check it each time the hero drinks. A safe
-source refills it to d8. A hero using Wild Harvest takes a Main Action that
+At the end of each travel day, check food and water once for each person who used them. A full Water Flask starts at d6. A safe source refills it to d6. A hero using Wild Harvest takes a Main Action that
 lasts 1 hour. Establish where they search and which supplies they can replenish
-before the roll. At the end of the hour, apply the rolled steps up to d8 for
-each affected bundle or flask.
+before the roll. At the end of the hour, apply the rolled steps up to d8 for a Food Bundle or d6 for a Water Flask.
 
 A d4 healing bottle has a 25% chance to empty after each use. That does not mean
 it contains exactly four doses. A supply that has survived several checks remains
