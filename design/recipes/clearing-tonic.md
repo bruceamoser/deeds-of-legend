@@ -12,6 +12,6 @@ Roll Knowledge. Weak/Standard/Strong raises one bundle by 1/2/3 inventory steps,
 
 Produces [Clearing Tonic](../equipment/clearing-tonic.md); use its printed administration rules. It restores no HP.
 
-Each finished bundle/bottle is Bulk 1. Recipe knowledge creates no free stock. This is a ordinary recipe; the plants and salts are fictional ingredients, not real preparation instructions.
+Each finished bottle has 0 Bulk. Recipe knowledge creates no free stock. This is a ordinary recipe; the plants and salts are fictional ingredients, not real preparation instructions.
 
 **ID:** recipe-clearing-tonic
