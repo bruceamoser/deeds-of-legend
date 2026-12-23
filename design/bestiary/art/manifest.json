@@ -179,7 +179,7 @@
     },
     {
       "id": "creature-black-dragon",
-      "name": "Black Dragon",
+      "name": "Mire Dragon",
       "source": "design/bestiary/creatures/black-dragon.md",
       "illustration": "design/bestiary/art/creatures/black-dragon.png",
       "status": "generated",
@@ -193,7 +193,7 @@
     },
     {
       "id": "creature-black-pudding",
-      "name": "Black Pudding",
+      "name": "Mortar Slime",
       "source": "design/bestiary/creatures/black-pudding.md",
       "illustration": "design/bestiary/art/creatures/black-pudding.png",
       "status": "generated",
@@ -235,7 +235,7 @@
     },
     {
       "id": "creature-blue-dragon",
-      "name": "Blue Dragon",
+      "name": "Stormcrest Dragon",
       "source": "design/bestiary/creatures/blue-dragon.md",
       "illustration": "design/bestiary/art/creatures/blue-dragon.png",
       "status": "generated",
@@ -315,7 +315,7 @@
     },
     {
       "id": "creature-bronze-dragon",
-      "name": "Bronze Dragon",
+      "name": "Stormtide Dragon",
       "source": "design/bestiary/creatures/bronze-dragon.md",
       "illustration": "design/bestiary/art/creatures/bronze-dragon.png",
       "status": "generated",
@@ -342,7 +342,7 @@
     },
     {
       "id": "creature-bugbear-ambusher",
-      "name": "Bugbear Ambusher",
+      "name": "Ragmantle",
       "source": "design/bestiary/creatures/bugbear-ambusher.md",
       "illustration": "design/bestiary/art/creatures/bugbear-ambusher.png",
       "status": "generated",
@@ -397,17 +397,17 @@
     },
     {
       "id": "creature-cavern-lurker",
-      "name": "Cavern Lurker",
+      "name": "Vault Angler",
       "source": "design/bestiary/creatures/cavern-lurker.md",
       "illustration": "design/bestiary/art/creatures/cavern-lurker.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-cavern-lurker",
-      "sha256": "5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68",
+      "sha256": "d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155",
       "width": 1254,
       "height": 1254,
       "alpha": true,
-      "generated_source": "exec-fa8cf25e-0c80-4d7e-93f3-6f8dec4efae5.png"
+      "generated_source": "exec-0f736be6-a264-44c6-b620-bbb35a5de556.png"
     },
     {
       "id": "creature-centaur-scout",
@@ -453,17 +453,17 @@
     },
     {
       "id": "creature-chorus-maw",
-      "name": "Chorus Maw",
+      "name": "The Hollow Choir",
       "source": "design/bestiary/creatures/chorus-maw.md",
       "illustration": "design/bestiary/art/creatures/chorus-maw.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-chorus-maw",
-      "sha256": "b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57",
+      "sha256": "437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb",
       "width": 1254,
       "height": 1254,
       "alpha": true,
-      "generated_source": "exec-0cb76012-1af2-4f28-9c83-373a0bce168b.png"
+      "generated_source": "exec-48ea4484-abee-4755-884c-23f0719bb794.png"
     },
     {
       "id": "creature-cinder-imp",
@@ -630,7 +630,7 @@
     },
     {
       "id": "creature-deep-elf-webweaver",
-      "name": "Deep Elf Webweaver",
+      "name": "Silkway Keeper",
       "source": "design/bestiary/creatures/deep-elf-webweaver.md",
       "illustration": "design/bestiary/art/creatures/deep-elf-webweaver.png",
       "status": "generated",
@@ -793,17 +793,17 @@
     },
     {
       "id": "creature-gelatinous-cube",
-      "name": "Gelatinous Cube",
+      "name": "Glass Tide",
       "source": "design/bestiary/creatures/gelatinous-cube.md",
       "illustration": "design/bestiary/art/creatures/gelatinous-cube.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-gelatinous-cube",
-      "sha256": "4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e",
+      "sha256": "7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa",
       "width": 1254,
       "height": 1254,
       "alpha": true,
-      "generated_source": "exec-e82708b6-a3c7-410c-a3ca-474dfd7c6e84.png"
+      "generated_source": "exec-184eb385-cb12-43bd-a64b-afd9577f51a1.png"
     },
     {
       "id": "creature-ghast",
@@ -938,7 +938,7 @@
     },
     {
       "id": "creature-gnoll-bonecaller",
-      "name": "Gnoll Bonecaller",
+      "name": "Kharuun Bonecaller",
       "source": "design/bestiary/creatures/gnoll-bonecaller.md",
       "illustration": "design/bestiary/art/creatures/gnoll-bonecaller.png",
       "status": "generated",
@@ -952,7 +952,7 @@
     },
     {
       "id": "creature-gnoll-tracker",
-      "name": "Gnoll Tracker",
+      "name": "Kharuun Tracker",
       "source": "design/bestiary/creatures/gnoll-tracker.md",
       "illustration": "design/bestiary/art/creatures/gnoll-tracker.png",
       "status": "generated",
@@ -1049,7 +1049,7 @@
     },
     {
       "id": "creature-gold-dragon",
-      "name": "Gold Dragon",
+      "name": "Dawnfire Dragon",
       "source": "design/bestiary/creatures/gold-dragon.md",
       "illustration": "design/bestiary/art/creatures/gold-dragon.png",
       "status": "generated",
@@ -1116,7 +1116,7 @@
     },
     {
       "id": "creature-green-dragon",
-      "name": "Green Dragon",
+      "name": "Bittermist Dragon",
       "source": "design/bestiary/creatures/green-dragon.md",
       "illustration": "design/bestiary/art/creatures/green-dragon.png",
       "status": "generated",
@@ -1309,17 +1309,17 @@
     },
     {
       "id": "creature-hook-beak",
-      "name": "Hook-beak",
+      "name": "Canopy Reaver",
       "source": "design/bestiary/creatures/hook-beak.md",
       "illustration": "design/bestiary/art/creatures/hook-beak.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-hook-beak",
-      "sha256": "5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887",
+      "sha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
       "width": 1254,
       "height": 1254,
       "alpha": true,
-      "generated_source": "exec-ea50c32b-fa3a-4082-981b-4230f5786378.png"
+      "generated_source": "exec-1b450d24-3ea8-47f3-b2c0-ff65ab3ecd54.png"
     },
     {
       "id": "creature-horned-devil",
@@ -1557,17 +1557,17 @@
     },
     {
       "id": "creature-mimic-chest",
-      "name": "Mimic Chest",
+      "name": "Sackjaw",
       "source": "design/bestiary/creatures/mimic-chest.md",
       "illustration": "design/bestiary/art/creatures/mimic-chest.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-mimic-chest",
-      "sha256": "37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6",
-      "width": 1254,
-      "height": 1254,
+      "sha256": "977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf",
+      "width": 1283,
+      "height": 1226,
       "alpha": true,
-      "generated_source": "exec-08498e11-bd34-4387-a510-7ee472df6a3f.png"
+      "generated_source": "exec-7b7c17f0-5e59-4b26-95f2-af6d3af125d2.png"
     },
     {
       "id": "creature-minotaur",
@@ -1707,7 +1707,7 @@
     },
     {
       "id": "creature-ochre-jelly",
-      "name": "Ochre Jelly",
+      "name": "Amber Slough",
       "source": "design/bestiary/creatures/ochre-jelly.md",
       "illustration": "design/bestiary/art/creatures/ochre-jelly.png",
       "status": "generated",
@@ -1819,17 +1819,17 @@
     },
     {
       "id": "creature-owlbear",
-      "name": "Owlbear",
+      "name": "Mantleback",
       "source": "design/bestiary/creatures/owlbear.md",
       "illustration": "design/bestiary/art/creatures/owlbear.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-owlbear",
-      "sha256": "a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae",
+      "sha256": "1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51",
       "width": 1254,
       "height": 1254,
       "alpha": true,
-      "generated_source": "exec-0d0fa6c3-2b60-45d4-8b52-c697f29156bc.png"
+      "generated_source": "exec-235f34b9-8b4f-499e-bd6b-3359e81b8c2f.png"
     },
     {
       "id": "creature-pact-broker",
@@ -1900,7 +1900,7 @@
     },
     {
       "id": "creature-red-dragon",
-      "name": "Red Dragon",
+      "name": "Crownfire Dragon",
       "source": "design/bestiary/creatures/red-dragon.md",
       "illustration": "design/bestiary/art/creatures/red-dragon.png",
       "status": "generated",
@@ -2035,17 +2035,17 @@
     },
     {
       "id": "creature-rust-eater",
-      "name": "Rust Eater",
+      "name": "Ironrasp",
       "source": "design/bestiary/creatures/rust-eater.md",
       "illustration": "design/bestiary/art/creatures/rust-eater.png",
       "status": "generated",
       "provenance": "built-in image_gen",
       "prompt_id": "creature-rust-eater",
-      "sha256": "9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee",
+      "sha256": "fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83",
       "width": 1254,
       "height": 1254,
       "alpha": true,
-      "generated_source": "exec-c09849a6-f35e-4331-9cd9-5df3062551e7.png"
+      "generated_source": "exec-8a79168c-9834-4db7-a760-9d61df3bcbb5.png"
     },
     {
       "id": "creature-satyr",
@@ -2089,7 +2089,7 @@
     },
     {
       "id": "creature-shambling-mound",
-      "name": "Shambling Mound",
+      "name": "Reed Warden",
       "source": "design/bestiary/creatures/shambling-mound.md",
       "illustration": "design/bestiary/art/creatures/shambling-mound.png",
       "status": "generated",
@@ -2537,7 +2537,7 @@
     },
     {
       "id": "creature-winter-wolf",
-      "name": "Winter Wolf",
+      "name": "Snowtoll Wolf",
       "source": "design/bestiary/creatures/winter-wolf.md",
       "illustration": "design/bestiary/art/creatures/winter-wolf.png",
       "status": "generated",

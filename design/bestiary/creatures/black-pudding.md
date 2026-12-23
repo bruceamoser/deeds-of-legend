@@ -1,4 +1,4 @@
-# Black Pudding (CV 25)
+# Mortar Slime (CV 25)
 
 *A glossy black mass flows through cracks in masonry, leaving old nails loose in damp holes.*
 

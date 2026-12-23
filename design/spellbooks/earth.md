@@ -11,7 +11,7 @@ Soil, stone, excavation and reinforcement.
 | 1 | Enchanted Rope | 0 | I |
 | 2 | Loosen Earth | 1 | I |
 | 3 | Earthwall | 1 | II |
-| 4 | Cracks Call | 2 | II |
+| 4 | Split the Seam | 2 | II |
 | 5 | Meld into Stone | 2 | III |
 | 6 | Stone Shape | 3 | III |
 | 7 | Stoneskin | 3 | IV |
@@ -58,7 +58,7 @@ Loosen, shift or pile the soil into an adjacent unoccupied square. Work around b
 
 Raise a bank of packed earth 1 square high. It provides cover and costs 2 movement to climb. Each bank square has 6 HP and physical resistance 1.
 
-### Cracks Call
+### Split the Seam
 
 **ID:** spell:earth:4
 **Page:** 4

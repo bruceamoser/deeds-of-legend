@@ -1,6 +1,6 @@
-# Gelatinous Cube (CV 21)
+# Glass Tide (CV 21)
 
-*A transparent block of living gel advances with coins, bones and broken lanterns suspended inside it.*
+*A wall of clear jelly rolls forward in thick, curling folds. A brass buckle rides the crest, sinks through the middle and comes round again.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility -1; Guile -2; Knowledge -2; Reason +0
 

@@ -1,4 +1,4 @@
-# Shambling Mound (CV 41)
+# Reed Warden (CV 41)
 
 *A mound of wet vegetation rises around a core of old wood, carrying nesting birds that barely notice its movement.*
 

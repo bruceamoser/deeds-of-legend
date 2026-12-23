@@ -1,4 +1,4 @@
-# Green Dragon (CV 108)
+# Bittermist Dragon (CV 108)
 
 *A forest dragon wears living moss between its green scales and speaks with the patient courtesy of a practiced liar.*
 

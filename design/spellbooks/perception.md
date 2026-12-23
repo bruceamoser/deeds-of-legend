@@ -11,7 +11,7 @@ Illusions experienced by minds, not physical matter.
 | 1 | Minor Illusion | 0 | I |
 | 2 | Silent Image | 1 | I |
 | 3 | Disguise Self | 1 | II |
-| 4 | Mirror Image | 2 | II |
+| 4 | Three False Selves | 2 | II |
 | 5 | Invisibility | 2 | III |
 | 6 | Major Image | 3 | III |
 | 7 | Greater Invisibility | 3 | IV |
@@ -58,7 +58,7 @@ Shape a silent moving image. A Maneuver may move it up to 3 squares and alter it
 
 Change your apparent face, clothing and proportions within your existing size. Your voice and tangible shape remain physical. Touch reveals mismatches; close inspection uses the shared illusion procedure.
 
-### Mirror Image
+### Three False Selves
 
 **ID:** spell:perception:4
 **Page:** 4

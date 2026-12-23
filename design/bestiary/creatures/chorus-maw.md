@@ -1,6 +1,6 @@
-# Chorus Maw (CV 41)
+# The Hollow Choir (CV 41)
 
-*A low mound of mouths and mismatched eyes repeats fragments of conversations that no living witness remembers.*
+*A rack of hollow ivory pipes grows along the spine of a hunched, long-legged creature. One pipe whispers a child’s name. The others answer in the voices of everyone who went looking.*
 
 **Attributes:** Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +2; Reason +2
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Many-mouthed chorus | Reason | 9 + Dazed 2 / 6 + Dazed 1 / 3 |
+| Broken Refrain | Reason | 9 + Dazed 2 / 6 + Dazed 1 / 3 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -32,7 +32,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 ## Details
 
-### Many-mouthed chorus
+### Broken Refrain
 
 **Target:** Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately. **Player defense:** Reason. **Damage type:** mental.
 
@@ -81,7 +81,7 @@ Move up to 2 squares using a printed movement mode without provoking. Normal ter
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Many-mouthed chorus | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 9 mental damage. Dazed 2. |
+| Broken Refrain | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 9 mental damage. Dazed 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 

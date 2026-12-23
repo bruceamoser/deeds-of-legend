@@ -70,7 +70,7 @@ This is the one free signature choice for level 1.
 
 **Restoration II.** Learn Healing Word, Lesser Restoration.
 
-**Growth I.** Learn Druidcraft, Entangle.
+**Growth I.** Learn Green Fingers, Entangle.
 
 **Wild Harvest I.** Main Action · 1 hour · Knowledge. Search an accessible area for food or drinkable water. The DA defines the area and confirms a plausible source before you roll. Raise one Food Bundle or Water Flask of the chosen type by 1/2/3 supply die steps, up to d8 for food or d6 for water. An empty supply starts at d4 on the first step. You can also spend 1 hour with available materials to shelter two people from ordinary rain and wind, without a roll.
 

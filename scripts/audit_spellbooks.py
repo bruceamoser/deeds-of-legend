@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 seen = set()
 actions = Counter()
 cantrips = defaultdict(list)
-attributes = {'Brawn', 'Fortitude', 'Agility', 'Guile', 'Knowledge', 'Reason', 'None',
+attributes = {'Class', 'Brawn', 'Fortitude', 'Agility', 'Guile', 'Knowledge', 'Reason', 'None',
               'As the transmitted spell', 'As the funded spell'}
 books = sorted((ROOT / 'design/spellbooks').glob('*.md'))
 for path in books:

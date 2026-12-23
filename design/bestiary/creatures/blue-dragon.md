@@ -1,4 +1,4 @@
-# Blue Dragon (CV 116)
+# Stormcrest Dragon (CV 116)
 
 *Blue scales rise from a desert dragon's head like polished mineral plates, and sparks dance between its horns.*
 

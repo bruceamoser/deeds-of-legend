@@ -1,4 +1,4 @@
-# Deep Elf Webweaver (CV 14)
+# Silkway Keeper (CV 14)
 
 *Fine silk covers this underground artisan's sleeves, while pale fingers test every strand like a musician tuning strings.*
 

@@ -1,4 +1,4 @@
-# Bugbear Ambusher (CV 26)
+# Ragmantle (CV 26)
 
 *Long arms, padded boots and a cloak stitched from old blankets make this broad hunter strangely quiet.*
 

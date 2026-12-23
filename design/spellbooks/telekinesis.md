@@ -9,8 +9,8 @@ Move objects through directed force.
 | Page | Spell | SP | Section |
 |---|---|---:|---|
 | 1 | Arcane Bolt | 0 | I |
-| 2 | Mage Hand | 1 | I |
-| 3 | Magic Missile | 1 | II |
+| 2 | Threads of Force | 1 | I |
+| 3 | Splintered Force | 1 | II |
 | 4 | Staying | 2 | II |
 | 5 | Levitate — Objects | 2 | III |
 | 6 | Shatter | 3 | III |
@@ -35,7 +35,7 @@ Move objects through directed force.
 
 Strike with a bolt of compressed force. Deal 2/3/5 force damage.
 
-### Mage Hand
+### Threads of Force
 
 **ID:** spell:telekinesis:2
 **Page:** 2
@@ -45,9 +45,9 @@ Strike with a bolt of compressed force. Deal 2/3/5 force damage.
 **Target / range:** One unattended object of Bulk 1 or less within 6 squares
 **Duration:** Until your next turn ends
 
-A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting.
+Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting.
 
-### Magic Missile
+### Splintered Force
 
 **ID:** spell:telekinesis:3
 **Page:** 3
@@ -58,7 +58,7 @@ A spectral hand lifts and moves the object up to 2 squares, or opens one unlocke
 **Target / range:** Up to three creatures within 12 squares
 **Duration:** Instant
 
-Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.
+A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.
 
 ### Staying
 

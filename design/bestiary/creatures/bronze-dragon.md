@@ -1,6 +1,6 @@
-# Bronze Dragon (CV 111)
+# Stormtide Dragon (CV 111)
 
-*Salt has darkened the ridges of a bronze dragon whose curiosity draws it toward ships, arguments and unfinished songs.*
+*Salt has darkened the bronze ridges of a stormtide dragon whose curiosity draws it toward ships, arguments and unfinished songs.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1
 

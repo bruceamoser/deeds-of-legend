@@ -12,7 +12,7 @@ Secure doors, containers and magical workings.
 | 2 | Alarm | 1 | I |
 | 3 | Arcane Lock | 1 | II |
 | 4 | Knock | 2 | II |
-| 5 | Magic Mouth — Warning | 2 | III |
+| 5 | The Sentry’s Cry | 2 | III |
 | 6 | Glyph of Warding | 3 | III |
 | 7 | Rune Mastery — Seal | 3 | IV |
 | 8 | Secret Chest | 4 | IV |
@@ -70,7 +70,7 @@ Add magical fastening. An ordinary opening objective increases by 3 progress. Na
 
 A sharp knock carries 12 squares. Choose one fastening. Against Arcane Lock, end its magical fastening automatically and leave any physical lock in place. Against an ordinary fastening, roll to add 2/3/4 progress toward opening it.
 
-### Magic Mouth — Warning
+### The Sentry’s Cry
 
 **ID:** spell:seals:5
 **Page:** 5

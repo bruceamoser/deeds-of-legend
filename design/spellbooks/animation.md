@@ -13,10 +13,10 @@ Give objects movement and bounded instructions.
 | 3 | Enchanted Rope — Rigging | 1 | II |
 | 4 | Dancing Weapon | 2 | II |
 | 5 | Animate Objects | 2 | III |
-| 6 | Low Intelligence | 3 | III |
-| 7 | Medium Intelligence | 3 | IV |
-| 8 | High Intelligence | 4 | IV |
-| A1 | Very High Intelligence | 5 | V |
+| 6 | The First Thought | 3 | III |
+| 7 | The Listening Mind | 3 | IV |
+| 8 | A Mind of Its Own | 4 | IV |
+| A1 | The Waking Witness | 5 | V |
 | A2 | Animate Objects — Greater | 5 | VI |
 | A3 | Simulacrum | 8 | VII |
 
@@ -82,7 +82,7 @@ Set the weapon dancing as a single summoned form with 6 HP, Speed 4 and your att
 
 Animate them as one group with shared 10 HP, Speed 4, and your attributes for defenses. They occupy one square together. Give one immediate Main command to attack one adjacent target for 3/5/7 physical damage or perform a simple task. Use normal commands and the six-square tether thereafter.
 
-### Low Intelligence
+### The First Thought
 
 **ID:** spell:animation:6
 **Page:** 6
@@ -94,7 +94,7 @@ Animate them as one group with shared 10 HP, Speed 4, and your attributes for de
 
 Awaken a mind with Knowledge +1 and memory of three short instructions. Within 6 squares, you communicate telepathically and may use its score for Knowledge rolls, including casting, under the fixed-value item rules. Your own attributes determine DP, class qualifications and maximum SP. Keep one intelligent item of any grade. Movement and work use separate animation and commands.
 
-### Medium Intelligence
+### The Listening Mind
 
 **ID:** spell:animation:7
 **Page:** 7
@@ -106,7 +106,7 @@ Awaken a mind with Knowledge +1 and memory of three short instructions. Within 6
 
 Awaken a mind with Knowledge +2 and one language you know. It remembers ten short messages and hears within 1 square. Within 6 squares, you communicate telepathically and may use its score for Knowledge rolls, including casting, under the fixed-value item rules. Your own attributes determine DP, class qualifications and maximum SP. This replaces your prior intelligent item; physical activity uses separate animation and commands.
 
-### High Intelligence
+### A Mind of Its Own
 
 **ID:** spell:animation:8
 **Page:** 8
@@ -118,7 +118,7 @@ Awaken a mind with Knowledge +2 and one language you know. It remembers ten shor
 
 Awaken a mind with Knowledge +3, one language you know and a chosen personality. It hears within 3 squares and remembers its week's experiences. Within 6 squares, you communicate telepathically and may use its score for Knowledge rolls, including casting, under the fixed-value item rules. Your own attributes determine DP, class qualifications and maximum SP. This replaces your prior intelligent item; physical activity uses separate animation and commands.
 
-### Very High Intelligence
+### The Waking Witness
 
 **ID:** spell:animation:a1
 **Page:** A1

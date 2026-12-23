@@ -12,7 +12,7 @@ Communication and bounded access to thought.
 | 2 | Comprehend Languages | 1 | I |
 | 3 | Detect Thoughts | 1 | II |
 | 4 | Tongues | 2 | II |
-| 5 | Sending | 2 | III |
+| 5 | The Far Whisper | 2 | III |
 | 6 | Telepathic Bond | 3 | III |
 | 7 | Modify Memory | 3 | IV |
 | 8 | Inner Thoughts | 4 | IV |
@@ -71,7 +71,7 @@ Read surface impressions. Learn 1/2/3 immediate concerns or sensory impressions,
 
 The recipient can understand and speak the ordinary languages of creatures addressing it. Its voice remains its own. Reading and writing use languages it already knows.
 
-### Sending
+### The Far Whisper
 
 **ID:** spell:thought:5
 **Page:** 5

@@ -8,12 +8,12 @@ Use the [family finder](families.md) for classic names and related variants, or 
 
 | Creature | Role | HP | CV | Summon |
 |---|---|---:|---:|---|
-| [Cavern Lurker](creatures/cavern-lurker.md) | Position hunter | 28 | 29 | Ineligible |
-| [Chorus Maw](creatures/chorus-maw.md) | Disabler | 26 | 41 | Ineligible |
 | [Faceless Envoy](creatures/faceless-envoy.md) | Sight disruptor | 24 | 22 | Ineligible |
-| [Rust Eater](creatures/rust-eater.md) | Pursuit controller | 18 | 16 | Ineligible |
+| [Ironrasp](creatures/rust-eater.md) | Pursuit controller | 18 | 16 | Ineligible |
 | [Starless Oracle](creatures/starless-oracle.md) | Information horror | 28 | 29 | Ineligible |
+| [The Hollow Choir](creatures/chorus-maw.md) | Disabler | 26 | 41 | Ineligible |
 | [Thought Leech](creatures/thought-leech.md) | Disabler | 20 | 20 | Ineligible |
+| [Vault Angler](creatures/cavern-lurker.md) | Position hunter | 28 | 29 | Ineligible |
 
 ## Animal
 
@@ -49,22 +49,22 @@ Use the [family finder](families.md) for classic names and related variants, or 
 |---|---|---:|---:|---|
 | [Basilisk](creatures/basilisk.md) | Gaze controller | 22 | 20 | Ineligible |
 | [Burrowing Maw](creatures/burrowing-maw.md) | Ambush burrower | 25 | 26 | Ineligible |
+| [Canopy Reaver](creatures/hook-beak.md) | Territorial hunter | 23 | 18 | Ineligible |
 | [Chimera](creatures/chimera.md) | Attrition striker | 42 | 69 | Ineligible |
 | [Cockatrice](creatures/cockatrice.md) | Disabler | 14 | 13 | Ineligible |
 | [Gargoyle](creatures/gargoyle.md) | Attrition striker | 24 | 27 | Ineligible |
 | [Griffin](creatures/griffin.md) | Flying predator | 30 | 28 | Ineligible |
 | [Harpy](creatures/harpy.md) | Position hunter | 20 | 21 | Ineligible |
-| [Hook-beak](creatures/hook-beak.md) | Territorial hunter | 23 | 18 | Ineligible |
 | [Hydra](creatures/hydra.md) | Holder | 46 | 68 | Ineligible |
 | [Manticore](creatures/manticore.md) | Attrition striker | 30 | 30 | Ineligible |
-| [Mimic Chest](creatures/mimic-chest.md) | Ambusher | 20 | 18 | Ineligible |
+| [Mantleback](creatures/owlbear.md) | Attrition striker | 28 | 27 | Ineligible |
 | [Minotaur](creatures/minotaur.md) | Displacer | 28 | 27 | Ineligible |
-| [Owlbear](creatures/owlbear.md) | Attrition striker | 28 | 27 | Ineligible |
 | [Pegasus](creatures/pegasus.md) | Displacer | 24 | 23 | Ineligible |
 | [River Serpent](creatures/river-serpent.md) | Aquatic controller | 34 | 33 | Ineligible |
 | [Roc](creatures/roc.md) | Holder | 53 | 53 | Ineligible |
+| [Sackjaw](creatures/mimic-chest.md) | Ambusher | 20 | 18 | Ineligible |
+| [Snowtoll Wolf](creatures/winter-wolf.md) | Cold controller | 29 | 53 | Ineligible |
 | [Sphinx](creatures/sphinx.md) | Disabler | 36 | 44 | Ineligible |
-| [Winter Wolf](creatures/winter-wolf.md) | Cold controller | 29 | 53 | Ineligible |
 
 ## Celestial
 
@@ -94,14 +94,14 @@ Use the [family finder](families.md) for classic names and related variants, or 
 
 | Creature | Role | HP | CV | Summon |
 |---|---|---:|---:|---|
-| [Black Dragon](creatures/black-dragon.md) | Pursuit controller | 55 | 104 | Ineligible |
-| [Blue Dragon](creatures/blue-dragon.md) | Disabler | 60 | 116 | Ineligible |
-| [Bronze Dragon](creatures/bronze-dragon.md) | Sound disruptor | 55 | 111 | Ineligible |
-| [Gold Dragon](creatures/gold-dragon.md) | Sight disruptor | 64 | 136 | Ineligible |
-| [Green Dragon](creatures/green-dragon.md) | Debuffer | 55 | 108 | Ineligible |
+| [Bittermist Dragon](creatures/green-dragon.md) | Debuffer | 55 | 108 | Ineligible |
+| [Crownfire Dragon](creatures/red-dragon.md) | Territorial sovereign | 56 | 132 | Ineligible |
+| [Dawnfire Dragon](creatures/gold-dragon.md) | Sight disruptor | 64 | 136 | Ineligible |
 | [Many-headed Marsh Wyrm](creatures/many-headed-marsh-wyrm.md) | Many-target brute | 53 | 71 | Ineligible |
-| [Red Dragon](creatures/red-dragon.md) | Territorial sovereign | 56 | 132 | Ineligible |
+| [Mire Dragon](creatures/black-dragon.md) | Pursuit controller | 55 | 104 | Ineligible |
 | [Rime Dragon](creatures/rime-dragon.md) | Winter ambusher | 55 | 68 | Ineligible |
+| [Stormcrest Dragon](creatures/blue-dragon.md) | Disabler | 60 | 116 | Ineligible |
+| [Stormtide Dragon](creatures/bronze-dragon.md) | Sound disruptor | 55 | 111 | Ineligible |
 | [Wyvern](creatures/wyvern.md) | Debuffer | 30 | 31 | Ineligible |
 | [Young Ember Drake](creatures/young-ember-drake.md) | Flying artillery | 28 | 29 | Ineligible |
 
@@ -176,11 +176,7 @@ Use the [family finder](families.md) for classic names and related variants, or 
 |---|---|---:|---:|---|
 | [Bandit Bow](creatures/bandit-bow.md) | Artillery | 10 | 10 | Ineligible |
 | [Battle Chaplain](creatures/battle-chaplain.md) | Healer | 18 | 13 | Ineligible |
-| [Bugbear Ambusher](creatures/bugbear-ambusher.md) | Disabler | 22 | 26 | Ineligible |
 | [Centaur Scout](creatures/centaur-scout.md) | Ranged controller | 20 | 18 | Ineligible |
-| [Deep Elf Webweaver](creatures/deep-elf-webweaver.md) | Debuffer | 18 | 14 | Ineligible |
-| [Gnoll Bonecaller](creatures/gnoll-bonecaller.md) | Fear controller | 18 | 18 | Ineligible |
-| [Gnoll Tracker](creatures/gnoll-tracker.md) | Attrition striker | 16 | 14 | Ineligible |
 | [Goblin Boss](creatures/goblin-boss.md) | Knockdown fighter | 18 | 21 | Ineligible |
 | [Goblin Firestarter](creatures/goblin-firestarter.md) | Burning striker | 11 | 11 | Ineligible |
 | [Goblin Rattlechanter](creatures/goblin-rattlechanter.md) | Disabler | 12 | 13 | Ineligible |
@@ -192,6 +188,8 @@ Use the [family finder](families.md) for classic names and related variants, or 
 | [Hobgoblin Longbow](creatures/hobgoblin-longbow.md) | Ranged controller | 14 | 17 | Ineligible |
 | [Hobgoblin Marshal](creatures/hobgoblin-marshal.md) | Displacer | 28 | 31 | Ineligible |
 | [Hobgoblin Shieldguard](creatures/hobgoblin-shieldguard.md) | Displacer | 18 | 22 | Ineligible |
+| [Kharuun Bonecaller](creatures/gnoll-bonecaller.md) | Fear controller | 18 | 18 | Ineligible |
+| [Kharuun Tracker](creatures/gnoll-tracker.md) | Attrition striker | 16 | 14 | Ineligible |
 | [Kobold Emberkeeper](creatures/kobold-emberkeeper.md) | Burning striker | 13 | 13 | Ineligible |
 | [Kobold Trapkeeper](creatures/kobold-trapkeeper.md) | Terrain keeper | 8 | 7 | Ineligible |
 | [Kobold Tunnel Scout](creatures/kobold-tunnel-scout.md) | Pursuit controller | 9 | 10 | Ineligible |
@@ -203,8 +201,10 @@ Use the [family finder](families.md) for classic names and related variants, or 
 | [Orc Outrider](creatures/orc-outrider.md) | Mobile fighter | 15 | 12 | Ineligible |
 | [Orc Shieldbreaker](creatures/orc-shieldbreaker.md) | Displacer | 22 | 21 | Ineligible |
 | [Orc Warcaller](creatures/orc-warcaller.md) | Disabler | 20 | 20 | Ineligible |
+| [Ragmantle](creatures/bugbear-ambusher.md) | Disabler | 22 | 26 | Ineligible |
 | [Road Bandit](creatures/road-bandit.md) | Skirmisher | 12 | 9 | Ineligible |
 | [Shield Soldier](creatures/shield-soldier.md) | Defender | 14 | 17 | Ineligible |
+| [Silkway Keeper](creatures/deep-elf-webweaver.md) | Debuffer | 18 | 14 | Ineligible |
 | [Veteran Captain](creatures/veteran-captain.md) | Leader | 24 | 29 | Ineligible |
 | [Werebear](creatures/werebear.md) | Displacer | 32 | 29 | Ineligible |
 | [Wererat](creatures/wererat.md) | Debuffer | 18 | 15 | Ineligible |
@@ -214,11 +214,11 @@ Use the [family finder](families.md) for classic names and related variants, or 
 
 | Creature | Role | HP | CV | Summon |
 |---|---|---:|---:|---|
-| [Black Pudding](creatures/black-pudding.md) | Pursuit controller | 32 | 25 | Ineligible |
+| [Amber Slough](creatures/ochre-jelly.md) | Holder | 22 | 16 | Ineligible |
 | [Crystal Ooze](creatures/crystal-ooze.md) | Ambush hazard | 24 | 22 | Ineligible |
-| [Gelatinous Cube](creatures/gelatinous-cube.md) | Holder | 28 | 21 | Ineligible |
+| [Glass Tide](creatures/gelatinous-cube.md) | Holder | 28 | 21 | Ineligible |
 | [Mire Ooze](creatures/mire-ooze.md) | Slow controller | 16 | 11 | Ineligible |
-| [Ochre Jelly](creatures/ochre-jelly.md) | Holder | 22 | 16 | Ineligible |
+| [Mortar Slime](creatures/black-pudding.md) | Pursuit controller | 32 | 25 | Ineligible |
 
 ## Plant
 
@@ -226,7 +226,7 @@ Use the [family finder](families.md) for classic names and related variants, or 
 |---|---|---:|---:|---|
 | [Giant Flytrap](creatures/giant-flytrap.md) | Holder | 24 | 23 | Ineligible |
 | [Old Root Guardian](creatures/old-root-guardian.md) | Ancient guardian | 44 | 60 | Ineligible |
-| [Shambling Mound](creatures/shambling-mound.md) | Holder | 32 | 41 | Ineligible |
+| [Reed Warden](creatures/shambling-mound.md) | Holder | 32 | 41 | Ineligible |
 | [Spore Shepherd](creatures/spore-shepherd.md) | Area disabler | 18 | 13 | Ineligible |
 | [Thorn Lurker](creatures/thorn-lurker.md) | Ambush controller | 22 | 20 | Ineligible |
 | [Walking Thorn](creatures/walking-thorn.md) | Attrition striker | 20 | 19 | Ineligible |
@@ -254,8 +254,8 @@ Use the [family finder](families.md) for classic names and related variants, or 
 | [Ghast](creatures/ghast.md) | Disabler | 24 | 25 | Undead 7 |
 | [Grave Wisp](creatures/grave-wisp.md) | Lurer | 6 | 7 | Undead 1 |
 | [Lich — Tomb Sage](creatures/tomb-sage.md) | Arcane villain | 40 | 57 | Ineligible |
-| [Mummy](creatures/mummy.md) | Holder | 26 | 31 | Undead 7 |
 | [Mummy King](creatures/mummy-king.md) | Fear controller | 38 | 48 | Ineligible |
+| [Mummy](creatures/mummy.md) | Holder | 26 | 31 | Undead 7 |
 | [Plague Zombie](creatures/plague-zombie.md) | Debuffer | 18 | 12 | Undead 3 |
 | [Shadow](creatures/shadow.md) | Pursuit controller | 14 | 19 | Undead 3 |
 | [Skeleton Archer](creatures/bone-archer.md) | Artillery | 8 | 7 | Undead 1 |

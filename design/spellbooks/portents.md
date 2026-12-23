@@ -12,12 +12,12 @@ Bounded warnings and possible consequences.
 | 2 | Guidance | 1 | I |
 | 3 | Augury | 1 | II |
 | 4 | Intuitions | 2 | II |
-| 5 | Anticipations I | 2 | III |
-| 6 | Spell Anticipations | 3 | III |
+| 5 | Glimpse of Peril | 2 | III |
+| 6 | Read the Casting | 3 | III |
 | 7 | Divination | 3 | IV |
 | 8 | Commune | 4 | IV |
 | A1 | Foresight | 5 | V |
-| A2 | Anticipations True | 5 | VI |
+| A2 | The Road Untaken | 5 | VI |
 | A3 | Foresight — Shared Vigil | 5 | VII |
 
 ## Spells
@@ -71,7 +71,7 @@ Ask whether the contemplated course is likely to bring benefit, danger, both or 
 
 A momentary warning sharpens your response. Gain 1 Boon to that defense.
 
-### Anticipations I
+### Glimpse of Peril
 
 **ID:** spell:portents:5
 **Page:** 5
@@ -83,7 +83,7 @@ A momentary warning sharpens your response. Gain 1 Boon to that defense.
 
 Read the next immediate threat. Once during the duration, gain 2 Boons to one defense you declare before rolling. The spell ends when you use that benefit.
 
-### Spell Anticipations
+### Read the Casting
 
 **ID:** spell:portents:6
 **Page:** 6
@@ -131,7 +131,7 @@ Ask up to three questions answerable by yes, no or uncertain. Answers reflect th
 
 Give the recipient 1 Boon to defenses. Once during the duration, after a defense roll, it may reroll the whole roll and keep either result. Recasting replaces the previous benefit on that creature.
 
-### Anticipations True
+### The Road Untaken
 
 **ID:** spell:portents:a2
 **Page:** A2
@@ -141,7 +141,7 @@ Give the recipient 1 Boon to defenses. Once during the duration, after a defense
 **Target / range:** Self
 **Duration:** The triggering defense
 
-Follow an alternate future. Reroll the whole defense and keep either result. Use at most one Anticipations True casting on a given defense.
+Follow an alternate future. Reroll the whole defense and keep either result. Use at most one casting of The Road Untaken on a given defense.
 
 ### Foresight — Shared Vigil
 

@@ -1,4 +1,4 @@
-# Red Dragon (CV 132)
+# Crownfire Dragon (CV 132)
 
 *An immense red-scaled dragon with a horned head, broad wings and a furnace-bright throat. Intelligent and deeply possessive, it treats territory, tribute and reputation as parts of the same hoard.*
 
@@ -133,6 +133,6 @@ The incoming attack names the defense attribute; use the six values above. Same 
 
 Reference I=2.162, O=24.048. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.
 
-**Ability sources:** [breaking roar](../../monster-abilities/breaking-roar.md), [breath](../../monster-abilities/breath.md), [red dragon dig in](../../monster-abilities/red-dragon-dig-in.md), [sweeping attack](../../monster-abilities/sweeping-attack.md), [Tail Retort](../../monster-abilities/tail-retort.md), [wing beat](../../monster-abilities/wing-beat.md).
+**Ability sources:** [breaking roar](../../monster-abilities/breaking-roar.md), [breath](../../monster-abilities/breath.md), [Dig In](../../monster-abilities/red-dragon-dig-in.md), [sweeping attack](../../monster-abilities/sweeping-attack.md), [Tail Retort](../../monster-abilities/tail-retort.md), [wing beat](../../monster-abilities/wing-beat.md).
 
 [Roster](../roster.md) · [Agreed Stability](../../rules/stability.md)

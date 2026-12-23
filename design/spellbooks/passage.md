@@ -9,7 +9,7 @@ Cross distances and supernatural boundaries.
 | Page | Spell | SP | Section |
 |---|---|---:|---|
 | 1 | Landing | 0 | I |
-| 2 | Misty Step | 1 | I |
+| 2 | Fold the Distance | 1 | I |
 | 3 | Blink | 1 | II |
 | 4 | Dimension Door | 2 | II |
 | 5 | Long Door | 2 | III |
@@ -34,7 +34,7 @@ Cross distances and supernatural boundaries.
 
 Reduce your effective falling distance by 3 squares and land upright if the landing supports you. Resolve any remaining distance normally.
 
-### Misty Step
+### Fold the Distance
 
 **ID:** spell:passage:2
 **Page:** 2
@@ -44,7 +44,7 @@ Reduce your effective falling distance by 3 squares and land upright if the land
 **Target / range:** Self; an unoccupied supported square you can see within 2 squares
 **Duration:** Instant
 
-Step through a curl of mist to the chosen square with your carried gear. This teleportation traverses the intervening space instantly.
+The space ahead folds like a page. Step into the chosen square with your carried gear. This teleportation traverses the intervening space instantly.
 
 ### Blink
 

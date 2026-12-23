@@ -1,4 +1,4 @@
-# Winter Wolf (CV 53)
+# Snowtoll Wolf (CV 53)
 
 *A white wolf speaks through teeth furred with frost and leaves no melted prints even on sunlit snow.*
 

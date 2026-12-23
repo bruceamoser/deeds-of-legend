@@ -8,7 +8,7 @@ Contact incorporeal beings and understand hauntings.
 
 | Page | Spell | SP | Section |
 |---|---|---:|---|
-| 1 | Chill Touch | 0 | I |
+| 1 | Barrow Chill | 0 | I |
 | 2 | Gentle Repose | 1 | I |
 | 3 | Speak with Dead | 1 | II |
 | 4 | Spirit Guardians | 2 | II |
@@ -22,7 +22,7 @@ Contact incorporeal beings and understand hauntings.
 
 ## Spells
 
-### Chill Touch
+### Barrow Chill
 
 **ID:** spell:spirits:1
 **Page:** 1
@@ -33,7 +33,7 @@ Contact incorporeal beings and understand hauntings.
 **Target / range:** One creature within 6 squares
 **Duration:** Instant
 
-A spectral hand closes around the target. Deal 2/3/5 life damage.
+The cold of the grave settles over the target. Deal 2/3/5 life damage.
 
 ### Gentle Repose
 

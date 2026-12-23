@@ -15,23 +15,23 @@ The complete rules for every spell, including mastery, appear with its book. Fol
 | Divination | [Detection](spellbooks/detection.md) | Sight True |
 | Mentalism | [Dreams](spellbooks/dreams.md) | Astral Projection |
 | Elements | [Earth](spellbooks/earth.md) | Earthquake |
-| Divination | [Echoes](spellbooks/echoes.md) | Vision Behind — Ages |
+| Divination | [Echoes](spellbooks/echoes.md) | Echoes of Antiquity |
 | Mentalism | [Emotion](spellbooks/emotion.md) | Antipathy/Sympathy |
-| Divination | [Farseeing](spellbooks/farseeing.md) | Long Sense True |
+| Divination | [Farseeing](spellbooks/farseeing.md) | Borrowed Senses |
 | Elements | [Flame](spellbooks/flame.md) | Meteor Swarm |
 | Life | [Growth](spellbooks/growth.md) | Transport via Plants |
-| Force | [Imbuement](spellbooks/imbuement.md) | Imbue Spell |
+| Force | [Imbuement](spellbooks/imbuement.md) | The Spellbound Vessel |
 | Invocation | [Passage](spellbooks/passage.md) | Demiplane |
 | Mentalism | [Perception](spellbooks/perception.md) | Programmed Illusion |
 | Divination | [Portents](spellbooks/portents.md) | Foresight — Shared Vigil |
 | Wards | [Protection](spellbooks/protection.md) | Prismatic Wall |
 | Life | [Restoration](spellbooks/restoration.md) | True Resurrection |
-| Wards | [Sanctuary](spellbooks/sanctuary.md) | Mighty Fortress |
+| Wards | [Sanctuary](spellbooks/sanctuary.md) | Raise the Living Keep |
 | Wards | [Seals](spellbooks/seals.md) | Gate — World Anchor |
 | Force | [Shaping](spellbooks/shaping.md) | True Polymorph — Objects |
 | Invocation | [Spirits](spellbooks/spirits.md) | Lifegiving |
 | Force | [Telekinesis](spellbooks/telekinesis.md) | Reverse Gravity |
 | Mentalism | [Thought](spellbooks/thought.md) | Thought Steal |
 | Life | [Transformation](spellbooks/transformation.md) | True Polymorph — Living |
-| Wards | [Unraveling](spellbooks/unraveling.md) | Unessence |
+| Wards | [Unraveling](spellbooks/unraveling.md) | The Final Unbinding |
 | Elements | [Water](spellbooks/water.md) | Tsunami |

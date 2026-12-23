@@ -1,4 +1,4 @@
-# Ochre Jelly (CV 16)
+# Amber Slough (CV 16)
 
 *An amber-colored jelly flattens into a thin sheet before gathering itself into a heavy muscular wave.*
 

@@ -8,9 +8,9 @@ Cultivate plants and living structures.
 
 | Page | Spell | SP | Section |
 |---|---|---:|---|
-| 1 | Druidcraft | 0 | I |
+| 1 | Green Fingers | 0 | I |
 | 2 | Entangle | 1 | I |
-| 3 | Goodberry | 1 | II |
+| 3 | Wayfarer’s Berries | 1 | II |
 | 4 | Speak with Plants | 2 | II |
 | 5 | Spike Growth | 2 | III |
 | 6 | Plant Growth | 3 | III |
@@ -22,7 +22,7 @@ Cultivate plants and living structures.
 
 ## Spells
 
-### Druidcraft
+### Green Fingers
 
 **ID:** spell:growth:1
 **Page:** 1
@@ -49,7 +49,7 @@ Open a flower, ripen one already-growing fruit, make a seed sprout, or read whet
 
 Roots grasp through soil. Apply Slowed 1/2/3 to creatures in the area when cast. The area is difficult terrain while sustained. Each upkeep renews Slowed 1 on those originally caught who remain in the area. A conscious caught creature may spend a Main Action to escape; success removes this casting’s Slowed and protects it from being caught again by the same casting. Leaving the area or ending Sustain also removes this casting’s Slowed. Difficult terrain remains while the roots persist.
 
-### Goodberry
+### Wayfarer’s Berries
 
 **ID:** spell:growth:3
 **Page:** 3
