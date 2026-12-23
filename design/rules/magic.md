@@ -82,7 +82,7 @@ Mental and social spells state the information, progress, conditions or choices 
 
 Cancellation is progress against a particular casting. Its target is **2 + the spell's printed SP cost**, unless the effect states its own remedy. Use the target of the affected spell rather than any extra SP spent transferring it. Keep accumulated progress while that same casting remains active. Completing the objective ends that casting; incomplete progress expires when it ends. A Reaction that interrupts casting must reach its target during that trigger to prevent resolution. Its block states any partial effect.
 
-Spellbook spells, including Rituals, may be unraveled when the cancellation entry can reach and identify the effect. Removing a lasting enchantment follows its explicit remedy or Unessence. A specific remedy such as Remove Curse may end an effect immediately when the effect says so. Ordinary material shaped by a completed spell remains an ordinary object afterward.
+Spellbook spells, including Rituals, may be unraveled when the cancellation entry can reach and identify the effect. Removing a lasting enchantment follows its explicit remedy or The Final Unbinding. A specific remedy such as Remove Curse may end an effect immediately when the effect says so. Ordinary material shaped by a completed spell remains an ordinary object afterward.
 
 ## Sharing Spell Points
 
@@ -92,4 +92,4 @@ Choose two different personal reserves for a transfer. A summoned form, animated
 
 A transmitted spell uses its own action category and costs as stated by the channeling block. Its original caster makes any casting roll and handles sustain; the releasing ally uses the named Reaction. Rituals retain their full ritual time and preparation, and are outside effects that explicitly transmit a Main Action spell.
 
-Choose a spell from outside the Channeling book when you use Channel Spell or Lord Channels. Channeling one of the book's own spells would send the magic back as arcane feedback.
+Choose a spell from outside the Channeling book when you use Channel Spell or Cast in Concert. Channeling one of the book's own spells would send the magic back as arcane feedback.

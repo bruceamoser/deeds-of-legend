@@ -15,10 +15,10 @@ Read traces left by past events.
 | 5 | Vision Guide | 2 | III |
 | 6 | Delving | 3 | III |
 | 7 | Vision Location | 3 | IV |
-| 8 | Past Store | 4 | IV |
+| 8 | Witness Stone | 4 | IV |
 | A1 | Legend Lore | 5 | V |
 | A2 | Past Truth | 5 | VI |
-| A3 | Vision Behind — Ages | 5 | VII |
+| A3 | Echoes of Antiquity | 5 | VII |
 
 ## Spells
 
@@ -106,7 +106,7 @@ Add 2/4/6 progress toward uncovering one named part of its history, target 6. At
 
 See the surroundings where the object spent the longest uninterrupted time during the last month. Learn the direction and approximate distance from your present location if that place lies within range.
 
-### Past Store
+### Witness Stone
 
 **ID:** spell:echoes:8
 **Page:** 8
@@ -142,7 +142,7 @@ Ask one question about an important event in its history. Weak reveals one truth
 
 View up to ten minutes of that event from a fixed point at the site. The vision shows what happened there, including audible speech. Magical concealment that obscured the event remains part of the vision.
 
-### Vision Behind — Ages
+### Echoes of Antiquity
 
 **ID:** spell:echoes:a3
 **Page:** A3

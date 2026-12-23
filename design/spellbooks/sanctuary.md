@@ -11,14 +11,14 @@ Protect places and establish safe boundaries.
 | 1 | Resistance | 0 | I |
 | 2 | Sanctuary | 1 | I |
 | 3 | Quiet Ways | 1 | II |
-| 4 | Tiny Hut | 2 | II |
+| 4 | Haven from the Storm | 2 | II |
 | 5 | Private Sanctum | 2 | III |
 | 6 | Hallow | 3 | III |
 | 7 | Guards and Wards | 3 | IV |
 | 8 | Antilife Shell | 4 | IV |
 | A1 | Forbiddance | 5 | V |
-| A2 | Magnificent Mansion | 5 | VI |
-| A3 | Mighty Fortress | 10 | VII |
+| A2 | The House Beyond the Door | 5 | VI |
+| A3 | Raise the Living Keep | 10 | VII |
 
 ## Spells
 
@@ -58,7 +58,7 @@ Give the recipient 1 Boon to defenses while it attends to healing, movement or o
 
 Soften footfalls and rustling gear. Recipients gain 1 Boon to sneaking that depends on quiet movement. Speech and deliberate noise remain audible.
 
-### Tiny Hut
+### Haven from the Storm
 
 **ID:** spell:sanctuary:4
 **Page:** 4
@@ -130,7 +130,7 @@ A barrier of repelling force surrounds you. A living creature crossing its bound
 
 Seal the site against teleportation and planar passage. A travel spell entering or leaving arrives at the nearest safe boundary square instead. Ordinary movement remains available. A successful cancellation objective ends the seal.
 
-### Magnificent Mansion
+### The House Beyond the Door
 
 **ID:** spell:sanctuary:a2
 **Page:** A2
@@ -142,7 +142,7 @@ Seal the site against teleportation and planar passage. A travel spell entering 
 
 Open a comfortable refuge with six furnished rooms, clean water and bedding for twelve. The entrance remains fixed and visible; you may open or close it with a Maneuver while beside it. At expiry occupants and their possessions emerge into safe space beside the original entrance. Furnishings remain part of the refuge. Food is brought by the guests.
 
-### Mighty Fortress
+### Raise the Living Keep
 
 **ID:** spell-mastery:guards-and-wards-living-citadel
 **Page:** A3

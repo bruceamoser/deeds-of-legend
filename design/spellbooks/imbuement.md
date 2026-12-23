@@ -12,13 +12,13 @@ Place magical properties into objects.
 | 2 | Magic Weapon | 1 | I |
 | 3 | Elemental Weapon | 1 | II |
 | 4 | Rune Mastery | 2 | II |
-| 5 | Magic Mouth | 2 | III |
+| 5 | Lend a Voice | 2 | III |
 | 6 | Continual Flame | 3 | III |
 | 7 | Holy Symbol | 3 | IV |
-| 8 | Weapon I | 4 | IV |
+| 8 | Anoint the Weapon | 4 | IV |
 | A1 | Contingency | 5 | V |
-| A2 | Armor IV | 5 | VI |
-| A3 | Imbue Spell | 8 | VII |
+| A2 | Anoint the Armor | 5 | VI |
+| A3 | The Spellbound Vessel | 8 | VII |
 
 ## Spells
 
@@ -70,7 +70,7 @@ Choose fire, cold or lightning. Its attacks deal that type in place of their nor
 
 Pay the stored spell's SP in addition to this ritual. Inscribe its power into the stone. A bearer uses a Main Action to release it, choosing legal targets from their position and using your class’s casting attribute and your value for it. The stone holds one use; you may keep one prepared Rune Mastery stone at a time.
 
-### Magic Mouth
+### Lend a Voice
 
 **ID:** spell:imbuement:5
 **Page:** 5
@@ -106,7 +106,7 @@ Kindle a cool magical flame that sheds bright light to 6 squares. It illuminates
 
 Consecrate it to your chosen spiritual tradition. A bearer holding it gains 1 Boon to its first healing roll or defense against an undead creature, then the blessing ends. You may keep one consecrated symbol at a time.
 
-### Weapon I
+### Anoint the Weapon
 
 **ID:** spell:imbuement:8
 **Page:** 8
@@ -116,7 +116,7 @@ Consecrate it to your chosen spiritual tradition. A bearer holding it gains 1 Bo
 **Target / range:** One weapon beside you; 25 coins of enchanting oil consumed
 **Duration:** 24 hours
 
-The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time.
+The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one casting of Anoint the Weapon active at a time.
 
 ### Contingency
 
@@ -130,7 +130,7 @@ The weapon's damaging attacks gain +1 damage of their normal type before resista
 
 Pay the chosen spell's SP in addition to this ritual. Name a visible or bodily trigger and legal self-directed effect. When triggered while conscious, spend your Reaction to release that spell on yourself. You may keep one Contingency; casting another replaces the earlier preparation.
 
-### Armor IV
+### Anoint the Armor
 
 **ID:** spell:imbuement:a2
 **Page:** A2
@@ -140,9 +140,9 @@ Pay the chosen spell's SP in addition to this ritual. Name a visible or bodily t
 **Target / range:** One suit of armor beside you; 100 coins of enchanting oil consumed
 **Duration:** 7 days
 
-Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one Armor IV enchantment at a time.
+Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one casting of Anoint the Armor active at a time.
 
-### Imbue Spell
+### The Spellbound Vessel
 
 **ID:** spell:imbuement:imbue-spell
 **Page:** A3

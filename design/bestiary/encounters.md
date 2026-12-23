@@ -14,7 +14,7 @@ Review the encounter as a whole. Goblin Scrappers remain a low-HP pack
 threat. The Bridge Troll retains its fire counter and should be tested
 with its bandit allies. Shield Soldiers have 14 HP and CV 17. Their
 utility allowance includes Defend and Shield Hunker when their shields
-can cover the attack. The Red Dragon has 56 HP and CV 132. Its stronger
+can cover the attack. The Crownfire Dragon has 56 HP and CV 132. Its stronger
 Furnace Breath determines the seed CV and retains its full printed cadence.
 
 Across the roster, low-cost creatures retain their existing role and numbers.

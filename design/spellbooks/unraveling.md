@@ -12,13 +12,13 @@ Suppress and dismantle active magic.
 | 2 | Counterspell | 1 | I |
 | 3 | Remove Curse | 1 | II |
 | 4 | Dispel Magic | 2 | II |
-| 5 | Cancel Essence | 2 | III |
-| 6 | Cancel Mentalism | 3 | III |
-| 7 | Cancel Channeling | 3 | IV |
-| 8 | Dispel True | 4 | IV |
+| 5 | Unravel Form | 2 | III |
+| 6 | Unravel Thought | 3 | III |
+| 7 | Unravel Bonds | 3 | IV |
+| 8 | Sever the Threads | 4 | IV |
 | A1 | Antimagic Field | 5 | V |
-| A2 | Cancel True | 5 | VI |
-| A3 | Unessence | 5 | VII |
+| A2 | Break the Casting | 5 | VI |
+| A3 | The Final Unbinding | 5 | VII |
 
 ## Spells
 
@@ -70,7 +70,7 @@ Add 2/3/4 cancellation progress toward one curse's target, normally 2 plus the s
 
 Add 2/3/4 cancellation progress against the chosen effect, target 2 plus its printed SP cost. At completion, end that effect. Partial progress remains while that casting lasts.
 
-### Cancel Essence
+### Unravel Form
 
 **ID:** spell:unraveling:5
 **Page:** 5
@@ -82,7 +82,7 @@ Add 2/3/4 cancellation progress against the chosen effect, target 2 plus its pri
 
 Read and pull apart its elemental structure. Add 3/4/5 cancellation progress toward target 2 plus the spell's printed SP cost. Completing the objective ends that casting.
 
-### Cancel Mentalism
+### Unravel Thought
 
 **ID:** spell:unraveling:6
 **Page:** 6
@@ -94,7 +94,7 @@ Read and pull apart its elemental structure. Add 3/4/5 cancellation progress tow
 
 Quiet its mental pattern. Add 3/4/5 cancellation progress toward target 2 plus the spell's printed SP cost. Completing the objective ends that casting.
 
-### Cancel Channeling
+### Unravel Bonds
 
 **ID:** spell:unraveling:7
 **Page:** 7
@@ -106,7 +106,7 @@ Quiet its mental pattern. Add 3/4/5 cancellation progress toward target 2 plus t
 
 Sever its channel of power. Add 3/4/5 cancellation progress toward target 2 plus its printed SP cost. Completing the objective ends that casting. Independent creatures contacted by magic retain their own existence.
 
-### Dispel True
+### Sever the Threads
 
 **ID:** spell:unraveling:8
 **Page:** 8
@@ -130,7 +130,7 @@ Choose one shared cancellation total of 4/6/8 progress and divide it among the e
 
 Create a quiet zone where magical effects, including your own, are suspended except for this field and its upkeep. Casting and magical targeting operate outside the zone; ongoing durations continue to pass inside it. Effects resume after leaving if their durations remain. Mundane equipment and ordinary actions work normally.
 
-### Cancel True
+### Break the Casting
 
 **ID:** spell:unraveling:a2
 **Page:** A2
@@ -142,7 +142,7 @@ Create a quiet zone where magical effects, including your own, are suspended exc
 
 Add 3/5/7 cancellation progress toward target 2 plus its printed SP cost. At completion it ends before resolving. Otherwise its caster receives 2 Banes on any resolution roll, and incomplete cancellation progress expires.
 
-### Unessence
+### The Final Unbinding
 
 **ID:** spell:unraveling:a3
 **Page:** A3

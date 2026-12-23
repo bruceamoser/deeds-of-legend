@@ -1,6 +1,6 @@
-# Hook-beak (CV 18)
+# Canopy Reaver (CV 18)
 
-*A bear-sized forest predator with dense feathers, hooked claws and a heavy curved beak. Its powerful shoulders and keen eyes make it an effective defender of a concealed nest.*
+*A canopy reaver hangs headfirst from a limb by its hooked hind claws. A fan of barred tail feathers steadies its long body. Below, a nest lies tucked under fallen timber.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +1; Guile +0; Knowledge -2; Reason +1
 

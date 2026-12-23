@@ -1,6 +1,6 @@
-# Owlbear (CV 27)
+# Mantleback (CV 27)
 
-*A heavy feathered predator combines a hooked beak, broad shoulders and a surprisingly delicate nest-building instinct.*
+*A mantleback combs the wool from stolen cloaks with its long foreclaws. When the young stir, it spreads the stiff fringe along its shoulders until it fills the mouth of the nest.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
@@ -74,7 +74,7 @@ After a visible enemy ends voluntary movement adjacent to a willing ally within 
 
 **Senses:** Ordinary sight and hearing.
 
-**Tactics and retreat:** Rake an intruder near the nest, then shove it away. Once the boundary is respected, the owlbear has better things to do than pursue.
+**Tactics and retreat:** Rake an intruder near the nest, then shove it away. Once the boundary is respected, the mantleback has better things to do than pursue.
 
 **Encounter and conversation:** Its nest contains a stolen cloak whose scent makes the owner seem like a returning intruder.
 

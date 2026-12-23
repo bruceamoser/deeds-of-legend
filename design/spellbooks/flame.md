@@ -17,7 +17,7 @@ Heat, ignition and controlled fire.
 | 7 | Fireball | 3 | IV |
 | 8 | Fire Shield | 4 | IV |
 | A1 | Fire Storm | 5 | V |
-| A2 | Delayed Blast Fireball | 5 | VI |
+| A2 | Banked Ember | 5 | VI |
 | A3 | Meteor Swarm | 6 | VII |
 
 ## Spells
@@ -137,7 +137,7 @@ Wreathe yourself in protective heat. Gain cold resistance 2. A creature that dam
 
 Trace a winding furnace across the battlefield. Deal 4/7/10 fire damage to each creature in the chosen squares. Each creature is affected once; exposed unattended flammable objects ignite.
 
-### Delayed Blast Fireball
+### Banked Ember
 
 **ID:** spell:flame:a2
 **Page:** A2
@@ -148,7 +148,7 @@ Trace a winding furnace across the battlefield. Deal 4/7/10 fire damage to each 
 **Target / range:** One visible point within 12 squares; 2-square-radius burst
 **Duration:** Sustained, up to 3 rounds
 
-Place a glowing bead at the point. On casting, or after a later upkeep, you may detonate it. Roll on detonation for 4/6/9 fire damage, adding 1 damage per completed upkeep, maximum +2. Ending sustain or touching the bead detonates it immediately. Every creature in the burst is affected once.
+A glowing ember hangs at the chosen point. On casting, or after a later upkeep, you may detonate it. Roll on detonation for 4/6/9 fire damage, adding 1 damage per completed upkeep, maximum +2. Ending sustain or touching the ember detonates it immediately. Every creature in the burst is affected once.
 
 ### Meteor Swarm
 

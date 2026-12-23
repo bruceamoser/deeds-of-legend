@@ -15,8 +15,8 @@ Advanced pages: Chain Lightning; Control Weather; Storm of Vengeance
 ID: animation:3
 Discipline: Force
 List: Animation
-Pages 7–8: Medium Intelligence; High Intelligence
-Advanced pages: Very High Intelligence; Animate Objects — Greater; Simulacrum
+Pages 7–8: The Listening Mind; A Mind of Its Own
+Advanced pages: The Waking Witness; Animate Objects — Greater; Simulacrum
 
 ## Covenants
 ID: binding:3
@@ -37,7 +37,7 @@ ID: channeling:3
 Discipline: Spellcraft
 List: Channeling
 Pages 7–8: Directed Siphon; Greater Channel
-Advanced pages: Lord Channels; Rechanneling; Power Bridge
+Advanced pages: Cast in Concert; Turn the Current; Power Bridge
 
 ## The Final Season
 ID: decay:3
@@ -71,8 +71,8 @@ Advanced pages: Move Earth; Flesh to Stone; Earthquake
 ID: echoes:3
 Discipline: Divination
 List: Echoes
-Pages 7–8: Vision Location; Past Store
-Advanced pages: Legend Lore; Past Truth; Vision Behind — Ages
+Pages 7–8: Vision Location; Witness Stone
+Advanced pages: Legend Lore; Past Truth; Echoes of Antiquity
 
 ## Heartstrings
 ID: emotion:3
@@ -85,15 +85,15 @@ Advanced pages: Mass Suggestion; Dominate Person; Antipathy/Sympathy
 ID: farseeing:3
 Discipline: Divination
 List: Farseeing
-Pages 7–8: Long Ear; Watch II
-Advanced pages: Watch True; Long Sense; Long Sense True
+Pages 7–8: Long Ear; Twin Lookouts
+Advanced pages: The Watchful Circle; The Distant Perch; Borrowed Senses
 
 ## Heart of the Furnace
 ID: flame:3
 Discipline: Elements
 List: Flame
 Pages 7–8: Fireball; Fire Shield
-Advanced pages: Fire Storm; Delayed Blast Fireball; Meteor Swarm
+Advanced pages: Fire Storm; Banked Ember; Meteor Swarm
 
 ## Green Architecture
 ID: growth:3
@@ -106,8 +106,8 @@ Advanced pages: Awaken; Wall of Thorns; Transport via Plants
 ID: imbuement:3
 Discipline: Force
 List: Imbuement
-Pages 7–8: Holy Symbol; Weapon I
-Advanced pages: Contingency; Armor IV; Imbue Spell
+Pages 7–8: Holy Symbol; Anoint the Weapon
+Advanced pages: Contingency; Anoint the Armor; The Spellbound Vessel
 
 ## Worldroads
 ID: passage:3
@@ -128,7 +128,7 @@ ID: portents:3
 Discipline: Divination
 List: Portents
 Pages 7–8: Divination; Commune
-Advanced pages: Foresight; Anticipations True; Foresight — Shared Vigil
+Advanced pages: Foresight; The Road Untaken; Foresight — Shared Vigil
 
 ## The Unbroken
 ID: protection:3
@@ -149,7 +149,7 @@ ID: sanctuary:3
 Discipline: Wards
 List: Sanctuary
 Pages 7–8: Guards and Wards; Antilife Shell
-Advanced pages: Forbiddance; Magnificent Mansion; Mighty Fortress
+Advanced pages: Forbiddance; The House Beyond the Door; Raise the Living Keep
 
 ## The Closed Way
 ID: seals:3
@@ -197,8 +197,8 @@ Advanced pages: Animal Shapes; Shapechange; True Polymorph — Living
 ID: unraveling:3
 Discipline: Wards
 List: Unraveling
-Pages 7–8: Cancel Channeling; Dispel True
-Advanced pages: Antimagic Field; Cancel True; Unessence
+Pages 7–8: Unravel Bonds; Sever the Threads
+Advanced pages: Antimagic Field; Break the Casting; The Final Unbinding
 
 ## Winter’s Dominion
 ID: water:3

@@ -50,7 +50,7 @@ summoning packages. Use the printed card for all mechanics and permissions.
 
 ## Other mortal communities
 
-[Bugbear Ambusher](creatures/bugbear-ambusher.md), [Gnoll Tracker](creatures/gnoll-tracker.md), [Gnoll Bonecaller](creatures/gnoll-bonecaller.md), [Lizardfolk Reedguard](creatures/lizardfolk-reedguard.md), [Lizardfolk Starspeaker](creatures/lizardfolk-starspeaker.md), [Merfolk Tideguard](creatures/merfolk-tideguard.md), [Deep Elf Webweaver](creatures/deep-elf-webweaver.md).
+[Ragmantle](creatures/bugbear-ambusher.md), [Kharuun Tracker](creatures/gnoll-tracker.md), [Kharuun Bonecaller](creatures/gnoll-bonecaller.md), [Lizardfolk Reedguard](creatures/lizardfolk-reedguard.md), [Lizardfolk Starspeaker](creatures/lizardfolk-starspeaker.md), [Merfolk Tideguard](creatures/merfolk-tideguard.md), [Silkway Keeper](creatures/deep-elf-webweaver.md).
 
 ## Ogres
 
@@ -62,11 +62,11 @@ summoning packages. Use the printed card for all mechanics and permissions.
 
 ## Dragons, drakes and hydras
 
-[Red Dragon](creatures/red-dragon.md), [Rime Dragon](creatures/rime-dragon.md), [Black Dragon](creatures/black-dragon.md), [Green Dragon](creatures/green-dragon.md), [Blue Dragon](creatures/blue-dragon.md), [Bronze Dragon](creatures/bronze-dragon.md), [Gold Dragon](creatures/gold-dragon.md), [Young Ember Drake](creatures/young-ember-drake.md), [Wyvern](creatures/wyvern.md), [Many-headed Marsh Wyrm](creatures/many-headed-marsh-wyrm.md), [Hydra](creatures/hydra.md).
+[Crownfire Dragon](creatures/red-dragon.md), [Rime Dragon](creatures/rime-dragon.md), [Mire Dragon](creatures/black-dragon.md), [Bittermist Dragon](creatures/green-dragon.md), [Stormcrest Dragon](creatures/blue-dragon.md), [Stormtide Dragon](creatures/bronze-dragon.md), [Dawnfire Dragon](creatures/gold-dragon.md), [Young Ember Drake](creatures/young-ember-drake.md), [Wyvern](creatures/wyvern.md), [Many-headed Marsh Wyrm](creatures/many-headed-marsh-wyrm.md), [Hydra](creatures/hydra.md).
 
 ## Fantastic hunters and guardians
 
-[Owlbear](creatures/owlbear.md), [Cockatrice](creatures/cockatrice.md), [Manticore](creatures/manticore.md), [Chimera](creatures/chimera.md), [Gargoyle](creatures/gargoyle.md), [Minotaur](creatures/minotaur.md), [Harpy](creatures/harpy.md), [Pegasus](creatures/pegasus.md), [Roc](creatures/roc.md), [Winter Wolf](creatures/winter-wolf.md), [Sphinx](creatures/sphinx.md), [Griffin](creatures/griffin.md), [Basilisk](creatures/basilisk.md), [Mimic Chest](creatures/mimic-chest.md), [Hook-beak](creatures/hook-beak.md), [Burrowing Maw](creatures/burrowing-maw.md), [River Serpent](creatures/river-serpent.md).
+[Mantleback](creatures/owlbear.md), [Cockatrice](creatures/cockatrice.md), [Manticore](creatures/manticore.md), [Chimera](creatures/chimera.md), [Gargoyle](creatures/gargoyle.md), [Minotaur](creatures/minotaur.md), [Harpy](creatures/harpy.md), [Pegasus](creatures/pegasus.md), [Roc](creatures/roc.md), [Snowtoll Wolf](creatures/winter-wolf.md), [Sphinx](creatures/sphinx.md), [Griffin](creatures/griffin.md), [Basilisk](creatures/basilisk.md), [Sackjaw](creatures/mimic-chest.md), [Canopy Reaver](creatures/hook-beak.md), [Burrowing Maw](creatures/burrowing-maw.md), [River Serpent](creatures/river-serpent.md).
 
 ## Classic fey
 
@@ -90,15 +90,15 @@ summoning packages. Use the printed card for all mechanics and permissions.
 
 ## Oozes
 
-[Gelatinous Cube](creatures/gelatinous-cube.md), [Black Pudding](creatures/black-pudding.md), [Ochre Jelly](creatures/ochre-jelly.md), [Crystal Ooze](creatures/crystal-ooze.md), [Mire Ooze](creatures/mire-ooze.md).
+[Glass Tide](creatures/gelatinous-cube.md), [Mortar Slime](creatures/black-pudding.md), [Amber Slough](creatures/ochre-jelly.md), [Crystal Ooze](creatures/crystal-ooze.md), [Mire Ooze](creatures/mire-ooze.md).
 
 ## Plants and fungi
 
-[Shambling Mound](creatures/shambling-mound.md), [Giant Flytrap](creatures/giant-flytrap.md), [Walking Thorn](creatures/walking-thorn.md), [Old Root Guardian](creatures/old-root-guardian.md), [Spore Shepherd](creatures/spore-shepherd.md), [Thorn Lurker](creatures/thorn-lurker.md).
+[Reed Warden](creatures/shambling-mound.md), [Giant Flytrap](creatures/giant-flytrap.md), [Walking Thorn](creatures/walking-thorn.md), [Old Root Guardian](creatures/old-root-guardian.md), [Spore Shepherd](creatures/spore-shepherd.md), [Thorn Lurker](creatures/thorn-lurker.md).
 
 ## Mind and cavern horrors
 
-[Chorus Maw](creatures/chorus-maw.md), [Cavern Lurker](creatures/cavern-lurker.md), [Thought Leech](creatures/thought-leech.md), [Faceless Envoy](creatures/faceless-envoy.md), [Rust Eater](creatures/rust-eater.md), [Starless Oracle](creatures/starless-oracle.md).
+[The Hollow Choir](creatures/chorus-maw.md), [Vault Angler](creatures/cavern-lurker.md), [Thought Leech](creatures/thought-leech.md), [Faceless Envoy](creatures/faceless-envoy.md), [Ironrasp](creatures/rust-eater.md), [Starless Oracle](creatures/starless-oracle.md).
 
 ## Celestial guides and champions
 

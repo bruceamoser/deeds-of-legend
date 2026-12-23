@@ -1,6 +1,6 @@
-# Mimic Chest (CV 18)
+# Sackjaw (CV 18)
 
-*A squat adhesive predator whose folded hide resembles a wooden chest, complete with false hinges and a warm brasslike latch. Teeth and gripping flesh lie beneath the disguise.*
+*A flour sack slumps against the wall, its mouth puckered around a fraying cord. The cord is a pair of sticky lips. Beneath the folds, two plates of teeth fit neatly together.*
 
 **Attributes:** Brawn +2; Fortitude +1; Agility -1; Guile +1; Knowledge -2; Reason +0
 
@@ -56,13 +56,13 @@ After an adjacent attacker’s attack resolves and deals HP damage to this creat
 
 **Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.
 
-**Mimic Shell:** While still, resembles an ordinary object. Reason examination can expose it. Touching or opening it reveals the creature but grants no free attack; concealment is required to hide again.
+**False Sack:** While still, resembles an ordinary object. Reason examination can expose it. Touching or opening it reveals the creature but grants no free attack; concealment is required to hide again.
 
 **Healing:** Living: ordinary HP healing applies.
 
 **Senses:** Ordinary sight and hearing.
 
-**Signs:** One chest in a damp cellar has no rot or dust on its hinges.
+**Signs:** The sacks in the cellar have all gone grey with mildew except one. Its drawstring glistens.
 
 **Purpose:** Have food come close without a chase.
 

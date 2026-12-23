@@ -1,6 +1,6 @@
-# Rust Eater (CV 16)
+# Ironrasp (CV 16)
 
-*A low armored scavenger sweeps feathery antennae over metal, leaving orange dust where it feeds.*
+*The ironrasp braces its short legs against a seam of ore and works its tongue across the rock. Ridges of red paste dry on the tiled plates beneath its chin.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 
@@ -19,7 +19,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 | Main Actions | Defense | Damage |
 |---|---|---|
 | Basic Melee | Agility | 5/3/2 |
-| Oxide feelers | Agility | 6 + Slowed 2 / 4 + Slowed 1 / 2 |
+| Rasping tongue | Agility | 6 + Slowed 2 / 4 + Slowed 1 / 2 |
 
 | Maneuvers | Effect |
 |---|---|
@@ -33,7 +33,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 ## Details
 
-### Oxide feelers
+### Rasping tongue
 
 **Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.
 
@@ -84,7 +84,7 @@ After an adjacent attacker’s attack resolves and deals HP damage to this creat
 
 | Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |
 |---|---|---|---|---|---|
-| Oxide feelers | Brawn | None | 2 physical damage. | 4 physical damage. Slowed 1. | 6 physical damage. Slowed 2. |
+| Rasping tongue | Brawn | None | 2 physical damage. | 4 physical damage. Slowed 1. | 6 physical damage. Slowed 2. |
 
 Use the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.
 

@@ -8,7 +8,7 @@ Influence feelings without dictating every decision.
 
 | Page | Spell | SP | Section |
 |---|---|---:|---|
-| 1 | Vicious Mockery | 0 | I |
+| 1 | A Tongue of Thorns | 0 | I |
 | 2 | Heroism | 1 | I |
 | 3 | Charm Person | 1 | II |
 | 4 | Calm Emotions | 2 | II |
@@ -22,7 +22,7 @@ Influence feelings without dictating every decision.
 
 ## Spells
 
-### Vicious Mockery
+### A Tongue of Thorns
 
 **ID:** spell:emotion:1
 **Page:** 1

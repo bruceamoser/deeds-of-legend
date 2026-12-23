@@ -1,4 +1,4 @@
-# Gold Dragon (CV 136)
+# Dawnfire Dragon (CV 136)
 
 *A golden dragon carries its wings like a ceremonial mantle, with a gaze that is warm until it finds a deliberate cruelty.*
 

@@ -1,4 +1,4 @@
-# Gnoll Bonecaller (CV 18)
+# Kharuun Bonecaller (CV 18)
 
 *Polished ancestor tokens hang from a speaker's staff, clicking softly whenever the wind changes.*
 

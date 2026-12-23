@@ -1,6 +1,6 @@
-# Cavern Lurker (CV 29)
+# Vault Angler (CV 29)
 
-*A tapered cave predator hangs among stalactites, its flexible feeding limbs disguised as roots and mineral curtains.*
+*The vault angler clings to a cavern roof like an open fan. A long feeding cord hangs from its center, curled at the tip like the end of a fiddle string.*
 
 **Attributes:** Brawn +2; Fortitude +2; Agility +0; Guile -1; Knowledge -1; Reason +0
 

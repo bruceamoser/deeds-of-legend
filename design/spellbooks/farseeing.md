@@ -15,10 +15,10 @@ Observe beyond ordinary reach through defined connections.
 | 5 | Arcane Eye | 2 | III |
 | 6 | Scrying | 3 | III |
 | 7 | Long Ear | 3 | IV |
-| 8 | Watch II | 4 | IV |
-| A1 | Watch True | 5 | V |
-| A2 | Long Sense | 5 | VI |
-| A3 | Long Sense True | 6 | VII |
+| 8 | Twin Lookouts | 4 | IV |
+| A1 | The Watchful Circle | 5 | V |
+| A2 | The Distant Perch | 5 | VI |
+| A3 | Borrowed Senses | 6 | VII |
 
 ## Spells
 
@@ -106,7 +106,7 @@ Receive an image and sound of the space within 3 squares of the subject. Weak gi
 
 Place a stationary listening sensor. Spend a Main Action to listen from it until your next turn begins. It hears ordinary sounds within 6 squares of that point, subject to intervening barriers and noise.
 
-### Watch II
+### Twin Lookouts
 
 **ID:** spell:farseeing:8
 **Page:** 8
@@ -118,7 +118,7 @@ Place a stationary listening sensor. Spend a Main Action to listen from it until
 
 Mark two observation points. While within 12 squares of either, you may spend a Main Action to see and hear from one until your next turn begins. Switching points takes another Main Action. Each viewpoint follows normal line of sight and hearing.
 
-### Watch True
+### The Watchful Circle
 
 **ID:** spell:farseeing:a1
 **Page:** A1
@@ -130,7 +130,7 @@ Mark two observation points. While within 12 squares of either, you may spend a 
 
 Prepare a network of stationary observation points. A Main Action lets you see and hear from one until your next turn begins. Choose a different point with another Main Action. Magical concealment and ordinary barriers operate at each viewpoint.
 
-### Long Sense
+### The Distant Perch
 
 **ID:** spell:farseeing:a2
 **Page:** A2
@@ -142,7 +142,7 @@ Prepare a network of stationary observation points. A Main Action lets you see a
 
 Send sight and hearing to that fixed location. Spend a Main Action each round to observe until your next turn begins. While observing, your own sight and hearing rest at the remote point; touch can still alert you to nearby contact.
 
-### Long Sense True
+### Borrowed Senses
 
 **ID:** spell:farseeing:a3
 **Page:** A3
@@ -152,4 +152,4 @@ Send sight and hearing to that fixed location. Spend a Main Action each round to
 **Target / range:** Self and up to three willing creatures you personally know on the same plane
 **Duration:** 8 hours
 
-Establish a remote sensory link with each recipient. A linked creature may spend a Main Action to see and hear from one consenting member until its next turn begins, while that member continues using its own senses. During that interval the observer’s own sight and hearing rest at the remote point; touch can still alert it to nearby contact. A member can leave the link at any time. Magical concealment operates at each viewpoint. Keep one Long Sense True link active; casting another ends the first.
+Establish a remote sensory link with each recipient. A linked creature may spend a Main Action to see and hear from one consenting member until its next turn begins, while that member continues using its own senses. During that interval the observer’s own sight and hearing rest at the remote point; touch can still alert it to nearby contact. A member can leave the link at any time. Magical concealment operates at each viewpoint. Keep one Borrowed Senses link active; casting another ends the first.

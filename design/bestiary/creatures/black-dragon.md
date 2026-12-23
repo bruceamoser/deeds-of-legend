@@ -1,4 +1,4 @@
-# Black Dragon (CV 104)
+# Mire Dragon (CV 104)
 
 *Dark scales shine like wet slate around the long horns of a dragon that smells of peat smoke and drowned timber.*
 

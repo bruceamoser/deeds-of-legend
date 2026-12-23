@@ -1,4 +1,4 @@
-# Gnoll Tracker (CV 14)
+# Kharuun Tracker (CV 14)
 
 *A rangy tracker reads wind and footprints with equal care, carrying spare water before spare weapons.*
 

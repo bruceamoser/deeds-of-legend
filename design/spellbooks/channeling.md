@@ -16,8 +16,8 @@ Draw, give and redirect magical power between existing reserves. Casting costs a
 | 6 | Channel Spell | 3 | III |
 | 7 | Directed Siphon | 3 | IV |
 | 8 | Greater Channel | 4 | IV |
-| A1 | Lord Channels | 5 | V |
-| A2 | Rechanneling | 5 | VI |
+| A1 | Cast in Concert | 5 | V |
+| A2 | Turn the Current | 5 | VI |
 | A3 | Power Bridge | 5 | VII |
 
 ## Spells
@@ -122,7 +122,7 @@ Transfer 2/3/5 SP from the donor to the recipient. Willing participants may acce
 
 Choose a donor and recipient. Transfer up to 8 existing SP with both parties' consent. If either is unwilling, transfer 3/5/7 instead. Roll once using the least favorable applicable modifiers. Apply the donor's available and recipient's missing SP limits after paying your own casting cost.
 
-### Lord Channels
+### Cast in Concert
 
 **ID:** spell:channeling:a1
 **Page:** A1
@@ -134,7 +134,7 @@ Choose a donor and recipient. Transfer up to 8 existing SP with both parties' co
 
 Choose one known Main Action spell from outside the Channeling book costing at most 6 SP. Pay this spell's 5 SP yourself. Each donor spends its Reaction and contributes an agreed amount toward the chosen spell's cost; you pay the remainder. Cast it once with its normal attribute and targets. Contributions pay the spell directly, and you handle the transmitted spell’s duration and Sustain when it requires it.
 
-### Rechanneling
+### Turn the Current
 
 **ID:** spell:channeling:a2
 **Page:** A2

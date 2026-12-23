@@ -127,27 +127,27 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Barrow Guard](creatures/barrow-guard.md) | 1 → 1 | 1 → 2 | 23 → 25 | Add Cover a Companion. |
 | [Basilisk](creatures/basilisk.md) | 0 → 0 | 0 → 1 | 19 → 20 | Add Warning Hiss. |
 | [Battle Chaplain](creatures/battle-chaplain.md) | 0 → 1 | 0 → 0 | 13 → 13 | Add Warding Light. |
-| [Black Dragon](creatures/black-dragon.md) | 1 → 1 | 0 → 1 | 75 → 104 | Add Tail Retort. Revise Sound the Depths. |
-| [Black Pudding](creatures/black-pudding.md) | 1 → 1 | 0 → 1 | 23 → 25 | Add Clinging Recoil. |
+| [Mire Dragon](creatures/black-dragon.md) | 1 → 1 | 0 → 1 | 75 → 104 | Add Tail Retort. Revise Sound the Depths. |
+| [Mortar Slime](creatures/black-pudding.md) | 1 → 1 | 0 → 1 | 23 → 25 | Add Clinging Recoil. |
 | [Blood Bat Swarm](creatures/blood-bat-swarm.md) | 0 → 0 | 0 → 1 | 17 → 18 | Add Scatter Before the Blast. |
 | [Vampire Courtier](creatures/blood-courtier.md) | 1 → 1 | 0 → 1 | 40 → 47 | Add Recoil into Shadow. |
-| [Blue Dragon](creatures/blue-dragon.md) | 1 → 1 | 0 → 1 | 88 → 116 | Add Tail Retort. |
+| [Stormcrest Dragon](creatures/blue-dragon.md) | 1 → 1 | 0 → 1 | 88 → 116 | Add Tail Retort. |
 | [Skeleton Archer](creatures/bone-archer.md) | 0 → 1 | 0 → 1 | 6 → 7 | Add Fall to Pieces, Study the Opening. |
 | [Skeleton Colossus](creatures/bone-colossus.md) | 1 → 1 | 0 → 1 | 43 → 48 | Add Fall to Pieces. |
 | [Skeleton Sentry](creatures/bone-sentry.md) | 0 → 0 | 0 → 1 | 7 → 8 | Add Fall to Pieces. |
 | [Briar Knight](creatures/briar-knight.md) | 1 → 1 | 1 → 2 | 19 → 21 | Add Barbed Recoil. |
 | [Bridge Troll](creatures/bridge-troll.md) | 0 → 0 | 0 → 0 | 24 → 24 | Regeneration, fire counterplay and the bridge shove already define its fight; retain a straightforward brute. |
-| [Bronze Dragon](creatures/bronze-dragon.md) | 1 → 1 | 0 → 1 | 80 → 111 | Add Tail Retort. Revise Ride the Current. |
+| [Stormtide Dragon](creatures/bronze-dragon.md) | 1 → 1 | 0 → 1 | 80 → 111 | Add Tail Retort. Revise Ride the Current. |
 | [Brown Bear](creatures/brown-bear.md) | 1 → 1 | 0 → 1 | 17 → 18 | Add Shelter the Young. |
-| [Bugbear Ambusher](creatures/bugbear-ambusher.md) | 1 → 1 | 0 → 0 | 25 → 26 | Revise Measured Step. |
+| [Ragmantle](creatures/bugbear-ambusher.md) | 1 → 1 | 0 → 0 | 25 → 26 | Revise Measured Step. |
 | [Burrowing Maw](creatures/burrowing-maw.md) | 0 → 0 | 0 → 0 | 26 → 26 | Burrowing and a maintained bite already demand positioning and shared grapple decisions. |
 | [Carrion Rat Swarm](creatures/carrion-rat-swarm.md) | 0 → 0 | 0 → 1 | 11 → 12 | Add Scatter Before the Blast. |
 | [Cave Bat](creatures/cave-bat.md) | 0 → 0 | 0 → 0 | 4 → 4 | A small fleeing animal; ordinary flight and opportunities suffice. |
-| [Cavern Lurker](creatures/cavern-lurker.md) | 1 → 1 | 0 → 1 | 27 → 29 | Add Hook the Retreat. |
+| [Vault Angler](creatures/cavern-lurker.md) | 1 → 1 | 0 → 1 | 27 → 29 | Add Hook the Retreat. |
 | [Centaur Scout](creatures/centaur-scout.md) | 1 → 1 | 0 → 0 | 17 → 18 | Revise Measured Step. |
 | [Chain Jailer](creatures/chain-jailer.md) | 0 → 0 | 0 → 1 | 32 → 34 | Add Hook the Retreat. |
 | [Chimera](creatures/chimera.md) | 1 → 1 | 0 → 1 | 55 → 69 | Add Second Head Watches. |
-| [Chorus Maw](creatures/chorus-maw.md) | 1 → 1 | 0 → 0 | 37 → 41 | The area disabler already demands spreading out and a recovery turn; do not add another punishment. |
+| [The Hollow Choir](creatures/chorus-maw.md) | 1 → 1 | 0 → 0 | 37 → 41 | The area disabler already demands spreading out and a recovery turn; do not add another punishment. |
 | [Cinder Imp](creatures/cinder-imp.md) | 0 → 0 | 0 → 1 | 7 → 7 | Add Slip the Rush. |
 | [Cinder Strider](creatures/cinder-strider.md) | 0 → 0 | 1 → 1 | 18 → 18 | Heated Hide is already the desired close-range Reaction; preserve its lean area-striker role. |
 | [Clay Golem](creatures/clay-golem.md) | 1 → 1 | 0 → 1 | 35 → 36 | Add Lock the Frame. |
@@ -160,7 +160,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Cyclops](creatures/cyclops.md) | 1 → 1 | 0 → 1 | 32 → 34 | Add Seen It Already. |
 | [Dawn Emissary](creatures/dawn-emissary.md) | 0 → 1 | 0 → 1 | 31 → 34 | Add Sheltering Light, Warding Light. |
 | [Death Knight](creatures/death-knight.md) | 0 → 0 | 1 → 2 | 56 → 65 | Add Turn the Blade. |
-| [Deep Elf Webweaver](creatures/deep-elf-webweaver.md) | 1 → 2 | 0 → 0 | 13 → 14 | Add Silken Scuttle. |
+| [Silkway Keeper](creatures/deep-elf-webweaver.md) | 1 → 2 | 0 → 0 | 13 → 14 | Add Silken Scuttle. |
 | [Dire Wolf](creatures/dire-wolf.md) | 1 → 1 | 0 → 1 | 18 → 20 | Add Follow the Pack. |
 | [Dryad](creatures/dryad.md) | 1 → 1 | 0 → 0 | 17 → 17 | Root routes and maintained holds already serve its refuge-protector scene. |
 | [Earth Elemental](creatures/earth-elemental.md) | 1 → 1 | 0 → 1 | 36 → 37 | Add Lock the Frame. |
@@ -172,7 +172,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Frost Giant](creatures/frost-giant.md) | 1 → 1 | 0 → 1 | 41 → 47 | Add Bat Aside the Missile. |
 | [Gargoyle](creatures/gargoyle.md) | 1 → 1 | 0 → 0 | 27 → 27 | Become Still and flight support its architectural ambush without an extra defense. |
 | [Gate Archon](creatures/gate-archon.md) | 1 → 1 | 0 → 1 | 43 → 51 | Add Sheltering Light. |
-| [Gelatinous Cube](creatures/gelatinous-cube.md) | 1 → 1 | 0 → 1 | 20 → 21 | Add Clinging Recoil. |
+| [Glass Tide](creatures/gelatinous-cube.md) | 1 → 1 | 0 → 1 | 20 → 21 | Add Clinging Recoil. |
 | [Ghast](creatures/ghast.md) | 1 → 1 | 0 → 0 | 25 → 25 | Stench and intermittent paralysis already make adjacency dangerous. |
 | [Giant Boar](creatures/giant-boar.md) | 1 → 1 | 0 → 1 | 22 → 23 | Add Break the Approach. |
 | [Giant Constrictor](creatures/giant-constrictor.md) | 1 → 1 | 0 → 1 | 23 → 26 | Add Coil Against the Pull. Revise Sound the Depths. |
@@ -183,20 +183,20 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Giant Scorpion](creatures/giant-scorpion.md) | 1 → 1 | 0 → 0 | 22 → 22 | Brace, claws and venom provide a clear stationary threat; no bonus sting Reaction. |
 | [Giant Spider](creatures/giant-spider.md) | 0 → 1 | 0 → 0 | 15 → 15 | Add Silken Scuttle. |
 | [Glass Sentinel](creatures/glass-sentinel.md) | 0 → 0 | 1 → 1 | 15 → 15 | Spell Screen already counters the threat it was designed to watch. |
-| [Gnoll Bonecaller](creatures/gnoll-bonecaller.md) | 1 → 1 | 0 → 1 | 16 → 18 | Add Rally at the Blow. |
-| [Gnoll Tracker](creatures/gnoll-tracker.md) | 1 → 1 | 0 → 1 | 13 → 14 | Add Follow the Pack. |
+| [Kharuun Bonecaller](creatures/gnoll-bonecaller.md) | 1 → 1 | 0 → 1 | 16 → 18 | Add Rally at the Blow. |
+| [Kharuun Tracker](creatures/gnoll-tracker.md) | 1 → 1 | 0 → 1 | 13 → 14 | Add Follow the Pack. |
 | [Goblin Boss](creatures/goblin-boss.md) | 1 → 1 | 0 → 1 | 20 → 21 | Add Rally at the Blow. |
 | [Goblin Firestarter](creatures/goblin-firestarter.md) | 1 → 1 | 0 → 0 | 11 → 11 | Its ranged fire and adjacent Scatter Embers create enough choices for a crew specialist. |
 | [Goblin Rattlechanter](creatures/goblin-rattlechanter.md) | 1 → 1 | 0 → 1 | 13 → 13 | Add Rally at the Blow. |
 | [Goblin Scrapper](creatures/goblin-scrapper.md) | 1 → 1 | 0 → 1 | 7 → 8 | Add Slip the Rush. |
 | [Goblin Smoke Slinger](creatures/goblin-smoke-slinger.md) | 1 → 1 | 0 → 1 | 9 → 10 | Add Slip the Rush. |
 | [Goblin Spearhand](creatures/goblin-spearhand.md) | 1 → 1 | 0 → 0 | 9 → 9 | Reach and Roll Away define the exit guard; retain opportunity competition without another trick. |
-| [Gold Dragon](creatures/gold-dragon.md) | 1 → 1 | 0 → 1 | 104 → 136 | Add Tail Retort. |
+| [Dawnfire Dragon](creatures/gold-dragon.md) | 1 → 1 | 0 → 1 | 104 → 136 | Add Tail Retort. |
 | [Grave Cultist](creatures/grave-cultist.md) | 0 → 1 | 0 → 0 | 8 → 9 | Add Rattle of the Grave. |
 | [Grave Wisp](creatures/grave-wisp.md) | 0 → 1 | 0 → 1 | 6 → 7 | Add Flicker Aside, Guide the Light. |
 | [Great Cat](creatures/great-cat.md) | 2 → 2 | 0 → 1 | 15 → 16 | Add Shelter the Young. Revise Stalking Step. |
 | [Great Stag](creatures/great-stag.md) | 1 → 1 | 0 → 1 | 13 → 15 | Add Shelter the Young. |
-| [Green Dragon](creatures/green-dragon.md) | 1 → 1 | 0 → 1 | 80 → 108 | Add Tail Retort. |
+| [Bittermist Dragon](creatures/green-dragon.md) | 1 → 1 | 0 → 1 | 80 → 108 | Add Tail Retort. |
 | [Green Hag](creatures/green-hag.md) | 1 → 1 | 0 → 1 | 21 → 22 | Add Reproach the Caster. |
 | [Griffin](creatures/griffin.md) | 0 → 1 | 0 → 1 | 26 → 28 | Add Bank Away, Wing Step. Revise Wing Step. |
 | [Harbor Siren](creatures/harbor-siren.md) | 0 → 2 | 0 → 0 | 16 → 17 | Add Sound the Depths, Keep the Rhythm. Revise Sound the Depths. |
@@ -210,7 +210,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Hobgoblin Longbow](creatures/hobgoblin-longbow.md) | 1 → 1 | 0 → 0 | 16 → 17 | Revise Measured Step. |
 | [Hobgoblin Marshal](creatures/hobgoblin-marshal.md) | 1 → 1 | 0 → 1 | 29 → 31 | Add Rally at the Blow. |
 | [Hobgoblin Shieldguard](creatures/hobgoblin-shieldguard.md) | 0 → 0 | 1 → 2 | 20 → 22 | Add Cover a Companion. |
-| [Hook-beak](creatures/hook-beak.md) | 0 → 1 | 0 → 0 | 17 → 18 | Add Stalking Step. Revise Stalking Step. |
+| [Canopy Reaver](creatures/hook-beak.md) | 0 → 1 | 0 → 0 | 17 → 18 | Add Stalking Step. Revise Stalking Step. |
 | [Horned Devil](creatures/horned-devil.md) | 1 → 1 | 0 → 1 | 43 → 53 | Add Hook the Retreat. |
 | [Hydra](creatures/hydra.md) | 1 → 1 | 0 → 1 | 54 → 68 | Add Second Head Watches. |
 | [Icebound Warden](creatures/icebound-warden.md) | 0 → 1 | 0 → 1 | 19 → 23 | Add Splintering Rime, Lay the Rime. |
@@ -228,7 +228,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Masked Duelist](creatures/masked-duelist.md) | 1 → 1 | 0 → 1 | 24 → 27 | Add Turn the Blade. Revise Stalking Step. |
 | [Medusa](creatures/medusa.md) | 1 → 1 | 0 → 1 | 29 → 31 | Add Warning Hiss. |
 | [Merfolk Tideguard](creatures/merfolk-tideguard.md) | 1 → 1 | 0 → 0 | 18 → 19 | Revise Ride the Current. |
-| [Mimic Chest](creatures/mimic-chest.md) | 0 → 0 | 0 → 1 | 17 → 18 | Add Clinging Recoil. |
+| [Sackjaw](creatures/mimic-chest.md) | 0 → 0 | 0 → 1 | 17 → 18 | Add Clinging Recoil. |
 | [Minotaur](creatures/minotaur.md) | 1 → 1 | 0 → 1 | 26 → 27 | Add Break the Approach. |
 | [Mire Ooze](creatures/mire-ooze.md) | 0 → 1 | 0 → 1 | 10 → 11 | Add Clinging Recoil, Shed the Grasp. |
 | [Moon Hart](creatures/moon-hart.md) | 0 → 1 | 0 → 1 | 25 → 28 | Add Sheltering Light, Warding Light. |
@@ -239,7 +239,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Nightmare](creatures/nightmare.md) | 1 → 1 | 0 → 0 | 31 → 31 | Shadow movement and displacement already express the dangerous mount. |
 | [Oath Devourer](creatures/oath-devourer.md) | 0 → 0 | 1 → 2 | 33 → 39 | Add Reproach the Caster. |
 | [Oath Flame](creatures/oath-flame.md) | 0 → 0 | 0 → 1 | 26 → 28 | Add Spell Screen. |
-| [Ochre Jelly](creatures/ochre-jelly.md) | 1 → 1 | 0 → 1 | 15 → 16 | Add Clinging Recoil. |
+| [Amber Slough](creatures/ochre-jelly.md) | 1 → 1 | 0 → 1 | 15 → 16 | Add Clinging Recoil. |
 | [Ogre Glutton](creatures/ogre-glutton.md) | 1 → 1 | 0 → 0 | 27 → 27 | Stench and choosing whether to hold a victim already create a different ogre fight. |
 | [Ogre Hookhand](creatures/ogre-hookhand.md) | 1 → 1 | 0 → 1 | 25 → 27 | Add Hook the Retreat. |
 | [Ogre Taskmaster](creatures/ogre-taskmaster.md) | 1 → 1 | 0 → 1 | 36 → 42 | Add Rally at the Blow. |
@@ -247,13 +247,13 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Orc Outrider](creatures/orc-outrider.md) | 0 → 1 | 0 → 0 | 12 → 12 | Add Study the Opening. |
 | [Orc Shieldbreaker](creatures/orc-shieldbreaker.md) | 1 → 1 | 0 → 0 | 21 → 21 | The hooked attack and Shoulder Through already serve the formation-breaker role. |
 | [Orc Warcaller](creatures/orc-warcaller.md) | 1 → 1 | 0 → 1 | 19 → 20 | Add Rally at the Blow. |
-| [Owlbear](creatures/owlbear.md) | 1 → 1 | 0 → 1 | 26 → 27 | Add Shelter the Young. |
+| [Mantleback](creatures/owlbear.md) | 1 → 1 | 0 → 1 | 26 → 27 | Add Shelter the Young. |
 | [Pact Broker](creatures/pact-broker.md) | 1 → 1 | 0 → 1 | 32 → 34 | Add Reproach the Caster. |
 | [Pegasus](creatures/pegasus.md) | 1 → 1 | 0 → 1 | 21 → 23 | Add Bank Away. Revise Wing Step. |
 | [Plague Zombie](creatures/plague-zombie.md) | 1 → 1 | 0 → 1 | 11 → 12 | Add Clinging Recoil. |
 | [Poltergeist](creatures/poltergeist.md) | 1 → 1 | 0 → 0 | 18 → 18 | Rattle the Room and thrown keepsakes tell the story without reactive extra attacks. |
 | [Raven](creatures/raven.md) | 0 → 0 | 0 → 0 | 4 → 4 | A curious utility scout that flees; retain ordinary flight rather than a combat trick. |
-| [Red Dragon](creatures/red-dragon.md) | 3 → 3 | 0 → 1 | 95 → 132 | Add Tail Retort. |
+| [Crownfire Dragon](creatures/red-dragon.md) | 3 → 3 | 0 → 1 | 95 → 132 | Add Tail Retort. |
 | [Redcap](creatures/redcap.md) | 1 → 1 | 0 → 1 | 21 → 22 | Add Break the Approach. |
 | [Reed Piper](creatures/reed-piper.md) | 0 → 1 | 0 → 0 | 15 → 15 | Add Keep the Rhythm. |
 | [Reef Hunter](creatures/reef-hunter.md) | 0 → 1 | 0 → 0 | 17 → 17 | Add Sound the Depths. Revise Sound the Depths. |
@@ -263,11 +263,11 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [River Serpent](creatures/river-serpent.md) | 0 → 1 | 0 → 1 | 29 → 33 | Add Coil Against the Pull, Sound the Depths. Revise Sound the Depths. |
 | [Road Bandit](creatures/road-bandit.md) | 0 → 1 | 0 → 0 | 9 → 9 | Add Stalking Step. Revise Stalking Step. |
 | [Roc](creatures/roc.md) | 1 → 1 | 0 → 1 | 43 → 53 | Add Bank Away. Revise Wing Step. |
-| [Rust Eater](creatures/rust-eater.md) | 1 → 1 | 0 → 1 | 15 → 16 | Add Clinging Recoil. |
+| [Ironrasp](creatures/rust-eater.md) | 1 → 1 | 0 → 1 | 15 → 16 | Add Clinging Recoil. |
 | [Satyr](creatures/satyr.md) | 1 → 1 | 0 → 0 | 16 → 16 | Keep the Rhythm and its distracting attack serve a musician who can be negotiated with. |
 | [Sea Hag](creatures/sea-hag.md) | 1 → 1 | 0 → 1 | 21 → 23 | Add Spell Screen. Revise Ride the Current. |
 | [Shadow](creatures/shadow.md) | 1 → 1 | 0 → 1 | 17 → 19 | Add Recoil into Shadow. |
-| [Shambling Mound](creatures/shambling-mound.md) | 1 → 2 | 0 → 0 | 35 → 41 | Add Spore Curtain. |
+| [Reed Warden](creatures/shambling-mound.md) | 1 → 2 | 0 → 0 | 35 → 41 | Add Spore Curtain. |
 | [Shield Soldier](creatures/shield-soldier.md) | 0 → 0 | 1 → 2 | 15 → 17 | Add Cover a Companion. |
 | [Skeleton Champion](creatures/skeleton-champion.md) | 0 → 0 | 1 → 1 | 25 → 25 | Shield Hunker already gives the champion a relevant defense choice. |
 | [Skeleton Giant](creatures/skeleton-giant.md) | 1 → 1 | 0 → 1 | 28 → 30 | Add Fall to Pieces. |
@@ -300,7 +300,7 @@ Counts are distinctive options, before → after. CV is also before → after. A
 | [Werewolf](creatures/werewolf.md) | 1 → 1 | 0 → 1 | 24 → 26 | Add Follow the Pack. |
 | [Wight](creatures/wight.md) | 1 → 1 | 0 → 1 | 27 → 29 | Add Turn the Blade. |
 | [Wild Boar](creatures/wild-boar.md) | 1 → 1 | 0 → 1 | 8 → 9 | Add Break the Approach. |
-| [Winter Wolf](creatures/winter-wolf.md) | 1 → 2 | 0 → 1 | 41 → 53 | Add Follow the Pack, Lay the Rime. |
+| [Snowtoll Wolf](creatures/winter-wolf.md) | 1 → 2 | 0 → 1 | 41 → 53 | Add Follow the Pack, Lay the Rime. |
 | [Wolf](creatures/wolf.md) | 1 → 1 | 0 → 1 | 8 → 9 | Add Follow the Pack. |
 | [Wraith](creatures/wraith.md) | 1 → 1 | 0 → 1 | 37 → 39 | Add Recoil into Shadow. |
 | [Wyvern](creatures/wyvern.md) | 1 → 1 | 0 → 1 | 27 → 31 | Add Tail Retort. Revise Wing Step. |
