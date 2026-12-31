@@ -24,7 +24,7 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [ ] Recheck account verification, printer validation and physical output before sale. No paid order or retail activation without Bruce’s approval.
 - [x] Refresh site, both samples and worksheets. Test at 320, 390 and 1440 pixels and run all 47 site tests. Local publisher commit f740201.
 - [x] Bruce approved publication. Deployed publisher a6653ee. Verified the [live page](https://omniscientforge.com/deeds-of-legend/), Workshop, Resources, previous address, seven images and four downloads. All 15 sample and handout pages still match the final readers at 144 dpi.
-- [x] Verify both private itch.io drafts with the approved covers, updated credits, separate printable sheets and three sample spreads per book. Verify the $18 and $20 standalone PDF prices on both itch.io and DriveThruRPG.
+- [x] Verify both private itch.io drafts with the approved covers, updated credits, separate printable sheets and three sample spreads per book. Verify the $19 standalone PDF price for each book on itch.io and DriveThruRPG.
 - [ ] Before launch, check the DriveThru digital files and decide whether to offer print buyers a discounted PDF. Keep sales disabled pending Bruce’s approval.
 - [x] Keep book and site changes in separate repositories. No sales or paid orders.
 
@@ -32,7 +32,7 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 
 - [x] Bruce approved Guide pages 12–16. Check the nine links in the five-page sample, both six-line notes areas and all seven starting positions. The handcart fills F6–G6 between two timber rails. [Foundry 406](https://github.com/bruceamoser/deeds-of-legend-foundry/issues/406) tracks the map layers.
 - [x] Compare all 303 reader pages and both printer interiors with the preceding proofs. Only pages 12–16 changed. Keep both wraps. Check the unmarked Letter and tabloid maps at one inch per square.
-- [x] Replace the itch.io Guide PDF and opening gallery images. Confirm four previews, the table tools, $20 and Draft after reload.
+- [x] Replace the itch.io Guide PDF and opening gallery images. Confirm four previews, the table tools and Draft status after reload.
 - [x] Deploy the [sample](https://omniscientforge.com/downloads/deeds/bell-at-the-crossing.pdf) and Resources preview in publisher commit 206e0ae. Verify both downloads by SHA-256, compare the five live pages with the reader at 144 dpi and check all nine link destinations. Check the Resources page at 390 and 1280 pixels.
 
 - [x] Review each clue, table cell and scene in [the adventure copy pass](contrasts.md). Verify pages 12–16 in the full reader, internal links and both notes areas. Keep the copy proof separate from the approved uploads.
