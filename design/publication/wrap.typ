@@ -54,8 +54,7 @@
 #at(621pt,0pt,rect(width:spine,height:810pt,fill:rgb("#121c19"),stroke:none))
 #at(621pt,9pt,block(width:spine,height:792pt,align(center+horizon,
   rotate(90deg,reflow:true,text(font:"Cinzel",weight:"bold",size:14pt,fill:gold)[Deeds of Legend   ·   #title   ·   Bruce Moser]))))
-#if kdp {
-  at(428pt,658pt,rect(width:144pt,height:86.4pt,fill:white,stroke:none))
-} else {
+// Amazon supplies its own opaque backing. Only the DriveThru SKU needs a box.
+#if not kdp {
   at(518pt,699pt,rect(width:54pt,height:36pt,fill:white,stroke:none))
 }
