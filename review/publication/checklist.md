@@ -9,9 +9,10 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [x] Audit portrait duplication, crops, resolution and marks. Flag native resolution for press review.
 - [x] Compare three directions on both books. Bruce chose B, arched frames.
 - [x] Verify names, edition, permissions, SRD notice, linked contents and companion guidance.
-- [x] Check the US schedules and tier. [Price comparison](pricing.md). Use $44 and $51 for the $7 average target and April 2, 2027 as the next April 2.
+- [x] Check the US schedules and tier. [Price comparison](pricing.md). Use $45 and $50 for the $7 average target and April 2, 2027 as the next April 2.
 - [x] Inspect Bowker inventory. Prepare softcover records and JPGs for review.
 - [x] Bruce approved submission. Bowker saved both paperback records and both covers. Confirmed Pending and checked the two ISBNs on reader and print page 2.
+- [x] Reopen both records and confirm the revised prices, April 2, 2027 date and Pending status. Verify the live site shows $45 and $50.
 - [ ] Confirm final Bowker processing. Avoid duplicate submissions.
 - [x] Complete the second [copy review](editorial.md), add 18 original illustrations, revise sparse pages and repeat the spread, duplication, sheet and printer checks. [Foundry #405](https://github.com/bruceamoser/deeds-of-legend-foundry/issues/405) tracks the wording.
 - [x] Build readers, handouts, KDP interiors and wraps, DriveThru interiors. [Reproduction and measurements](production.md).
@@ -19,6 +20,7 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [x] Complete the [section review](sections.md), check opening lines, illustrations, spell spreads and numeric links, and rebuild both books.
 - [x] Retrieve the two matching Lightning Source jobs and fit the DriveThru wraps. Keep them separate from the KDP covers.
 - [x] Update both public samples in publisher commit 6d7732f. Confirm the live downloads, previews, Workshop and legacy links.
+- [x] Upload the separate interiors and wraps to both retailers as private softcover drafts. Confirm DriveThru lists $45 and $50 with sales off.
 - [ ] Recheck account verification, printer validation and physical output before sale. No paid order or retail activation without Bruce’s approval.
 - [x] Refresh site, both samples and worksheets. Test at 320, 390 and 1440 pixels and run all 47 site tests. Local publisher commit f740201.
 - [x] Bruce approved publication. Deployed publisher a6653ee. Verified the [live page](https://omniscientforge.com/deeds-of-legend/), Workshop, Resources, previous address, seven images and four downloads. All 15 sample and handout pages still match the final readers at 144 dpi.
