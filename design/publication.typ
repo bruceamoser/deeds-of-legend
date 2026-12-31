@@ -48,7 +48,7 @@
     #v(25pt)
     #label-text[Proofreading and playtesting]
     #v(5pt)
-    Eric, Chris, Paul, Stu and Tyler
+    Eric Talarico, Chris Bennett, Tyler Siders, Paul Schirf and Stewart Voit
     #v(32pt)
     #label-text[Special thanks]
     #v(5pt)
