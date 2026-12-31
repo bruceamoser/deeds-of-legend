@@ -67,7 +67,7 @@
  #show heading.where(level:3): h => block(above:5pt,below:3pt,text(size:11pt,weight:"bold",fill:forest,h.body))
  #for it in items { it; parbreak() }
 ]
-#let reading-columns(items)=context {
+#let reading-columns(items,reference:false)=context {
  // Keep this context at the call site when its first grid needs a new page.
  block(height:0pt,above:0pt,below:0pt)[#metadata(none)]
  let w=255pt
@@ -92,7 +92,12 @@
     let a=heights.slice(cursor,cut).sum(default:0pt);let b=heights.slice(cut,end).sum(default:0pt)
     if a <= available and b <= available and calc.abs(a - b) <= gap {best=cut;gap=calc.abs(a - b)}
    }
-   grid(columns:(1fr,1fr),gutter:18pt,[#for it in blocks.slice(cursor,best){it}],[#for it in blocks.slice(best,end){it}])
+   let column(lo,hi) = {
+    let free = available - heights.slice(lo,hi).sum(default:0pt)
+    let gap = if reference and hi - lo >= 3 and end < blocks.len() {calc.min(20pt,calc.max(5pt,free/(hi - lo)))} else {5pt}
+    for it in items.slice(lo,hi) {block(above:0pt,below:gap,it)}
+   }
+   grid(columns:(1fr,1fr),gutter:18pt,column(cursor,best),column(best,end))
    cursor=end
    if cursor < blocks.len(){pagebreak();available=690pt}
   }
@@ -115,13 +120,25 @@
  #show heading.where(level:2): it=>block(above:0pt,below:0pt,text(font:"Cinzel",size:if small {11pt} else {16pt},fill:ivory,weight:"bold",it.body))
  #grid(columns:(1fr,auto),gutter:9pt,align:horizon,[#heading(level:2,title)#label(key)],if badge==none {[]} else {badge})
 ]
-#let creature(title,key,top,actions,details,art:none,notes:none,badge:none)= {
- set text(size:10pt)
- set par(leading:.2em,spacing:.4em)
+// Keep both profiles and their attack tables together at the largest size that fits.
+#let summon-pair(cards,count:2)=layout(size=>{
+ let selected = cards(0)
+ if count==2 {
+  for room in (1,2,3,4) {
+   let pair = cards(room)
+   if measure(block(width:size.width,pair)).height > 682pt {break}
+   selected = pair
+  }
+ }
+ selected
+})
+#let creature(title,key,top,actions,details,art:none,notes:none,badge:none,room:0)= {
+ set text(size:10pt + room*0.4pt)
+ set par(leading:.2em + room*.04em,spacing:.4em)
  show heading.where(level:2):set text(size:12pt)
  show heading.where(level:3):it=>block(above:4pt,below:3pt,text(size:10pt,weight:"bold",fill:forest,it.body))
- let head=[#metadata((key:key,edge:"start")) <card-edge>#card-title(title,key,badge:badge)#block(inset:8pt)[#top#actions]]
- let body=block(inset:(x:8pt,y:5pt))[#balanced(details,width:248pt)#if notes!=none {v(5pt);notes}]
+ let head=[#metadata((key:key,edge:"start")) <card-edge>#card-title(title,key,badge:badge)#block(inset:(x:8pt,y:8pt + room*2pt))[#top#actions]]
+ let body=block(inset:(x:8pt,y:5pt + room*2pt))[#balanced(details,width:248pt)#if notes!=none {v(5pt);notes}]
  let whole=block(width:100%,stroke:.7pt+gold,radius:3pt,fill:rgb("#fbf8ef"),breakable:false,below:8pt)[#head#body#metadata((key:key,edge:"end")) <card-edge>]
  layout(size=>{
   let h=measure(block(width:size.width,whole)).height

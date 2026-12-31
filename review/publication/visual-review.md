@@ -45,7 +45,7 @@ The decoded pixel comparison includes transparency composited on white, independ
 
 The reader files contain 1,928 links and 1,310 bookmarks in the Player’s Book, 2,787 links and 457 bookmarks in the Guide. The audit checks internal page destinations. Both system and license URLs appear on each credit page. The build verified 1,798 fields, 357 worked-example checks, 90 signatures and 29 spellbook spreads. This pass makes no new play-balance claim.
 
-Source resolution remains a press risk. The two approved cover paintings are about 157 and 158 ppi at placement. Exporting a 300 dpi JPG or plate cannot restore missing detail. The sub-250 ppi placements beyond the covers are Player 3–4, 22, 60–61, 92, 152, 156–157, 169, 189, 219–221 and Guide 5, 9, 11, 25, 32, 36, 44, 56, 58, 105, 111, 139, 141, 170, 242, 281, 287 and 303. See images.csv for all effective resolutions. Inspect physical proofs for small type, thin rules, shadows, color and portrait detail before release.
+Source resolution remains a press risk. The two approved cover paintings are about 157 and 158 ppi at placement. Exporting a 300 dpi JPG or plate cannot restore missing detail. The sub-250 ppi placements beyond the covers are Player 3–4, 22, 60–61, 92, 152, 156–157, 164, 169, 189, 219–221 and Guide 5, 9, 11, 25, 32, 36, 44, 56, 58, 105, 111, 139, 141, 170, 242, 281, 287 and 303. See images.csv for all effective resolutions. Inspect physical proofs for small type, thin rules, shadows, color and portrait detail before release.
 
 ## Second proof · December 31
 
@@ -67,4 +67,8 @@ Compared the revised set to the first publication proof as well as the playtest.
 
 The scan flagged pages where both column bottoms had more than 120 pt clear. Player flags fell from 86 to 45 and Guide flags from 46 to 33. The scan counts light rules and pale form fields as gaps. Remaining examples include map notes, play records, short spell lists and intact pairs of summoned forms. Leave space there for writing or quick lookup. Judge those pages in the spreads.
 
-The final scan identified 305 single-use raster images and 15 repeating images, comprising three brand marks and twelve small discipline icons. Every illustration appears once. The visual comparison includes the two different boars. Matching source names are unnecessary for the pixel check.
+The second scan identified 305 single-use raster images and 15 repeating images, comprising three brand marks and twelve small discipline icons. Every illustration appears once. The visual comparison includes the two different boars. Matching source names are unnecessary for the pixel check.
+
+## Third proof
+
+The [page log](remaining.md) follows all 78 remaining flags through the next builds. It includes proof comparisons for the writing areas, numerical references and new artwork.

@@ -14,16 +14,16 @@
  #reading-columns(items)]
  illustration("practice",height:184pt,fit:"cover")
 }
-#let path(p, discipline, advanced: false, spacious:false) = catalog-card(p.name + if advanced {" · Advanced practice"} else {" · Foundations"},p.id + if advanced {":advanced"} else {""},icons: discipline-mark(discipline,"",size:22pt))[
+#let path(p, discipline, advanced: false, spacious:0) = catalog-card(p.name + if advanced {" · Advanced practice"} else {" · Foundations"},p.id + if advanced {":advanced"} else {""},icons: discipline-mark(discipline,"",size:22pt))[
  #for (i,e) in (if advanced {p.entries.slice(3)} else {p.entries.slice(0,3)}).enumerate() {
-  if i > 0 {v(5pt); line(length:100%,stroke:.4pt+gold); v(5pt)}
+  if i > 0 {let gap = if spacious==2 {7pt} else {5pt}; v(gap); line(length:100%,stroke:.4pt+gold); v(gap)}
   [#metadata(e.id)#label(e.id)]
   grid(columns: (1fr,auto),gutter:5pt,
    text(size:10pt,weight:"bold",fill:forest,e.name),
    text(size:8.5pt,str(e.dp)+" DP"))
   if e.level >= 3 {text(size:8.5pt,weight:"bold")[Level #e.level]}
   v(3pt)
-  text(size:if spacious {10.4pt} else {9.5pt},e.effect)
+  text(size:(9.5pt,10.4pt,11pt).at(spacious),e.effect)
  }
 ]
 #for d in json("generated.json") {
@@ -42,8 +42,15 @@
   ])
   layout(size=>{
    let spread(room) = grid(columns:(1fr,1fr),gutter:18pt,..panels(room))
-   let wide = spread(true)
-   if i > 0 and measure(block(width:size.width,wide)).height < size.height - 10pt {wide} else {spread(false)}
+   let selected = spread(0)
+   if i > 0 {
+    for level in (1,2) {
+     let candidate = spread(level)
+     if measure(block(width:size.width,candidate)).height >= size.height - 10pt {break}
+     selected = candidate
+    }
+   }
+   selected
   })
  }
 }

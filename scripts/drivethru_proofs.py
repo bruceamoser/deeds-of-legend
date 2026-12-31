@@ -37,6 +37,11 @@ def plate(n):
         r,g,b = color>>16,(color>>8)&255,color&255
         if max(r,g,b) < 130:
             data[(a[:,:,0]==r)&(a[:,:,1]==g)&(a[:,:,2]==b)] = (0,0,0,255)
+    limit_ink(data)
+    return rgb.size,zlib.compress(data.tobytes(),3)
+
+
+def limit_ink(data):
     # Keep black and reduce chromatic ink proportionally over the 240% limit.
     total = data.sum(axis=2,dtype=np.uint16)
     mask = total>612
@@ -46,14 +51,9 @@ def plate(n):
         pixels[:,:3] = pixels[:,:3]*(612-k)//(total[mask,None]-k)
         data[mask] = pixels
         assert data[mask].sum(axis=1).max()<=612
-    return rgb.size,zlib.compress(data.tobytes(),3)
 
 
-def press(key, profile):
-    title,count,*_ = BOOKS[key]
-    layout = OUT/'layouts'/(key+'-bleed.pdf')
-    with fitz.open(layout) as src:
-        assert len(src)==count and count%4==3
+def press_document(title,profile):
     out = pdf.Pdf.new()
     icc = out.make_stream(profile.read_bytes())
     icc.N = 4
@@ -70,6 +70,15 @@ def press(key, profile):
         meta['pdf:Trapped']='False'
         meta['dc:title']=str(out.docinfo.Title)
         meta['dc:creator']=['Bruce Moser']
+    return out
+
+
+def press(key, profile):
+    title,count,*_ = BOOKS[key]
+    layout = OUT/'layouts'/(key+'-bleed.pdf')
+    with fitz.open(layout) as src:
+        assert len(src)==count and count%4==3
+    out = press_document(title,profile)
     with ProcessPoolExecutor(max_workers=5,initializer=init,initargs=(layout,profile)) as pool:
         for i,((w,h),data) in enumerate(pool.map(plate,range(count))):
             page = out.add_blank_page(page_size=(621,810))

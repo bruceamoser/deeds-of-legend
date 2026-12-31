@@ -1,7 +1,7 @@
 #import "template.typ": *
 #let sections = ("I","II","III","IV","V","VI","VII")
 #let section-colors = (rgb("e4eee2"),rgb("e0eaf1"),rgb("ece2f0"),rgb("f2e3c4"),rgb("ead8c4"),rgb("dedbd0"),rgb("ead38e"))
-#let spellbook(b) = catalog-card("Spell list",b.key,icons:discipline-mark(lower(b.Discipline),"",size:22pt))[
+#let spellbook(b,extra:0pt) = catalog-card("Spell list",b.key,extra:extra,icons:discipline-mark(lower(b.Discipline),"",size:22pt))[
  #text(size:8.5pt,weight:"bold")[#b.Discipline / #b.List]
  #v(5pt)
  #table(columns:(23pt,1fr,23pt,22pt),inset:(x:3pt,y:2pt),stroke:none,
@@ -13,7 +13,7 @@
  #linebreak()
  #text(size:8.5pt,weight:"bold")[VII · #b.spells.last().name]
 ]
-#let spell-entry(b,e) = catalog-card(e.name,e.id,icons:discipline-mark(lower(b.Discipline),"",size:22pt))[
+#let spell-entry(b,e,extra:0pt) = catalog-card(e.name,e.id,extra:extra,icons:discipline-mark(lower(b.Discipline),"",size:22pt))[
  #let action-parts = e.action.split(" · ")
  #grid(columns:(1fr,auto),gutter:6pt,text(weight:"bold",action-parts.first()),text(weight:"bold",e.sp+" SP"))
  #if action-parts.len() > 1 { v(3pt); text(size:8.8pt, action-parts.slice(1).join(" · ")) }
@@ -65,7 +65,17 @@
     [#metadata((book:b.ID,side:side)) <spell-spread-page>]
     grid(columns:(1fr,1fr),gutter:18pt,
       ..range(side*2,side*2+2).map(col=>block(height:usable)[
-        #for it in cards.slice(bounds.at(col),bounds.at(col+1)) {it}
+        #let lo = bounds.at(col)
+        #let hi = bounds.at(col+1)
+        #let slack = usable - heights.slice(lo,hi).sum()
+        // Keep the measured partition and the art column. Give short lists
+        // room between entries, with equal breathing space inside each card.
+        #let extra = if col==art-column {0pt} else {calc.min(14pt,calc.max(0pt,(slack - 26pt)/(3*(hi - lo))))}
+        #for i in range(lo,hi) {
+          if extra==0pt {cards.at(i)} else {
+            block(above:0pt,below:3pt + extra,if i==0 {spellbook(b,extra:extra)} else {spell-entry(b,b.spells.at(i - 1),extra:extra)})
+          }
+        }
         #if col==art.at("column",default:3) {
           let gap = usable - heights.slice(bounds.at(col),bounds.at(col+1)).sum() - 8pt
           v(1fr)

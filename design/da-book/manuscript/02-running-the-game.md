@@ -4,8 +4,7 @@ A player wants to slip past a watchman, pull a companion from a river, or convin
 a frightened witness to speak. Begin with the intended action. The dice enter when
 you know what is uncertain and why the answer matters.
 
-The following procedure works in a crowded market as readily as in a dungeon.
-Existing cards take precedence where they provide a specific action and outcome.
+If a card gives a specific action and outcome, follow the card.
 
 ## From intent to consequence
 

@@ -75,7 +75,7 @@ def plan(pdf,art=()):
    ranges=[gaps(mask,42,297),gaps(mask,315,570)]
    common=[(max(a,c),min(b,d)) for a,b in ranges[0] for c,d in ranges[1] if min(b,d)-max(a,c)>=150]
    if common:
-    start,end=max(common,key=lambda r:r[1]-r[0]);candidates.append(dict(page=n,x=42,y=start,width=528,height=min(end-start,260),scope=scope,text=page.lower(),wide=True))
+    start,end=max(common,key=lambda r:r[1]-r[0]);candidates.append(dict(page=n,x=42,y=start,width=528,height=min(end-start,330 if scope=="equipment" else 260),scope=scope,text=page.lower(),wide=True))
    for col,rs in enumerate(ranges):
     if rs:
      start,end=max(rs,key=lambda r:r[1]-r[0]);candidates.append(dict(page=n,x=42+col*273,y=start,width=255,height=min(end-start,360 if scope=='classes' else 250),scope=scope,text=page.lower(),wide=False))
@@ -94,6 +94,9 @@ def plan(pdf,art=()):
   # Object cutouts remain modest, even if a large blank area is available.
   if asset['role']=='spot':
    width=min(placement['width'],240);placement['x']+=(placement['width']-width)/2;placement['width']=width;placement['height']=min(placement['height'],340 if asset['scope']=='classes' else 230)
+  # The recipe opener has a full-width shelf below both columns.
+  if key=='recipe-tools' and chosen['wide']:
+   placement.update(x=136,width=340,height=min(310,chosen['height']))
   placements.append(dict(**placement,asset=key));used.add(key)
   candidates=[c for c in candidates if c['page']!=chosen['page']]
  return sorted(placements,key=lambda p:p['page'])

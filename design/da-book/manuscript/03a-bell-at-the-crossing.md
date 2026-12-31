@@ -189,9 +189,8 @@ force urgency. Nera stops ringing when exhausted and takes shelter in the loft.
 The quiet bell then means the signal stopped, not automatic proof that she died.
 The sentries maintain their boundary.
 
-These developments change information and opportunities without forcing a prescribed
-ending. Change their timing if the opening occurs at another hour, and communicate
-the signs before a decision depends on them.
+If play starts earlier or later, adjust the timing. Let the heroes hear the argument
+or see the packed bags while they still have time to act.
 
 ## Rewards and aftermath
 

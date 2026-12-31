@@ -8,6 +8,7 @@ import sys
 
 from PIL import Image
 import imagehash
+import numpy as np
 import pymupdf as pdf
 
 root = Path(__file__).resolve().parents[1]
@@ -19,11 +20,26 @@ art = defaultdict(list)
 perceptual = {}
 rows = []
 pages = []
+spaces = []
+
+
+def clear_ends(page):
+    # Half-scale grayscale scan, excluding folios and running heads.
+    pix = page.get_pixmap(matrix=pdf.Matrix(.5,.5), colorspace=pdf.csGRAY)
+    body = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height,pix.width)[24:373]
+    result = []
+    for column in (body[:,20:148],body[:,157:286]):
+        ink = np.flatnonzero((column < 197).sum(axis=1) > 1)
+        result.append(int(2*(len(body)-ink[-1])) if ink.size else 2*len(body))
+    return result
+
+
 for key, path in zip(('Player','Guide'),paths,strict=True):
     doc = pdf.open(path)
     assert all(1 <= item[2] <= len(doc) for item in doc.get_toc())
     cache = {}
     links = 0
+    numbered = 0
     for n,p in enumerate(doc,1):
         words = p.get_text('words')
         body = [w for w in words if 48<w[1]<745]
@@ -32,9 +48,21 @@ for key, path in zip(('Player','Guide'),paths,strict=True):
         bad = [r for r in refs if r['kind']!=pdf.LINK_URI and not 0<=r.get('page',-1)<len(doc)]
         if bad:
             raise ValueError((key,n,bad[:1]))
+        left, right = clear_ends(p)
+        spaces.append([key,n,left,right,min(left,right)>120])
+        if not sys.argv[1:]:
+            for ref in refs:
+                if ref['kind']==pdf.LINK_URI:
+                    continue
+                text = ' '.join(w[4] for w in words
+                                if pdf.Point((w[0]+w[2])/2,(w[1]+w[3])/2) in ref['from'])
+                if text.isdecimal() and len(text)<=3:
+                    numbered += 1
+                    if int(text) != ref['page'] + 1:
+                        raise ValueError((key,n,'wrong page',text,ref['page']+1))
         for info in p.get_image_info(xrefs=True):
             x = info['xref']
-            if not x or info['width']<90: continue
+            if not x: continue
             if x not in cache:
                 pix = pdf.Pixmap(doc,x)
                 if pix.colorspace.n!=3:
@@ -56,7 +84,7 @@ for key, path in zip(('Player','Guide'),paths,strict=True):
             dpi=min(72*info['width']/box.width,72*info['height']/box.height)
             rows.append([key,n,x,digest,str(perceptual[digest]),round(dpi),round(box.width),round(box.height)])
         pages.append([key,n,len(body),len(refs),len(p.get_image_info()),round(max((w[3] for w in body),default=0))])
-    print(key,len(doc),'pages',links,'links',len(doc.get_toc()),'bookmarks',flush=True)
+    print(key,len(doc),'pages',links,'links',len(doc.get_toc()),'bookmarks',numbered,'numeric links checked',flush=True)
     # Single-page covers followed by even/odd spreads at full physical size.
     spread=pdf.open()
     for i in range(0,len(doc)+1,2):
@@ -67,6 +95,7 @@ for key, path in zip(('Player','Guide'),paths,strict=True):
                 leaf.show_pdf_page(pdf.Rect(side*612,0,(side+1)*612,792),doc,n-1)
     spread.save(out/(key+'-spreads.pdf'),garbage=2,deflate=True)
 for stem,header,data in [('pages','book,page,body_words,links,images,last_text_y',pages),
+                         ('spaces','book,page,left_pt,right_pt,flag',spaces),
                          ('images','book,page,xref,decoded_sha256,phash,ppi,width_pt,height_pt',rows)]:
     with (out/(stem+'.csv')).open('w') as f:
         w=csv.writer(f)

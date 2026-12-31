@@ -1,9 +1,8 @@
 # Treasure and Rewards
 
-A reward gives the heroes another choice. Coins can buy passage or supplies. A
-recipe can turn future ingredients into something useful. An introduction can
-open a door that no weapon would open safely. Choose rewards that make the next
-adventure more interesting and acknowledge what the company accomplished.
+Ask what the company needs next. The ferryman might offer passage in return for
+the rescue. If the heroes plan to follow the river upstream, he might introduce
+them to the keeper of the next landing.
 
 Use the [ordinary market](../../market.md) for prices. Count money in **coins** regardless of metal. Prices do not increase merely because a
 hero gains a level.
@@ -79,7 +78,7 @@ Selling a card-granted item does not renew the grant. Learning an ability that
 uses a compatible item already owned does not create another copy to sell. The
 same ordinary weapon can serve several compatible attacks, with its Bulk counted once.
 
-## Supply is uncertain, not imaginary
+## Checking supplies
 
 After using an inventory supply, roll its die. On 1, step down:
 **d20 → d12 → d10 → d8 → d6 → d4 → out**. The use that empties it still works.
@@ -107,7 +106,7 @@ costs consistently to heroes and opponents.
 ## Make special equipment personal
 
 Ordinary weapons describe what the hero carries; their attack cards supply the
-mechanics. Special equipment adds the benefit actually printed on its card.
+mechanics. Special equipment adds the benefit printed on its card.
 A named sword does not acquire extra range or damage from its appearance alone.
 
 An [Ember Edge](../../equipment/ember-edge.md) requires Flame 1 and adds 1 Fire
@@ -157,10 +156,8 @@ know what an attempt will consume before starting work.
 > bottle. Check any carried material supply after the attempt.
 
 The ordinary d6 material bundle costs 12 coins, while prepared healing ingredients
-cost 80 for their d6 bundle. Each bundle must contain the materials the recipe
-actually needs. Renaming common grass as life salts does not satisfy it. Foraging
-cards give practical ways to acquire suitable materials and deserve places where
-those materials can be found.
+cost 80 for their d6 bundle. Check the recipe against the bundle. Common grass won’t do
+for life salts. If a hero knows how to forage for moonmint, decide where it grows.
 
 ## Services and lasting favors
 
