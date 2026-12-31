@@ -1,12 +1,15 @@
 # Bestiary
 
-Choose a creature for what it brings to the adventure: a dangerous appetite, a
-boundary it will not abandon, a strange bargain, or an ally whose needs are unlike
-your own. The same statistics can serve different individuals and places. Change
-their names and relationships freely while keeping their printed capabilities clear.
+What would make this creature cross the heroes’ path? A hungry predator follows
+the scent of their provisions. A guardian refuses to leave its post even to give
+chase. Change names and loyalties freely. Keep each creature’s printed abilities.
 
-Look up creatures by family in this chapter. Families appear
-alphabetically, with variants together. Look up a creature by name in the index, or browse by CV, habitat or role.
+Families appear alphabetically, with variants together. The indexes list creatures
+by name, CV, family, habitat and role.
+
+**Loot.** If a card lists no treasure, choose possessions or a clue in the lair
+that fits the adventure. Before awarding a useful or valuable body part, tell the
+players what they can do with it and what it’s worth.
 
 Every attack table uses **Weak / Standard / Strong player defense** outcomes.
 Read the applicable damage and effects together. Details supply targets, ranges,

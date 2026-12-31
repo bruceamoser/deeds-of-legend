@@ -1,6 +1,6 @@
 # Radiant Threshold
 
-*Harm to your companions kindles light along your weapon.*
+*A line of fierce light marks the ground before you.*
 
 ## Rules
 

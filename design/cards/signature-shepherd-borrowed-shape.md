@@ -1,6 +1,6 @@
 # Borrowed Shape
 
-*The wild lends you another shape without taking away your own life.*
+*You put your nose to the wind and smell the road in a new way.*
 
 ## Rules
 

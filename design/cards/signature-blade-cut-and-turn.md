@@ -1,6 +1,6 @@
 # Reckless Charge
 
-*You carry the fight forward before the enemy can settle.*
+*Two strides ought to do it. You take them both at a run.*
 
 ## Rules
 

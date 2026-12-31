@@ -1,6 +1,6 @@
 # Earthbreaker
 
-*You strike the line with the force of your whole approach.*
+*The ground shudders under every foot nearby.*
 
 ## Rules
 

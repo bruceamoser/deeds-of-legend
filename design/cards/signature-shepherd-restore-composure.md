@@ -1,6 +1,6 @@
 # The Shared Cup
 
-*Your steady presence gathers scattered courage.*
+*One offers a little of their strength. Another drinks it in.*
 
 ## Rules
 

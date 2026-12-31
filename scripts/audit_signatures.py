@@ -14,10 +14,14 @@ assert len(records) == 90
 assert len({r['id'] for r in records}) == 90
 counts = Counter((r['classId'], r['level']) for r in records)
 assert len(counts) == 30 and all(n == 3 for n in counts.values())
+openings = set()
 for record in records:
     sid = record['id']
     assert not {'foundationId', 'upgradeFrom', 'includes', 'conditionalIncludes', 'components'} & record.keys(), sid
     card = (ROOT / 'design/cards' / (sid + '.md')).read_text()
+    opening = card.split('\n\n')[1].strip('*').casefold()
+    assert opening and opening not in openings, sid + ': missing or repeated opening'
+    openings.add(opening)
     body = card.split('## Rules\n', 1)[1].split('\n---', 1)[0].strip()
     assert body == record['rulesMarkdown'].strip(), sid + ': index differs from card'
     assert not re.search(r'^### ', body, re.M), sid + ': bundled procedure heading'

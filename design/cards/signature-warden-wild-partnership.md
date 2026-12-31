@@ -1,6 +1,6 @@
 # Wild Partnership
 
-*You learn to work with the wild rather than merely command it.*
+*Your companion lowers its nose to the trail.*
 
 ## Rules
 

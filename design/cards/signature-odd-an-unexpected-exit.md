@@ -1,6 +1,6 @@
 # The Unseen Procession
 
-*You make the familiar world answer in an unfamiliar voice.*
+*The dead go first, silent and splendid in their faded finery.*
 
 ## Rules
 

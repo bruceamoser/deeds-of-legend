@@ -37,6 +37,20 @@ lists the actions any hero can use.
 | First Aid | Ten minutes + supplies; Knowledge heals 2/4/6; one attempt per recipient between Night’s Rests |
 | Supplies | Roll inventory die after use; on 1, step down; last use works |
 
+## Survival at a glance
+
+When you fall to 0 HP, you enter Dying, fall prone and lose consciousness. Roll Fortitude at the start of each
+Dying turn and immediately after each damaging event while already at 0 HP.
+Weak adds one failure, Strong adds one success and Standard changes neither.
+Use only the result band, including on triples. Three failures mean death.
+Three successes stabilize you at 0 HP. An adjacent ally can stabilize you with
+a Maneuver. Clear both tallies on stabilization or recovery above 0 HP.
+Spend Grit for half maximum HP, rounded up, even after the third failure.
+
+## Keep notes between sessions
+
+Write down unfinished business, promises and discoveries the company might return to. When the group makes a ruling you expect to use again, note it where everyone can find it.
+
 ## Glossary
 
 **Ability.** A learned technique, spell or other capability with its own
@@ -48,7 +62,7 @@ a roll itself is not an extra action. A Main Action is a specific part of the tu
 **Attribute.** One of Brawn, Fortitude, Agility, Guile, Knowledge or Reason. Add only
 the attribute called for by the action or DA.
 
-**Benefit.** A useful additional advantage, including the extra consequence of a
+**Benefit.** An advantage, including the extra consequence of a
 natural 666. Apply the stated Strong outcome as well.
 
 **Boon / Bane.** An extra die that changes which three dice you retain. Boons and
@@ -65,7 +79,9 @@ may measure severity, duration or both.
 
 **Consequence.** What is at stake in an uncertain attempt. Establish it before rolling.
 
-**DA.** Dungeon Architect, the participant who presents and adjudicates the world.
+**DA.** Dungeon Architect, the person who portrays the world and makes rulings.
+
+**Death.** Three failures on death rolls kill unless Grit or an ability intervenes immediately. The player can describe their hero’s Last Words.
 
 **Discipline.** A field of study with four paths or spellbooks. Your culture, background and class each supply one starting discipline. An additional discipline costs the 1, 2 or 3 DP printed for your class.
 
@@ -92,9 +108,9 @@ or openly revealing yourself ends it.
 
 **HP.** Current capacity to keep going. Record current and maximum separately.
 
-**Inventory die.** A supply's remaining uncertainty. Roll after use; step down on 1.
+**Inventory die.** The die you roll after using a supply. On a 1, step down.
 
-**Death.** Three failures on death rolls kill unless Grit or an ability intervenes immediately. The player can describe their hero’s Last Words.
+**Learning.** Learn the entries of an ability path or the sections of a spellbook in order. Check the listed DP and level requirement. Mark each spell taught by a section you learn.
 
 **Maneuver.** A smaller action used for movement techniques, setup, support and practical tasks.
 
@@ -103,34 +119,18 @@ or openly revealing yourself ends it.
 **Reaction.** Your limited response to a stated trigger. An ordinary defense roll
 is not itself a Reaction.
 
-**Treatment allowance.** One attempt per recipient between safe overnight rests, shared across First Aid and learned treatments.
-
 **Resistance.** Reduction to a matching damage type; highest source, maximum 3.
 Life resistance also reduces magical healing and potions.
 
 **Safe place.** A location the DA judges suitable for spending saved DP. Brief and Night’s Rests have their own time and safety requirements.
+
+**Scar.** A descriptive reminder of surviving an incident at 0 HP; no mechanical penalties or treatment track.
 
 **Signature.** An ability you choose from your class at level 1, 3 or 7.
 
 **Stability.** Resistance to the distance of forced movement. Default 0, cap 3.
 It does not reduce damage, Prone or other conditions.
 
-**Learning.** Learn the entries of an ability path or the sections of a spellbook in order. Check the listed DP and level requirement. Mark each spell taught by a section you learn.
-
 **Sustain.** A Maneuver costing 0 SP. Sustain one spell at a time, as its text directs. A fixed duration continues for its stated time; moving a directed effect uses its printed action.
 
-**Scar.** A descriptive reminder of surviving an incident at 0 HP; no mechanical penalties or treatment track.
-
-## Keep notes between sessions
-
-Write down unfinished business, promises and discoveries the company might return to. When the group makes a ruling you expect to use again, note it where everyone can find it.
-
-## Survival at a glance
-
-When you fall to 0 HP, you enter Dying, fall prone and lose consciousness. Roll Fortitude at the start of each
-Dying turn and immediately after each damaging event while already at 0 HP.
-Weak adds one failure, Strong adds one success and Standard changes neither.
-Use only the result band, including on triples. Three failures mean death.
-Three successes stabilize you at 0 HP. An adjacent ally can stabilize you with
-a Maneuver. Clear both tallies on stabilization or recovery above 0 HP.
-Spend Grit for half maximum HP, rounded up, even after the third failure.
+**Treatment allowance.** One attempt per recipient between safe overnight rests, shared across First Aid and learned treatments.

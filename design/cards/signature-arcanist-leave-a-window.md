@@ -1,6 +1,6 @@
 # Create a Window
 
-*Your spells arrive from an angle no one expected.*
+*Your companion can see the other side through a gap in the air.*
 
 ## Rules
 

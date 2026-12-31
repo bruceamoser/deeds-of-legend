@@ -1,6 +1,6 @@
 # Borrowed Life
 
-*The spirits lend you words, perspective and remembered lives.*
+*For a little while you remember an apprenticeship you never served.*
 
 ## Rules
 

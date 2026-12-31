@@ -1,6 +1,6 @@
 # Call the Wild
 
-*You learn to work with the wild rather than merely command it.*
+*An old friend answers your call from the wild.*
 
 ## Rules
 

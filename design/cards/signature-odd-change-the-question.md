@@ -1,6 +1,6 @@
 # A Door Where There Wasn’t
 
-*You make the familiar world answer in an unfamiliar voice.*
+*Your hand finds a latch in the solid wall.*
 
 ## Rules
 

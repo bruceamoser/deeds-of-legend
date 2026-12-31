@@ -1,6 +1,6 @@
 # Blow the Horn
 
-*You give frightened companions a place to stand together.*
+*The horn sounds close enough to rattle teeth.*
 
 ## Rules
 

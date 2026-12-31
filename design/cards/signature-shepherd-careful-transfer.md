@@ -1,6 +1,6 @@
 # Triage
 
-*You call living strength back into those who need it.*
+*You have two wounded friends and a moment to decide.*
 
 ## Rules
 

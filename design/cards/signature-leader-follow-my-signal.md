@@ -1,6 +1,6 @@
 # Follow My Signal
 
-*Your companions know the moment your signal calls them to seize.*
+*A glance to the left, a nod to the right. Both companions understand.*
 
 ## Rules
 

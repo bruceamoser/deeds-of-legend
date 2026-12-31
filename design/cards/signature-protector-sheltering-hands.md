@@ -1,6 +1,6 @@
 # Sheltering Hands
 
-*Your touch brings a wounded companion back into the fight.*
+*The warmth lingers like a hand at your shoulder.*
 
 ## Rules
 

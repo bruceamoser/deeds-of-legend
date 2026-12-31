@@ -1,6 +1,6 @@
 # Twitch Reflexes
 
-*Your guard makes an opening of the stroke meant for you.*
+*You catch a second opening out of the corner of your eye.*
 
 ## Rules
 

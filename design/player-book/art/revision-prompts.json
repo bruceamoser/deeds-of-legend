@@ -405,5 +405,37 @@
     "source": "design/player-book/art/interior/ancestry-halfling.png",
     "tool": "built-in image_gen",
     "date": "2026-11-01"
+  },
+  {
+    "key": "triage",
+    "path": "design/player-book/art/interior/triage.png",
+    "prompt": "Field healer’s open leather satchel with sage, scissors and clean bandages. Original fantasy spot illustration, painted cutout in oil and dry brush on a transparent background.",
+    "transparent": true,
+    "role": "spot",
+    "scope": "classes"
+  },
+  {
+    "key": "cup",
+    "path": "design/player-book/art/interior/cup.png",
+    "prompt": "Carved wooden cup with a silver drop, white blossoms and dark green ribbon. Original fantasy spot illustration, painted cutout in oil and dry brush on a transparent background.",
+    "transparent": true,
+    "role": "spot",
+    "scope": "classes"
+  },
+  {
+    "key": "angle",
+    "path": "design/player-book/art/interior/angle.png",
+    "prompt": "Brass dividers with a triangle on vellum and charcoal. Original fantasy spot illustration, painted cutout in oil and dry brush on a transparent background.",
+    "transparent": true,
+    "role": "spot",
+    "scope": "classes"
+  },
+  {
+    "key": "lattice",
+    "path": "design/player-book/art/interior/lattice.png",
+    "prompt": "Bronze armillary sphere with a luminous blue stone and an elaborate stand. Original fantasy spot illustration, painted cutout in oil and dry brush on a transparent background.",
+    "transparent": true,
+    "role": "spot",
+    "scope": "classes"
   }
 ]

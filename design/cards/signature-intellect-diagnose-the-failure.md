@@ -1,6 +1,6 @@
 # Diagnose the Failure
 
-*You recognize the useful detail and show your companions how to act on it.*
+*“A little higher. Now try it.”*
 
 ## Rules
 

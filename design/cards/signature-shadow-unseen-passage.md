@@ -1,6 +1,6 @@
 # One with the Dark
 
-*You leave danger looking at the place where you used to stand.*
+*The last edge of your silhouette melts into the gloom.*
 
 ## Rules
 

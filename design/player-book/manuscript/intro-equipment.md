@@ -1,8 +1,7 @@
 # Equipment entries
 
-These entries describe the things you can carry, buy, find and use. Each gives its
-Bulk, price and any special requirements or effects. Record the actual item once in
-your inventory, even when several learned abilities use it.
+Check each item’s Bulk, price and special requirements before you pack it.
+Record the item once, even when several learned abilities use it.
 
 Ordinary weapon appearance is yours to describe; your attack card supplies its combat
 mechanics. Special equipment adds only the effects printed here. For consumables,

@@ -1,6 +1,6 @@
 # Relentless Pursuit
 
-*You carry the fight forward before the enemy can settle.*
+*You’re at their heels as they turn to see who followed.*
 
 ## Rules
 

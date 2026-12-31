@@ -1,6 +1,6 @@
 # Restoring Hands
 
-*Your touch brings a wounded companion back into the fight.*
+*Beneath your palm, the pulse grows steadier.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Pact’s Claim
 
-*A supernatural compact lends your purpose a voice and a weapon.*
+*A bright cord uncoils in the wake of your bolt.*
 
 ## Rules
 

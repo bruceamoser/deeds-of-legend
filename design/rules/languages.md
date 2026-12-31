@@ -11,10 +11,11 @@ allegiance or character.
 Begin with **Common and one other ordinary language** learned in the community
 that raised you. Common is the campaign's shared trade language; the DA may give
 it a local name. Choose your other language with the DA from the list below or
-the campaign's equivalent. Any ancestry may know any language. Culture suggests
-where you learned it, rather than imposing a compulsory choice.
+the campaign's equivalent. Any ancestry may know any language. Your culture suggests
+where you might have learned it. The choice is yours.
 
-Record the language's actual name, not just “regional” or “community language.”
+Write the language’s name on your sheet. For a regional language, name the one
+people speak where you grew up or traveled.
 If Common was your only home language, choose another ordinary language learned
 through neighbors, work or travel. Choose these starting languages for free alongside your culture and background.
 
@@ -78,25 +79,23 @@ involve uncertainty about persuasion, deception or evidence; use the normal
 attribute or the ability you declared. Knowing the words does not make the listener
 agree, reveal secrets or recognize your authority.
 
-A language barrier is not simply extra Banes on a roll. Without a shared means of
-communication, you cannot deliver a precise argument merely by rolling well.
-Pointing, drawing or demonstrating can convey something simple: “danger there,”
-“follow me,” or an offered trade. Agree on what is actually understood. An interpreter,
-a translation, or an applicable ability can make a more complicated exchange possible.
-A card that explicitly requires a shared language still requires one; an interpreter
-does not silently change its target requirement.
+Without a shared way to communicate, even a Strong roll cannot convey a precise
+argument. Adding Banes won’t solve that problem. You can point out danger, beckon
+someone to follow or hold out goods for trade. Agree on what the other person
+understands. For a longer exchange, try an interpreter, a translation or a suitable
+ability. An interpreter cannot satisfy a card’s requirement for a shared language.
 
 Reading a clear message in a language you can read needs no roll. Damaged text,
 an unfamiliar technical subject or a cipher may present a separate problem.
 Sharing an alphabet does not grant another language, and a cipher is not an extra
 language choice. Ask the DA what evidence or expertise could make progress possible.
 
-**Translate the Fragment** supplies a way to interpret unfamiliar written text.
+Use **Translate the Fragment** to interpret unfamiliar writing.
 Use its printed time, progress and outcomes. Completing a translation does not
 teach you the whole language. A copied voice or disguise likewise supplies no
 vocabulary or memories unless its ability explicitly says so.
 
-## Keep learning grounded
+## Learn a language
 
 Record new languages when an explicit trait, ability or agreed campaign grant
 provides them. To pursue fluency through a teacher, a community or useful texts, agree with the DA

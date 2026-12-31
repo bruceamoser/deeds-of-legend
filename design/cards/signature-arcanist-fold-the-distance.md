@@ -1,6 +1,6 @@
 # Folded Aegis
 
-*You turn unstable magic into motion and shelter.*
+*You fold the last crease. A weight settles on your shoulders.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Deathless Rage
 
-*Your fury turns pain and peril into a reason to keep moving.*
+*Death can wait until you’ve finished here.*
 
 ## Rules
 

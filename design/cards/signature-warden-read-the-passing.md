@@ -1,6 +1,6 @@
 # Beast Speech
 
-*You learn to work with the wild rather than merely command it.*
+*The crow has quite a lot to say about the travelers it saw.*
 
 ## Rules
 

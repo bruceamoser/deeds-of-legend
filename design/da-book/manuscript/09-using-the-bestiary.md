@@ -261,13 +261,11 @@ is eligible only where the profile explicitly lists the relevant category and ti
 
 A summon receives at most one command on its controller's turn. The controller
 may spend Main and Maneuver on different summons. Normal downward conversion
-applies; a Main-command package does not also include free movement. Convert its
-Maneuver to movement if it must approach before attacking.
+applies. A Main command gives no free movement. If the summon must move to
+attack, convert its Maneuver to movement.
 
-Summoned creatures require constant interaction and concentration to maintain
-their presence in reality. At the end of the controller's turn, each summon that
-received no command during that turn disappears. The initial free command counts
-for that turn.
+Keeping a summon present takes constant attention. At the end of the controller's
+turn, each summon that received no command that turn disappears.
 
 No command means no activity: no following, watching, alerting, helping or continued
 attack. Existing conditions and durations still resolve on the controller's turn.

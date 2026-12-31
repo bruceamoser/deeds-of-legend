@@ -2,6 +2,8 @@
 import re
 
 UNIVERSAL = {'Basic Melee', 'Defend', 'Opportunity Attack'}
+COMMON_LOOT = ('Choose possessions or a clue in its lair that fits the adventure. '
+               'If a body part is useful or valuable, state its use and value before awarding it.')
 WORLD_FIELDS = {'Healing', 'Against offensive healing', 'Senses', 'Signs', 'Purpose',
                 'Tactics and retreat', 'Counterplay and conversation',
                 'Encounter and conversation', 'Habitat', 'Loot'}
@@ -33,10 +35,17 @@ def parse_card(text):
                     raise ValueError('Unknown summon eligibility: ' + value)
                 summon = sm.groups()
         elif label in WORLD_FIELDS:
+            # Shared loot guidance appears in the chapter introduction.
+            if label == 'Loot' and value == COMMON_LOOT:
+                continue
+            if label == 'Healing' and value == 'Living: ordinary HP healing applies.':
+                value = 'Living. Restore HP normally.'
             fields.append((label, value))
         elif label in details:
             details[label] += '\n\n' + value
         else:
+            value = value.replace('; an explicit trait, not a bonus calculated from Size.',
+                                  '. Size grants no extra Stability.')
             traits.append((label, value))
     tables = []
     for match in re.finditer(r'^\| (Main Actions|Maneuvers|Reactions) \|.*?(?=\n\s*\n|\Z)', actions, re.M | re.S):

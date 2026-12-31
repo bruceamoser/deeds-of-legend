@@ -1,6 +1,6 @@
 # Out of Body
 
-*The spirits lend you words, perspective and remembered lives.*
+*You look down at your own face. It seems younger from here.*
 
 ## Rules
 

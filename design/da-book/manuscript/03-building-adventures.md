@@ -1,8 +1,7 @@
 # Building Adventures
 
-An adventure begins with something that cannot stay as it is. A bridge has closed,
-a tomb has opened, or two allies have made promises that cannot both be kept.
-Give the heroes a reason to care and a chance to change the outcome.
+A bridge has closed, a tomb has opened, or two allies have made promises that
+cannot both be kept. Which hero has the most to lose?
 
 Prepare the people, places and pressures around that problem. Leave the heroes'
 solutions to their players. A useful adventure can survive a bargain you did not
@@ -11,8 +10,7 @@ expect, an avoided fight, or a villain captured before delivering a speech.
 ## Start with the problem
 
 Write one sentence naming what is wrong and who is affected. Then write what
-happens if nobody intervenes. These statements give the adventure direction
-without deciding the players' actions.
+happens if nobody intervenes.
 
 “The village is threatened by monsters” gives you little to run. “The quarry has
 broken into an occupied burial hall, and its guardians now prevent the workers
@@ -25,7 +23,7 @@ lantern. The ferryman has tied his boat ashore. An old rival asks for help and
 cannot afford to be proud. The opening should invite a decision the players can
 make with the information they have.
 
-## Offer reasons, not a single hook
+## Give each hero a stake
 
 Tie the situation to more than one interest. Coin can draw one hero; a missing
 friend draws another; a rare recipe interests a third. Ask players where their
@@ -67,12 +65,12 @@ Mark where a secret route emerges and who can see the exit.
 
 For every fact the heroes need, provide several plausible ways to learn it. A
 signal's meaning might appear in a keeper's log, in a diagram by the bell, and in
-the ferryman's memory. These are separate opportunities, not three required rolls.
+the ferryman's memory. Any one of them can tell the heroes what the signal means.
 
 Distinguish finding evidence from interpreting it. Reading a legible name does not
 need a roll. An identification card may reveal properties of an enchanted object
 that ordinary inspection cannot. A Reason roll under pressure may reveal a hurried
-alteration before the author returns. Give each procedure the work it actually does.
+alteration before the author returns.
 
 If the heroes miss a clue, let the world continue. Another witness may approach,
 the threat may expose itself, or the group may choose a less informed route.
@@ -104,15 +102,9 @@ needs a person in danger and a route that can carry them out. An expedition need
 places worth discovering and a reason to choose one route over another. A siege
 needs supplies, loyalties and exits as well as enemies.
 
-Look at your party's abilities when deciding what those places contain. A tracker
-needs readable signs. A negotiator needs someone able to agree. A crafter needs
-materials, recipes or damaged objects worth understanding. Give these opportunities
-real consequences; do not confine utility abilities to decorative scenes between
-important fights.
-
-Let an ability bypass a problem it is designed to solve. A hero who invested in
-that capability should feel the difference. The rest of the adventure can respond
-to their success without taking it away.
+Look at the party’s abilities. Whose tracks lead away from the quarry? Who has
+the authority to agree to a truce? What could a crafter repair to get the workers
+out? If a hero has the right ability to bypass a problem, let it work.
 
 ## End with a changed situation
 
@@ -120,9 +112,6 @@ An adventure can finish when the crossing opens, the prisoner is safe, or the tr
 becomes public. It need not finish with every opponent dead. Settle promised rewards,
 show who benefited, and ask what the heroes do with what they learned.
 
-Record unresolved elements as future possibilities: the employer who lied, the
-rival spared, the recipe found without its rare ingredient. Avoid turning every
-success into a concealed disaster. A rescued person can simply be grateful.
-
-The following adventure demonstrates these tools in a small area. Its names,
-architecture and local customs can change without changing its central problem.
+Write down what the company left unfinished. They may want to confront the
+employer who lied or find the rare ingredient for that recipe. Leave room for
+a clean victory, too. Sometimes the person they rescued is grateful and goes home.

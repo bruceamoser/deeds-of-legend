@@ -1,6 +1,6 @@
 # Borrowed Tongue
 
-*The spirits lend you words, perspective and remembered lives.*
+*A stranger’s vowels feel odd in your mouth.*
 
 ## Rules
 

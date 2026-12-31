@@ -1,4 +1,4 @@
-#import "../template.typ": setup, forest, gold, ivory, ink, catalog-card, discipline-mark, reading-columns, pageref, xref
+#import "../template.typ": setup, forest, gold, ivory, ink, catalog-card, discipline-mark, reading-columns, illustration, pageref, xref
 #show: setup
 // The standalone review uses the real book style, without its full-book art map.
 #set page(background: none)
@@ -10,9 +10,11 @@
  heading(level: 1,prose.at(start).text)
  let end = if j+1 < starts.len() {starts.at(j+1)} else {prose.len()}
  let items = prose.slice(start+1,end).map(item => if item.kind == "heading" {heading(level:2,item.text)} else {item.text})
- reading-columns(items)
+ block[#set text(size:11pt)
+ #reading-columns(items)]
+ illustration("practice",height:184pt,fit:"cover")
 }
-#let path(p, discipline, advanced: false) = catalog-card(p.name + if advanced {" · Advanced practice"} else {" · Foundations"},p.id + if advanced {":advanced"} else {""},icons: discipline-mark(discipline,"",size:22pt))[
+#let path(p, discipline, advanced: false, spacious:false) = catalog-card(p.name + if advanced {" · Advanced practice"} else {" · Foundations"},p.id + if advanced {":advanced"} else {""},icons: discipline-mark(discipline,"",size:22pt))[
  #for (i,e) in (if advanced {p.entries.slice(3)} else {p.entries.slice(0,3)}).enumerate() {
   if i > 0 {v(5pt); line(length:100%,stroke:.4pt+gold); v(5pt)}
   [#metadata(e.id)#label(e.id)]
@@ -21,7 +23,7 @@
    text(size:8.5pt,str(e.dp)+" DP"))
   if e.level >= 3 {text(size:8.5pt,weight:"bold")[Level #e.level]}
   v(3pt)
-  text(size:9.5pt,e.effect)
+  text(size:if spacious {10.4pt} else {9.5pt},e.effect)
  }
 ]
 #for d in json("generated.json") {
@@ -31,7 +33,17 @@
  v(6pt)
  text(size:10pt,d.intro)
  v(5pt)
- let panels = ()
- for p in d.paths {panels.push(path(p,d.id));panels.push(path(p,d.id,advanced:true))}
- reading-columns(panels)
+ for (i,pair) in d.paths.chunks(2).enumerate() {
+  if i > 0 {pagebreak(weak:true)}
+  let panels(spacious) = pair.map(p => [
+   #path(p,d.id,spacious:spacious)
+   #v(5pt)
+   #path(p,d.id,advanced:true,spacious:spacious)
+  ])
+  layout(size=>{
+   let spread(room) = grid(columns:(1fr,1fr),gutter:18pt,..panels(room))
+   let wide = spread(true)
+   if i > 0 and measure(block(width:size.width,wide)).height < size.height - 10pt {wide} else {spread(false)}
+  })
+ }
 }

@@ -23,8 +23,12 @@ KEYWORDS={
  'protector-shield':['class protector'],
  'blade-sword':['class blade'],
  'arcanist-instruments':['class arcanist'],
- 'shepherd-crook':['class shepherd'],
- 'intellect-lens':['class intellect'],
+ 'shepherd-crook':['borrowed shape'],
+ 'intellect-lens':['diagnose the failure'],
+ 'triage':['triage'],
+ 'cup':['the shared cup'],
+ 'angle':['angle of attack'],
+ 'lattice':['test the hypothesis'],
  'leader-standard':['class leader'],
  'unbalanced-maul':['class unbalanced'],
  'shadow-cloak':['class shadow'],
@@ -49,7 +53,7 @@ KEYWORDS={
 
 def plan(pdf,art=()):
  text=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True).split('\f')
- used={a['asset'] for a in art} | {'shadow-lantern','broken-chain','ruined-observatory','climbing-kit'};placements=[];candidates=[]
+ used={a['asset'] for a in art} | {'shadow-lantern','broken-chain','ruined-observatory','climbing-kit','forest-sanctuary'};placements=[];candidates=[]
  with tempfile.TemporaryDirectory(prefix='hol-space-') as tmp:
   subprocess.run(['pdftoppm','-r','72','-png',str(pdf),tmp+'/page'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
   sheet=False

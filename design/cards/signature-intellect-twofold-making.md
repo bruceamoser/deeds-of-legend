@@ -1,6 +1,6 @@
 # Twofold Making
 
-*Your careful work leaves useful magic in familiar tools.*
+*The tool trembles on the bench, eager to return to its owner.*
 
 ## Rules
 

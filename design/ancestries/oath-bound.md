@@ -2,11 +2,11 @@
 
 *Made for a purpose. Set adrift before you learned what it was.*
 
-Oath-Bound are constructs brought into existence by an oath holder. Each was made for a higher purpose and carries a destiny, yet begins their life without knowing what that purpose or destiny is. They have been given existence without an explanation: a ship set adrift, with neither a chart nor a remembered destination.
+An oath holder makes each Oath-Bound for a higher purpose. These constructs wake with no knowledge of that destiny, like a ship set adrift with neither a chart nor a remembered destination.
 
-Their oath holder is the source of that existence. An Oath-Bound may recognize a name, a presence or a sign of the one who made them. Calling upon that connection can bring conviction, understanding or strength. The answer may feel intimate even when the being who gives it remains a mystery.
+An Oath-Bound may recognize a name, a presence or a sign of the one who made them. Calling upon that connection can bring conviction, understanding or strength. The answer may feel intimate even when the being who gives it remains a mystery.
 
-Life among other peoples gives them relationships, work and ambitions of their own. A journey might uncover why they were made, or simply teach them what they value while searching. The character’s choices belong to the player; their hidden purpose offers a mystery to discover together with the Dungeon Architect.
+Life among other peoples gives them relationships, work and ambitions of their own. As you play, you and the Dungeon Architect can discover why your hero was made. What your hero chooses to do about it is up to you.
 
 ## Rules
 

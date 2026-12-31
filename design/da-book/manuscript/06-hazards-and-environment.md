@@ -175,18 +175,17 @@ was separately established.
 
 ## Travel, water and heights
 
-Use weather and terrain to create choices. A flooded ford can make the longer
-bridge route attractive. A storm may make arrival before dark uncertain. Tell the
-players the consequences of each known route; do not demand a travel roll simply
-because another day passes.
+The ford has flooded. The bridge is safer, but can the company reach it before
+the storm breaks? Tell the players what risks they can see along each route.
+Another day on the road alone calls for no travel roll.
 
 Climbing and swimming normally cost two movement per square. This assumes the
 surface or water is traversable. Specialist cards may improve what the hero can do.
 Safe jumps within the ordinary Agility-based limits need no roll. Risky execution
 can call for Agility after you establish what is at stake.
 
-Falling uses the existing rate of 3 HP per two squares fallen. Do not conceal a
-fall's height until after a hero jumps. Resolve exceptional surfaces and landing
+A fall costs 3 HP per two squares fallen. Tell the player how far the drop is
+before their hero jumps. Resolve exceptional surfaces and landing
 circumstances openly; a hazard entry should state any specific additional condition
 rather than assuming every fall applies Prone or an additional injury rule.
 

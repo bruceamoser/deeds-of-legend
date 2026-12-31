@@ -1,6 +1,6 @@
 # Use Their Voice
 
-*You make the familiar world answer in an unfamiliar voice.*
+*They hear their own voice calling from across the room.*
 
 ## Rules
 

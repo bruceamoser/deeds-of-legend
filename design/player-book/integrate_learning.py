@@ -59,7 +59,7 @@ for sec in re.split(r'^## ',text,flags=re.M)[1:]:
 columns=['['+panels[i]+'\n'+panels[i+1]+']' for i in range(0,len(panels),2)]
 magic+='#grid(columns:(1fr,1fr,1fr),gutter:9pt,'+','.join(columns)+')\n'
 magic+='#pagebreak(weak:true)\n'+directory_title+'#reading-columns(('+','.join(directory)+',))\n'
-magic+='#pagebreak()\n#include "../mastery-index.typ"\n'
+magic+='#illustration("study",height:268pt,fit:"cover")\n#pagebreak()\n#include "../mastery-index.typ"\n'
 # Every book begins on a left-hand page and occupies exactly one facing spread.
 for d in ['Elements','Life','Mentalism','Divination','Invocation','Force','Wards','Spellcraft']:
  for book in [b for b in books if b['Discipline']==d]:

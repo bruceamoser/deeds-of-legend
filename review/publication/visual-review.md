@@ -43,6 +43,28 @@ Used Galaxies for task links and credit grouping, Neon Relic for the separation 
 
 The decoded pixel comparison includes transparency composited on white, independent of filenames. The 82 cross-book image matches fell to three shared marks (Deeds, Legend System and publisher). Repeated discipline glyphs identify related rules within the Player’s Book. The perceptual comparison flagged the two boars at distance six. The 192-profile art manifest and 391 single-page Guide cards passed their audits.
 
-The reader files contain 1,928 links and 1,309 bookmarks in the Player’s Book, 2,787 links and 457 bookmarks in the Guide. The audit checks internal page destinations. Both system and license URLs appear on each credit page. The build verified 1,798 fields, 357 worked-example checks, 90 signatures and 29 spellbook spreads. This pass makes no new play-balance claim.
+The reader files contain 1,928 links and 1,310 bookmarks in the Player’s Book, 2,787 links and 457 bookmarks in the Guide. The audit checks internal page destinations. Both system and license URLs appear on each credit page. The build verified 1,798 fields, 357 worked-example checks, 90 signatures and 29 spellbook spreads. This pass makes no new play-balance claim.
 
-Source resolution remains a press risk. The two approved cover paintings are about 157 and 158 ppi at placement. Exporting a 300 dpi JPG or plate cannot restore missing detail. Also inspect Player 3, 4, 22, 152, 156, 157, 220, 221 and Guide 44 and 56 below 250 ppi. See images.csv for all effective resolutions. Inspect physical proofs for small type, thin rules, shadows, color and portrait detail before release.
+Source resolution remains a press risk. The two approved cover paintings are about 157 and 158 ppi at placement. Exporting a 300 dpi JPG or plate cannot restore missing detail. The sub-250 ppi placements beyond the covers are Player 3–4, 22, 60–61, 92, 152, 156–157, 169, 189, 219–221 and Guide 5, 9, 11, 25, 32, 36, 44, 56, 58, 105, 111, 139, 141, 170, 242, 281, 287 and 303. See images.csv for all effective resolutions. Inspect physical proofs for small type, thin rules, shadows, color and portrait detail before release.
+
+## Second proof · December 31
+
+Compared the revised set to the first publication proof as well as the playtest. The local gallery defaults to the first proof. Switch the comparison to Playtest to see the original submission. The [copy review](editorial.md) records the writing changes.
+
+| Revised pages | First proof problem | Second proof |
+|---|---|---|
+| Both 2 | Pending ISBN line was empty. | Paperback numbers now print under the sheet grant. Checked the final KDP and CMYK images as well as reader text. |
+| Player 11–20 | Trait cards doubled their first line. | The larger portraits share a row with the ancestry story. Each trait opener appears once. |
+| Player 28, 31, 34, 37, 41, 45, 48, 51, 54, 57 | Small portraits and tightly packed prices and choices left about 210 pt below most classes. | Raised portrait height from 308 to 390 pt. Enlarged prose, prices and choices. |
+| Player 38–44 | Level choices crossed pages. The final Intellect card stood alone. | One milestone per page for both classes. Placed the new field bag, wooden cup, dividers and armillary sphere on 39, 40, 42 and 44. |
+| Player 60–93 | Short discipline columns and a small directory left large gaps. | Larger study guide, training yard on 61 and a library on 92. Kept each path together and enlarged the second page where it fit. All 13 disciplines occupy facing pages. |
+| Player 169 and 182–219 | One final action group and two singleton profiles each left over 340 pt. | Added the potion case on 169, Clockwork Scout on 189 and Zombie Shambler on 219. Retained the Adder below the roster. Set the other 70 forms in 35 pairs with larger type where the pair fits. |
+| Player 222–239 | Reference table left a 458 pt gap on 234. Hero record boxes looked empty on a density scan. | Split the table on 234, moved survival beside the turn sequence and put the glossary on 235. Preserve writable fields on all six characters and four sheets. |
+| Guide 5, 9, 11, 25, 32 and 36–37 | Chapter endings left 288–442 pt. | Added the lantern signal, camp, forked road, dark cave, woodland refuge and tethered wolf. The refuge was an unused original. Enlarged the movement and tether diagrams. |
+| Guide 38–230 | Long repeated instructions left less room for the pictures. | Move general loot guidance to 38. Give each of 192 creatures more portrait room. Checked the full card, family headings and summon links. |
+| Guide 242, 281, 287 and 303 | Short final groups above wide gaps. | A protective bear follows Warning Bellow. Quarry chains recall the Zombie Brute. A healer tends a scar. The final view looks toward a distant citadel. |
+| Guide 288–293 | Six short, tight tables underused the columns. | Increased row padding and type, kept the headers with the rows and retained the page links. |
+
+The scan flagged pages where both column bottoms had more than 120 pt clear. Player flags fell from 86 to 45 and Guide flags from 46 to 33. The scan counts light rules and pale form fields as gaps. Remaining examples include map notes, play records, short spell lists and intact pairs of summoned forms. Leave space there for writing or quick lookup. Judge those pages in the spreads.
+
+The final scan identified 305 single-use raster images and 15 repeating images, comprising three brand marks and twelve small discipline icons. Every illustration appears once. The visual comparison includes the two different boars. Matching source names are unnecessary for the pixel check.

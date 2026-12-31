@@ -1,6 +1,6 @@
 # The Price Deferred
 
-*A supernatural compact lends your purpose a voice and a weapon.*
+*“Read the bargain again. You can’t have me yet.”*
 
 ## Rules
 

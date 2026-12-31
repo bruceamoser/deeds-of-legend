@@ -1,6 +1,6 @@
 # Steady Aim
 
-*You follow the quarry with patient eyes and a ready shot.*
+*You settle your weight and wait for a clear shot.*
 
 ## Rules
 

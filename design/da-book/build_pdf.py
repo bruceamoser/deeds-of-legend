@@ -140,6 +140,9 @@ for src in M['chapters']:
  for supplement in M.get('shared_sections',{}).get(src,[]):
   sp=D/supplement
   body.append('#heading(level:2,outlined:true)['+inline_text(name(sp))+']\n#metadata('+q(key(sp))+')<'+key(sp)+'>\n'+reading(clean_editorial(sp.read_text()),sp))
+ scene={'01':('signal',294),'02':('embers',231),'03':('roads',310),'06':('sight',330),
+        '08':('forest-sanctuary',270),'09':('command',326)}.get(n)
+ if scene:body.append(art(scene[0]+'.png',h=scene[1],fit='cover'))
  if n=='03a':
   body.append('#block(breakable:false)[#heading(level:2)[The crossing at a glance]\n'+art('crossing-routes.svg',h=290,caption='Connected locations. The service route lets the rescuers avoid the painted threshold.')+']\n')
   body.append('#pagebreak(weak:true)\n#heading(level:2)[The false toll: battle map]\n'+art('toll-yard.svg',h=440,caption='Starting positions are suggestions. Roll initiative normally if a fight begins.'))
@@ -147,7 +150,7 @@ for src in M['chapters']:
   body.append('#pagebreak(weak:true)\n#heading(level:2)[The signal room: battle map]\n'+art('signal-room.svg',h=420,caption='The sentries guard the room. The stores alcove and rescue route remain outside that boundary.'))
   body.append('#map-notes[Sentries, stores and the rescue route]\n')
  if n=='09':
-  body.append('#block(breakable:false)[#heading(level:2)[Read the movement before moving the figures]\n'+art('stability-sequence.svg',h=235)+art('summon-tether.svg',h=245)+']\n')
+  body.append('#block(breakable:false)[#heading(level:2)[Read the movement before moving the figures]\n'+art('stability-sequence.svg',h=294)+art('summon-tether.svg',h=301)+']\n')
  if n=='10':
   families=[]
   for family in M['families']:
@@ -201,6 +204,7 @@ for src in M['appendices']:
    s2=re.sub(r'(?:\*\*Limits:\*\* )?Only creatures whose entries list this ability possess it\. Printed\s+(?:entry values and restrictions apply; no ability grants unlisted actions\.|limits apply\.)','',s2)
    cards.append('#reference-card('+q(name(p2))+','+q(key(p2))+')['+render(s2,p2)+']')
   body.append('#reading-columns(('+','.join('['+c+']' for c in cards)+',))\n')
+  body.append(art('bellow.png',h=226,fit='cover'))
  if letter=='C':
   rows=[]
   for src2 in sorted(M['summons'],key=lambda s:(assemble.field(assemble.read(s),'Eligibility'),assemble.title(s))):
@@ -218,6 +222,7 @@ for src in M['appendices']:
    if not match:raise ValueError('Summon missing attack table: '+src2)
    acts=match[1];details=rest.replace(acts,'',1)
    body.append('#creature('+q(name(p2).replace(' (CV',' — Summoned (CV'))+','+q(key(p2))+',['+render(pre,p2)+'],['+render(acts,p2,wide=True,tablefont=8.8)+'],('+','.join('['+c+']' for c in chunks(details,p2))+',))\n')
+  body.append(art('chains.png',h=336,fit='cover'))
  if letter=='D':
   body.append('#pagebreak(weak:true)\n#set page(fill:paper)\n')
   p2=D/M['conditions'];s2=p2.read_text();s2=s2[s2.index('| Condition |'):].split('\n\n',1)[0]
@@ -228,6 +233,7 @@ for src in M['appendices']:
    if not section.strip():continue
    if i>1:body.append('#pagebreak(weak:true)\n')
    body.append(render(section,p2,wide=True,tablefont=9.3))
+  body.append(art('mending.png',h=318,fit='cover'))
 # Source-based indexes with live page links.
 body.append('#chapter("REFERENCE","Creature Indexes","creature-indexes")\n#set text(size:9.2pt)\n')
 records=[]
@@ -238,7 +244,7 @@ for label,sorter in [('Name',lambda r:r['name']),('CV',lambda r:(r['cv'],r['name
  body.append(('' if label=='Name' else '#pagebreak(weak:true)\n')+'#heading(level:2)[By '+label+']\n')
  rows=[[cref(r['p']),str(r['cv']),'#pageref('+q(key(r['p']))+')'] for r in sorted(records,key=sorter)]
  # Divide into short tables; ordinary reading flow packs and balances columns.
- tables=[table(['Creature','CV','Page'],rows[i:i+32],widths='(1fr,25pt,27pt)',font=10) for i in range(0,len(rows),32)]
+ tables=[table(['Creature','CV','Page'],rows[i:i+32],widths='(1fr,25pt,27pt)',font=10.6).replace('#rule-table(','#rule-table(pad:5.2pt,') for i in range(0,len(rows),32)]
  body.append('#reading-columns(('+','.join('['+t+']' for t in tables)+',))\n')
 body.append('#set text(size:10.2pt)\n')
 for field,title in [('family','Family'),('habitat','Habitat'),('role','Role')]:
@@ -249,6 +255,7 @@ for field,title in [('family','Family'),('habitat','Habitat'),('role','Role')]:
  for g,rs in sorted(groups.items()):
   blocks.append('#heading(level:3,outlined:false)['+inline_text(g.capitalize())+']\n'+''.join(cref(r['p'])+' #h(1fr)#pageref('+q(key(r['p']))+')#linebreak()\n' for r in sorted(rs,key=lambda r:r['name'])))
  body.append('#reading-columns(('+','.join('['+b+']' for b in blocks)+',))\n')
+body.append(art('citadel.png',h=268,fit='cover'))
 (GEN/'body.typ').write_text('\n'.join(body))
 (GEN/'pdf-manifest.json').write_text(json.dumps({'sources':{s:hashlib.sha256((D/s).read_bytes()).hexdigest() for s in sources},'assets':[str(p.relative_to(ROOT)) for p in assets],'asset_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in assets},'build_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [BOOK/'book.typ',*sorted((D/'publication').glob('*')),BOOK/'template.typ',BOOK/'build_pdf.py',BOOK/'creature_layout.py',BOOK/'source-manifest.json',ART_MANIFEST,D/'publication.typ',ROOT/'release/version.json']} ,'links':links,'player_book_references':sorted(plain_links),'creatures':len(creatures),'monster_abilities':len(M['monster_abilities']),'summons':len(M['summons']),'wound_results':len(wound_rows)},indent=2)+'\n')
 args=argparse.ArgumentParser();args.add_argument('--compile',action='store_true');opts=args.parse_args()

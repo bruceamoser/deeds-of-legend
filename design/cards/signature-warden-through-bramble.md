@@ -1,6 +1,6 @@
 # Through Bramble
 
-*Your paired weapons move like branches in a sudden wind.*
+*Twin blades cross before you as you step clear.*
 
 ## Rules
 

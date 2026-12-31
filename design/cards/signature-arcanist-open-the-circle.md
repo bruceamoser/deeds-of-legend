@@ -1,6 +1,6 @@
 # Open the Circle
 
-*Patterns in magic reveal their purpose to your patient scrutiny.*
+*You draw your companions into the shelter of the circle.*
 
 ## Rules
 
