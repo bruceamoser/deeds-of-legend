@@ -34,3 +34,6 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [x] Compare all 303 reader pages and both printer interiors with the preceding proofs. Only pages 12–16 changed. Keep both wraps. Check the unmarked Letter and tabloid maps at one inch per square.
 - [x] Replace the itch.io Guide PDF and opening gallery images. Confirm four previews, the table tools, $20 and Draft after reload.
 - [x] Deploy the [sample](https://omniscientforge.com/downloads/deeds/bell-at-the-crossing.pdf) and Resources preview in publisher commit 206e0ae. Verify both downloads by SHA-256, compare the five live pages with the reader at 144 dpi and check all nine link destinations. Check the Resources page at 390 and 1280 pixels.
+
+- [x] Review each clue, table cell and scene in [the adventure copy pass](contrasts.md). Verify pages 12–16 in the full reader, internal links and both notes areas. Keep the copy proof separate from the approved uploads.
+- [ ] Read the remaining contrast candidates in context before the next publication pass. Preserve real rule distinctions. The search cannot assess every sentence.

@@ -154,3 +154,18 @@ terrain). Information, sensory access and ordinary physical changes can be usefu
 without an invented numerical bonus. Check follow-up attacks, stored-spell
 attributes, consumption and project completion separately from casting. Record
 new design choices visibly and obtain Bruce’s ruling when needed.
+
+## Checking table prose
+
+Read every table cell, caption and sidebar as a line someone might say at the table.
+Run `python3 scripts/review_contrasts.py` to locate possible corrective contrasts
+and abstract labels in both manuscripts. Pass other Markdown files or directories
+to check shared rules and catalog text. Read surrounding passages even when
+the search finds nothing. [Examples and decisions](../review/publication/contrasts.md).
+
+For each suspected correction, say who believes the rejected claim and how the
+reader might act on it. For each abstract label, ask who did what. Separate the
+DA’s knowledge from what the heroes can see or hear. Cut a second explanation
+when the action already makes the point. Keep the words that settle a choice of
+attribute, a cost, an exception or another real ambiguity. Preserve deliberate
+character speech.
