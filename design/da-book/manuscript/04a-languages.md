@@ -1,8 +1,8 @@
 # Languages in Your World
 
-Give languages places to live. A river port may speak three, while a remote valley
-uses a local language and a handful of trade phrases. An old bridge may carry a
-warning in a language nobody nearby reads. Who on the far bank can read it?
+At a river port the heroes might hear three languages before they step ashore. In
+a remote valley they may get by with a handful of trade phrases. An old bridge
+bears a warning nobody nearby can read. Who on the far bank can help?
 
 Use the shared language list as a ready starting point. You do not need to invent
 a family tree of every language before the first session. Decide what the party
@@ -23,37 +23,34 @@ it before creation and preserve meaningful choices from language-granting traits
 Do not invalidate a selected language merely because the first prepared adventure
 uses another one. Give its speakers, documents or contacts a place in the campaign.
 
-Language follows upbringing and experience. A dwarf raised in an elven community
-can speak Elven; a human scholar can know Dwarven. A culture entry is a way of life,
-not a single nation with one compulsory language. Deep Halls might use Dwarven,
-a regional language or several languages in different settlements.
+A dwarf raised among elves might speak Elven. A human scholar might read Dwarven.
+Even two Deep Halls settlements could speak different languages. Decide what
+people speak in each place and where the heroes might have learned it.
 
 ## Add or replace a language
 
-Write a short entry with the following information. Keep this record beside your
-campaign notes and share the player-relevant choices before they become purchases.
+Keep these notes with the rest of your campaign material. Tell players about their
+language choices before they make their heroes.
 
 | Record | Decide |
 |---|---|
-| Name and scope | One language, not every language of a species or continent. |
+| Name and scope | Name one language and decide where people speak it. |
 | Speakers and places | Who uses it, where they learned it, and whom they trade with. |
 | Availability | Ordinary or uncommon in this campaign; which existing grants can choose it. |
 | Form and script | Spoken, signed or another explicit form; whether it has writing and what is needed to use it. |
 | Related varieties | Which dialects are mutually understood, and which are separate languages. |
 | Adventure use | One conversation, document, contact or discovery that rewards knowing it. |
 
-Do not give a language an inherent Boon to persuasion or a damage bonus. Its value
-is access to people and meaning. If you want a magical language that compels a
-listener or opens a sealed gate, put that supernatural effect in an ability, item
-or specific adventure feature with its own rules.
+Knowing a language lets you talk to its speakers and read their messages. It gives
+no Boon to persuasion or bonus to damage. If speaking certain words compels a
+listener or opens a sealed gate, give that power its own rules in an ability, item
+or adventure.
 
 > **Example: Reed Speech.** The fishing communities of the southern marsh use an
 > ordinary spoken language written on split reed strips. Neighboring village
-> dialects are mutually understood. A lost island dialect is not automatically a
-> separate choice: decide whether it is still understandable before preparing a
-> translation obstacle. A ferryman's account in Reed Speech reveals which boat
-> crossed after sunset. Nothing about the language requires its speakers to share
-> ancestry or allegiance.
+> dialects are mutually understood. Can the villagers still read the dialect
+> of a lost island? Decide before the heroes need a translation. A ferryman’s
+> account in Reed Speech tells them which boat crossed after sunset.
 
 ## Use barriers to create choices
 
@@ -64,39 +61,37 @@ A necessary clue should have another way forward if nobody chose its language.
 The specialist can obtain a clearer, faster or richer answer without making the
 rest of the adventure depend on one choice made at creation.
 
-Do not call for a roll just to understand ordinary speech in a known language.
-If the uncertainty concerns a damaged inscription, a lie or a coded message, name
-that problem and its consequences. A Knowledge roll does not confer an unknown
-language. Where a task supports progress, use the existing procedure and the
-applicable card rather than inventing a separate translation die.
+Skip the roll for ordinary speech in a language the heroes know. If the
+inscription is damaged, the speaker might be lying or the message is in code,
+explain what’s uncertain and what the heroes risk. A Knowledge roll can’t teach an
+unfamiliar language. For a translation that takes several attempts, use the usual
+progress rules and the relevant card.
 
 Decide what the interpreter can translate and what they want in return. If they
 translate ordinary speech honestly, skip the extra rolls. If deception or misunderstanding matters, show evidence
 and use the normal player-roll rules. Never replace a card's explicit shared-language
 requirement with an unannounced exception.
 
-Treat dialects as mutually understandable unless a meaningful setting distinction
-was established. A strange accent is usually flavor. Signed languages are complete
-languages, not a bundle of secret combat signals: they require visible gestures
-and follow the same rules for understanding. Ordinary gestures remain available
-to everyone for simple meanings.
+Speakers of different dialects can understand each other unless you’ve established
+otherwise. People using a signed language need to see each other’s gestures. Apply
+the same rules for understanding as for speech. Anyone can still point out danger
+or wave a companion over.
 
 ## Read the bestiary's communication line
 
-The communication line states what that creature can do. “Understands” does not
-mean “speaks.” “None” does not mean it fails to react to posture, food or danger;
-it means the card grants no linguistic communication. A creature's ability to
-communicate also does not guarantee its willingness to negotiate.
+“Understands” lets a creature follow what it hears. Check whether it can speak
+before you give it a spoken reply. A creature with “None” can still react to
+posture, food and danger. Even a fluent speaker may refuse to negotiate.
 
 | Existing entry | Prepare it for your world |
 |---|---|
 | Common and its community's language | Name one local language before play. Goblin, Orc or Kobold may fit, but community matters more than ancestry. |
-| Court, regional or scholarly language | Select one actual language from your campaign; these are not grants of every language in that category. |
-| Sacred languages or language of its oath | Name the languages tied to that being's tradition. Celestial is one possible choice, not a compulsory one. |
+| Court, regional or scholarly language | Pick the language of one court, region or group of scholars. |
+| Sacred languages or language of its oath | Name the languages of that tradition. A particular order might use Celestial. |
 | Old woodland speech | Use Elven or Fey, or name a distinct local language and decide its availability. |
-| Languages known in life | Choose the dead person's languages. Being undead grants no universal language of the dead. |
+| Languages known in life | Use the languages the dead person knew in life. |
 | Maker's language | Name the maker's language and retain any “understands” or “repeats” limitation. |
-| Images, calls, gestures or light | Convey only the meanings the card allows; do not silently add speech, mind-reading or perfect translation. |
+| Images, calls, gestures or light | Check the card for what the creature can convey by each means. |
 
 Record concrete choices beside the creature entry in your adventure notes. When
 several creatures share a community, reuse that choice consistently. Summoned forms

@@ -70,9 +70,9 @@ than an unrelated extra creature added merely to reach 40.
 
 ## Give each creature a job
 
-Start with a few creatures whose actions you can run confidently. Three to five
-enemies are a manageable starting roster against four heroes. Their roles should help
-you choose actions, not grant unprinted bonuses.
+For four heroes, start with three to five enemies whose actions you know well.
+Decide what each will try to do. Use only the bonuses on its card or those it
+earns in play.
 
 | Role in this encounter | What to look for on its card | A decision it creates |
 |---|---|---|
@@ -88,11 +88,9 @@ apply Dazed or Paralyzed can create a scene in which players spend much of their
 time unable to participate. Check how the heroes could interrupt or escape that
 combination, and make those opportunities visible before they commit.
 
-A creature with several attacks chooses among them using its normal action budget.
-A claw and a bite do not grant two Main Actions. A solo has one turn and one
-Reaction; there are no automatic legendary turns. Objectives and terrain can make
-a solo memorable, but they do not secretly supply extra actions. Any additional
-creatures contribute their own CV.
+If a claw and a bite each cost a Main Action, choose one. Even a creature fighting
+alone takes one turn and has one Reaction per round. If help arrives, include each
+newcomer’s CV.
 
 ## Terrain changes the matchup
 
@@ -124,28 +122,13 @@ against your party before using it.
 | The bridge has an owner | 1 [Bridge Troll](../../bestiary/creatures/bridge-troll.md), 1 Road Bandit, 1 Bandit Bow | 43 |
 | The watch will not stand down | 2 [Shield Soldiers](../../bestiary/creatures/shield-soldier.md), 1 [Grave Cultist](../../bestiary/creatures/grave-cultist.md) | 43 |
 
-**The false toll.** A cart blocks the road, but its axle is sound. The robbers want
-supplies without a dangerous fight. Put the bow where heroes can reach or outflank
-it. Inspecting the supposed breakdown exposes the lie; negotiation, an alternate
-route or a forceful advance can settle the scene. The full crossing adventure
-provides a worked version.
+**The false toll.** In The Bell at the Crossing the bandits claim there’s a quarantine. For a roadside version, have them claim their cart broke down. Anyone who checks the axle can see it’s sound. The robbers want supplies and would rather avoid a fight. Leave a way to reach or outflank the archer.
 
-**The opened barrow.** The guardians repeat an old boundary command. A stolen burial
-token explains why the entrance has become dangerous; returning it can settle this
-particular disturbance if you establish that relationship in the adventure. That
-is local story context, not a universal skeleton weakness. Leave room around the
-entry so the encounter does not become a one-square queue.
+**The opened barrow.** Someone stole a burial token. Now the guardians bar the entrance and repeat the same order to anyone who approaches. Decide whether returning the token will satisfy these particular guardians. Leave space at the entrance for several heroes to act side by side.
 
-**Tracks around the camp.** The camp obstructs the pack's route to its den. Tracks
-and anxious circling reveal the problem. The wolves use their printed pack ability
-against isolated prey. Moving camp or clearing a passage may prevent the fight.
-Do not grant every animal in the bestiary the same pack ability.
+**Tracks around the camp.** The heroes have pitched camp across the path to a wolf den. Paw prints lead up to the tents. The wolves circle, looking for a way through. Moving camp or clearing the path may prevent a fight. If the wolves catch someone alone, use the pack ability on their card.
 
-**The bridge has an owner.** The troll and robbers share an uneasy toll arrangement.
-Food, tribute or turning them against one another may open the way. Show the drop
-and the troll's push capability through signs or observation before the party
-commits. Fire counterplay can change the fight substantially; the 43-CV total does
-not price a lethal fall or inaccessible firing position.
+**The bridge has an owner.** The troll and the robbers share the tolls uneasily. Offer food, pay up or turn them against each other. Show the players the drop and give them a chance to see how far the troll can shove someone. Fire damage stops the troll from healing the next time its turn ends. The 43 CV covers the enemies alone. Judge the risk of a lethal fall or a bowman out of reach separately.
 
 **The watch will not stand down.** Soldiers believe the cultist has lawful orders.
 A forged seal, an inconsistent instruction or a credible witness can break that
@@ -165,12 +148,12 @@ Check who brought a bow and who has a clear shot.
 Place cover, objectives or approaches that make the encounter playable, or present
 the creature as a danger to avoid until prepared.
 
-Summons consume their controller's commands. At the end of its controller's turn,
-an uncommanded summon disappears. Before then, it does nothing;
-it does not provide a free guard, scout or opportunity attack. Its six-square
-tether, inability to receive healing and disappearance when its controller falls
-limit what it can do. Count only the actions its controller can command. The
-presence of a summoner alone is no reason to raise the budget.
+Check how many actions the summoner can spend giving commands. A summon left
+without orders can’t scout, stand guard or make opportunity attacks. It does
+nothing and disappears at the end of its controller’s turn. It can’t receive
+healing and vanishes if it strays beyond six squares or its controller dies or
+loses consciousness. Keep the usual budget unless the party’s abilities warrant a
+change.
 
 ## Observe, then adjust the estimate
 

@@ -1,8 +1,7 @@
 # Backgrounds
 
-Your background is a chapter of your life before adventuring. You might have watched
-a gate, tended the wounded, traveled with performers or learned to survive by a quick
-hand and a quicker smile. Choose something that gives you a memory, a connection and
-a reason to leave familiar ground.
+Before you set out, did you watch a gate, tend the wounded, travel with performers
+or get by on a quick hand and a quicker smile? Who still remembers you there? What
+made you leave?
 
 Choose one background, then begin studying one of its two disciplines. Choose a different discipline for each of culture, background and class. Record the background’s coin contribution, then learn techniques or spells with your starting DP.

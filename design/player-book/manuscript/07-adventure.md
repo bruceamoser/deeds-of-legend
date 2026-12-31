@@ -20,10 +20,9 @@ Attacking or openly revealing yourself ends it. The DA judges whether movement
 maintains actual concealment. Invisible is different: you cannot be seen, but your
 location is not necessarily unknown.
 
-Before an unscripted roll, establish what progress means and what the consequences
-are. A Weak search might narrow the location without exposing the answer; a Weak
-concealment attempt might reach cover while leaving evidence of where you went.
-These examples are possibilities, not automatic effects that override the scene.
+Before rolling, agree on what you can learn and what you risk. On a Weak search
+you might narrow down where to look. On a Weak attempt to hide you might reach
+cover but leave tracks. The DA decides what fits the scene.
 
 ## Consequences that matter
 
@@ -32,10 +31,10 @@ a worse position or a closing opportunity. A **complication** adds a problem whi
 preserving any progress already earned. A **benefit** gives a useful advantage.
 The DA explains the stakes before asking for the roll.
 
-If you can keep trying without cost or danger and nothing else changes,
-consider agreeing on how long it takes and finishing the job without a roll. If failure
-would seal an escape route or alert a guard, say so before rolling. Weak always means
-its stated progress, not an unannounced success or an automatic failure.
+If you can keep trying without risk or cost and nothing else changes, agree with
+the DA on how long the job takes. You may be able to skip the roll. If you risk
+sealing off an escape route or alerting a guard, settle that before rolling. On
+Weak, take the progress you agreed on and check how much work remains.
 
 ## Work as a group
 
@@ -65,15 +64,15 @@ The DA calls for a roll when weather, pursuit, a dangerous route or another spec
 circumstance creates a consequence. Decide what your
 company carries, shares, buys or obtains with its abilities.
 
-Foraging expertise comes from an appropriate environment card. It is not a universal
-permission to identify every edible mushroom. Other heroes can still inspect the
-land, collect something they already recognize, or help in a way the scene permits.
-Specialist cards provide their own outcomes and limitations.
+Check the environment card to see what your foraging expertise covers. Even an
+experienced forager might have to leave an unfamiliar mushroom alone. Anyone can
+search the area, gather food they recognize or help another hero when
+circumstances allow.
 
 Climbing and swimming normally cost **2 movement per square**, like difficult terrain.
-This does not make a sheer unsupported wall climbable or an impassable current safe.
-A specialist ability can improve the activity. Roll only when the execution is
-uncertain and the consequence matters.
+First check for handholds or ask whether the current is too strong to cross. A
+specialist ability can help. Roll only if the outcome is uncertain and something
+is at stake.
 
 ## Jumping and falling
 
@@ -106,19 +105,19 @@ Learn spells from the pages of your spellbooks. To cast one, spend its printed
 SP cost and follow its action and outcome. An attack spell deals its Weak damage
 on a Weak roll.
 
-You choose a card before rolling. A line, rectangle or placed area must use its
-printed dimensions and range. Connected placed squares share edges. Decide targets
-and any damage-type choice before rolling. An illustration or evocative description
-does not silently make the area larger or add a condition.
+Before you roll, choose your card, targets and any damage type the spell lets you
+pick. Use the printed range and dimensions for a line, rectangle or other area.
+Placed squares must connect along their edges. Use the spell’s rules to see which
+conditions it inflicts.
 
 To unravel a spell, use a spell or ability that supplies cancellation progress.
 The usual target is 2 + the affected spell's printed SP cost. Casting beside
 an enemy can provoke an opportunity attack. Resolve it before paying SP and
 continuing the spell.
 
-Beast forms keep your own HP, attributes and scars. They are not replaceable HP
-pools. Use the form's printed actions and equipment restrictions. A form does not
-import an entire monster entry or grant spellcasting if its rules forbid it.
+In beast form you keep your own HP, attributes and scars. Use the actions listed
+for the form and follow its limits on equipment and spellcasting. Changing shape
+won’t give you a fresh supply of HP.
 
 For casting actions, Rituals, sustained magic and spellbook learning, use [Magic and spellbooks](../../rules/magic.md).
 
@@ -157,9 +156,9 @@ item's properties as described on its page.
 
 ## Rest and development
 
-The DA determines whether a place is safe enough to spend saved DP. Level awards
-are milestones, not payment for each defeated creature. Record your learned abilities, recipes, remaining DP and scars.
+Ask the DA whether you’re somewhere safe enough to spend saved DP. The DA awards
+levels when the company reaches a milestone. You can reach one without defeating a
+single creature. Record your learned abilities, recipes, remaining DP and scars.
 
 First Aid uses supplies and time. A Brief Rest restores 6 HP and 3 SP once per day. A Night’s Rest restores full HP and SP.
-An inn, a friendly workshop, a healer's garden or a camp among allies can become part
-of the story. Gather supplies before you leave, and note what the company still needs to replace.
+Before you leave, check what supplies the company needs to replace.

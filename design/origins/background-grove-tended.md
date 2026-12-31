@@ -2,7 +2,7 @@
 
 *You learned the names of growing things before you learned the names of distant rulers.*
 
-*What place do you consider a patient rather than a possession?*
+*Which part of the grove did you nurse back to health?*
 
 ## Rules
 

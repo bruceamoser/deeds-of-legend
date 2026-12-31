@@ -44,8 +44,8 @@ you fire that weapon across the room.
 
 Track occupied hands. Healing requires a free hand. A bow, two-handed weapon, or
 weapon-and-shield combination leaves none. Drawing for an attack is part of that
-attack, dropping is free, and proper stowing or picking up costs a Maneuver. There
-is no automatic free grip-change exception.
+attack. Dropping an item is free. Stowing or picking one up costs a Maneuver.
+Changing your grip doesn’t let you skip that cost.
 
 ## Inventory dice
 
@@ -56,7 +56,7 @@ where it is. Even the last use works.
 **d20 → d12 → d10 → d8 → d6 → d4 → out**
 
 For each day on the road, check one food supply and one water supply per person who used them. A full Food Bundle starts at d8 and a full Water Flask at d6. Check ammunition after firing and lighting after each hour of use. A d4 healing bottle has a one-in-four
-chance of becoming empty after each use. It is not a promise of four doses.
+chance of running dry after each use, even the first.
 
 > **Example — the last swallow.** You drink a lesser healing bottle and restore its
 > 6 HP, reduced by Life resistance if applicable. Then roll its d4 inventory die.
@@ -71,9 +71,9 @@ container.
 
 ## Special equipment and understanding
 
-A special item adds only the effects it prints: damage, resistance, an ability or
-another explicit benefit. Apply normal nonstacking rules to matching numerical
-bonuses. Different damage-type resistances can coexist; use the highest of each.
+Use the special item’s listed effects. Matching numerical bonuses don’t stack
+unless a rule says so. If you resist several types of damage, apply the highest
+resistance you have for each type.
 
 The item states whether understanding is required. Identification abilities reveal
 different kinds of information. To make an item yourself, learn its recipe and gather the listed tools and

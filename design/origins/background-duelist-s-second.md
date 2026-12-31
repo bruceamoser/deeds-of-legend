@@ -1,6 +1,7 @@
 # Duelist’s Second
 
-*You checked straps, carried spare blades and stood ready when a formal duel became a messy fight. You learned both the invitation to a clean exchange and the value of armor when it fails.*
+*You checked the straps on a friend’s armor, carried a spare blade and stood ready
+to step in if the duel got out of hand.*
 
 *Which duel should never have happened?*
 

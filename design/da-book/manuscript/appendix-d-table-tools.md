@@ -1,8 +1,6 @@
 # Table Tools
 
-Copy these sheets or keep equivalent notes. Use only the fields that help you run
-the current session. A short record you can find is more useful than a complete
-history nobody has time to read.
+Copy these sheets or keep your own notes. Fill in the parts you’ll need for the next session.
 
 ## Session preparation
 
@@ -100,9 +98,10 @@ number may mean severity, duration or both. Temporary numbered effects resolve
 at turn end, then decay by 1. An asterisk prevents automatic decay. Maintained
 Grappled and binary conditions use their own removal rules.
 
-Use a plausible Main Action to reduce Bleeding, Burning or Freezing by 1 on yourself
-or an adjacent creature. This is not a universal condition-removal action. Matching
-resistance can reduce Burning and Freezing damage to 0. Bleeding bypasses resistance.
+You can spend a Main Action to reduce one of three conditions by 1. Choose
+Bleeding, Burning or Freezing on yourself or an adjacent creature and describe how
+you help. Your method has to make sense. Matching resistance can reduce Burning
+and Freezing damage to 0. Bleeding bypasses resistance.
 
 Dazed and Grappled restrict category selection at turn start without undoing spent
 actions. Use the greater restriction when they coexist. Paralyzed, Asleep and

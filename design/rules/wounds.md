@@ -1,8 +1,8 @@
 # Scars and Survival
 
-Every survived incident that brought a hero to 0 HP leaves a descriptive scar.
-Choose it with the player after danger passes. Use these prompts to describe
-what the hero remembers or carries with them. A scar never adds a mechanical penalty or benefit.
+When a hero survives an incident in which they fell to 0 HP, the player and DA
+choose a scar together once the danger passes. Use these prompts to describe what
+stays with the hero. A scar never adds a mechanical penalty or benefit.
 
 | What happened | A possible lasting reminder |
 |---|---|

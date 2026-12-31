@@ -1,6 +1,7 @@
 # Gathered Peoples
 
-*Many peoples share your streets. A quiet thought across a crowded room and a practiced hand with a bandage both say that someone is looking out for you.*
+*When you fell in the crowded street, a neighbor knelt to bind your knee. You
+heard her voice in your head, asking where it hurt.*
 
 *Which old custom did your new neighbors adopt?*
 

@@ -1,6 +1,7 @@
 # Forest Communities
 
-*You learned the woodland paths by gathering beside your elders and learned its stories by giving each remembered speaker a different voice.*
+*You gathered roots and berries with your elders. By the time you knew every path
+through the woods, you could tell their stories in their own voices.*
 
 *Which tree marks the way home?*
 

@@ -1,6 +1,6 @@
 # Oath Witness
 
-*You stood beside people as they swore their promises, carrying a bright oath-blade as a reminder that some words demand more than witnesses.*
+*You held the bright oath-blade while each person swore in turn.*
 
 *Which broken promise still follows you?*
 

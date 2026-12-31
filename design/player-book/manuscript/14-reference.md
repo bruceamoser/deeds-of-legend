@@ -56,8 +56,7 @@ Write down unfinished business, promises and discoveries the company might retur
 **Ability.** A learned technique, spell or other capability with its own
 procedure. “Card” refers to that rules entry, whether printed on a card or in this book.
 
-**Action.** Something a character chooses to do. An action can call for a roll;
-a roll itself is not an extra action. A Main Action is a specific part of the turn budget.
+**Action.** What your character does. Any roll it calls for is part of that action. You have one Main Action each turn.
 
 **Attribute.** One of Brawn, Fortitude, Agility, Guile, Knowledge or Reason. Add only
 the attribute called for by the action or DA.
@@ -95,18 +94,16 @@ Further damage at 0 causes an immediate death roll; surviving the incident leave
 **Effect.** A change produced by a rule. It might be immediate damage, movement,
 a condition or a continuing benefit. Its duration does not repeat instant damage.
 
-**Evasion / Threat.** A creature's printed dice adjustments to player attacks /
-player defenses. They are Boons or Banes, not added numerical totals.
+**Evasion / Threat.** Apply the creature’s Evasion to your attack and its Threat to your defense. Both change the dice you roll through Boons or Banes. Neither changes the total after you roll.
 
 **Free attack.** An attack granted by a specific rule without spending an action.
 It cannot trigger another free attack.
 
 **Grit.** A lifetime reserve gained once at levels 1/3/7. Spend one to return to half maximum HP, rounded up; it never refreshes.
 
-**Hidden.** A universal concealed state, maintained by actual circumstances. Attacking
-or openly revealing yourself ends it.
+**Hidden.** You’re hidden from everyone while you stay concealed. Attacking or openly revealing yourself ends it.
 
-**HP.** Current capacity to keep going. Record current and maximum separately.
+**HP.** Track how much damage you can take before falling to 0. Record your current and maximum HP separately.
 
 **Inventory die.** The die you roll after using a supply. On a 1, step down.
 

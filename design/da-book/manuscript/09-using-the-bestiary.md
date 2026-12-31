@@ -25,14 +25,13 @@ collects healing, senses, signs, motives and encounter guidance.
 | Armor DR | Physical resistance, always shown even at 0. An asterisk points to additional resistance types below. |
 | Evasion | Boons or Banes applied to player attacks against it. |
 | Threat | Boons or Banes applied to player defenses against its attacks, unless an attack states an exception. |
-| Stability | Forced movement consumed by its resistance to displacement; highest grant, maximum 3. |
+| Stability | Subtract this many squares from forced movement. Use the highest value, up to 3. |
 | Weaknesses | Numerical damage weaknesses or explicit special vulnerabilities. Read the details. |
 | Resistances | Damage types and reductions. The Physical entry repeats Armor DR; never add them together. |
 | Damage Immunities | Remove the named damage types from the event. |
 | Condition Immunities | Prevent the named conditions from applying. Use the immunities printed on the card. |
 
-**0** under Evasion or Threat means no modifier from that field. “1 Bane” means
-one Bane through the ordinary dice procedure, not minus one to a total.
+**0** under Evasion or Threat leaves the roll unchanged. For “1 Bane,” apply a Bane when you roll the dice. Don’t subtract 1 from the total.
 
 ## Choose the moment to react
 
@@ -46,7 +45,7 @@ required capability cannot retaliate.
 Several named movement Maneuvers trade distance for avoiding one chosen enemy’s
 opportunity attack. Other enemies still threaten the route. Converting the Maneuver
 into a full movement allowance remains useful when distance alone matters.
-Abilities belong only to the creatures that print them; a family name grants none.
+Check the individual creature’s card to see which abilities it has.
 A summoned profile has its own permitted Maneuvers and no independent Reactions.
 
 ## A Goblin Scrapper at the table
@@ -72,10 +71,10 @@ that enemy. Other enemies still threaten the route. Spending it means the goblin
 has no Reaction left for an opportunity attack until its normal refresh.
 
 On its turn, the goblin can use its Main Action for an attack and its Maneuver for
-Roll Away, moving up to two squares in a straight line without provoking. Roll
-Away still obeys terrain and occupied-square restrictions. Choosing it means the
-goblin did not spend that same Maneuver on Defend. Its purpose is to protect a
-salvage claim; a useful tool or a recognized claim may matter more to it than a fight.
+Roll Away, moving up to two squares in a straight line without provoking. It still
+has to obey terrain and occupied-square restrictions. If it rolls away, it can’t
+use that Maneuver to Defend. The goblin wants to keep its salvage. It might let
+the heroes pass in exchange for a useful tool.
 
 ## Read complete outcomes
 
@@ -87,24 +86,21 @@ columns or apply a Strong-defense rider to every result.
 A line such as “6 + Bleeding 2 / 4 + Bleeding 1 / 3” means exactly those three
 alternatives. The damage type has its own table column; range and target appear
 in the action's details.
-A zero-damage condition result remains a condition result; the minimum-damage
-rule does not invent damage for an effect that deals none.
+If the outcome only inflicts a condition, apply that condition. The target takes no damage.
 
-Healing and other nonattack actions use their own details rather than this damage
-legend. A healing action's Strong result is beneficial when healing an eligible
-ally. When the same ability harms a healing-harmed target, use its printed harmful
-procedure and defense outcomes.
+For healing and other nonattack actions, follow the action’s own instructions. A
+Strong roll heals an eligible ally for the most HP. If healing harms the target,
+use the defense outcomes instead.
 
-## Actions are choices
+## Choosing an action
 
-A creature has the normal Main Action, Maneuver, Reaction and movement. Several
-attacks give options. A claw, bite and breath weapon do not all occur on one Main
-Action unless a printed action explicitly combines them.
+A creature has the usual Main Action, Maneuver, Reaction and movement. If it can
+claw, bite or breathe fire, choose one attack for its Main Action unless the card
+lets it combine them.
 
-Read a maneuver before deciding it fits. Check range, path, endpoint, duration and
-usage limits. Use the printed Reaction trigger and cost. Opportunity attacks use
-Basic Melee and occur before the provoking action; the original action continues
-if its actor is still capable. The specialty attack is not an opportunity substitute.
+Check the Maneuver’s range, path, endpoint, duration and limits. For a Reaction,
+check the trigger and cost. Resolve an opportunity attack with Basic Melee before
+the provoking action. If the actor can still act, they finish what they started.
 
 Mark expiring effects where you can see them. Defend adds a temporary Bane to
 player attacks against that creature; it does not change permanent Evasion. A
@@ -148,8 +144,8 @@ all damage, the event deals 0 HP damage.
 
 > **Example: mixed damage.** An event deals 4 Physical and 1 Fire. Fire Weakness 2
 > changes the Fire component to 3. Physical resistance 2 and Fire resistance 1
-> leave 2 Physical plus 2 Fire, for 4 total. Armor DR and Physical resistance are
-> the same value, not two reductions.
+> leave 2 Physical plus 2 Fire, for 4 total. The 2 points of Physical resistance
+> already include Armor DR. Apply that reduction once.
 
 A special vulnerability follows its own wording. Fire stops the Bridge Troll's
 Knit Flesh for the stated interval; it does not automatically add Fire damage.
@@ -217,22 +213,21 @@ impact or damage.
 Stability does not resist Prone, grapples, conditions or damage. If Stability
 prevents a push, the attack's other effects still occur.
 
-## Play purpose, not omniscience
+## What can the creature sense?
 
-A creature acts on what it can perceive and know. Use its senses as printed;
-ordinary hearing does not become precise location through any wall. Give players
-visible signs when a capability should be recognizable: a troll's closing wounds,
-a wolf's circling pack, or a sentinel that stops at a boundary.
+A guard might hear footsteps through a wall. Can they tell which door the heroes
+will come through? Check the guard’s senses. Give the players clues, too. Describe
+the troll’s wounds closing or the sentinel stopping at the same boundary every
+time.
 
 The tactics line suggests useful choices. Adapt them to the scene without changing
 the card. A hungry animal might protect food, while one defending young risks more.
 A guard can retreat, surrender or negotiate while still alive. At 0 HP, an ordinary
 creature does not automatically receive a chance for last-minute stabilization.
 
-Knowledge of a familiar fantasy trope can suggest an experiment, but only this
-creature's printed rules determine its effect. If a player tries something that
-would plainly fail here, offer information their hero could reasonably perceive
-before they spend an action on a mistaken assumption.
+If a player expects a creature to behave like one they know from a tale, check its
+card. Before they spend an action on something bound to fail, tell them what their
+hero can see or hear that might change their mind.
 
 ## Summoned forms
 
@@ -241,10 +236,9 @@ healing and disappear at 0 HP without a body or permanent loot. They are still
 tangible: they occupy squares, block movement and can be damaged, pushed or grappled
 unless their own card states an exception.
 
-A **ring-and-spark marker** in the upper-right corner identifies a summonable
-creature. Its label gives the category and minimum level: **Animal 1**, for example.
-Select the marker in the PDF to open that creature’s player profile. No marker
-means the creature is not an eligible summon.
+You can summon only creatures with a **ring-and-spark marker** in the upper-right
+corner. The label gives the category and minimum level, such as **Animal 1**.
+Select the marker in the PDF to open the creature’s player profile.
 
 Use the separate player profile for an eligible summon. Its attack outcomes run
 Weak to Strong **attack**, and its modifiers already express the player's perspective.
@@ -262,8 +256,7 @@ may spend Main and Maneuver on different summons. Normal downward conversion
 applies. A Main command gives no free movement. If the summon must move to
 attack, convert its Maneuver to movement.
 
-Keeping a summon present takes constant attention. At the end of the controller's
-turn, each summon that received no command that turn disappears.
+At the end of the controller’s turn, each summon that received no command that turn disappears.
 
 No command means no activity: no following, watching, alerting, helping or continued
 attack. Existing conditions and durations still resolve on the controller's turn.
@@ -287,5 +280,5 @@ together. Each individual is also indexed by name, CV, habitat and role. These
 categories help you find candidates; they do not add abilities, summon eligibility,
 resistance or moral alignment.
 
-The monster ability appendix supports preparation and adaptation. The creature
-card remains complete enough to run without chasing that appendix during a turn.
+Use the monster ability appendix when you adapt a creature. During play, you’ll
+find the rules you need on the creature’s card.

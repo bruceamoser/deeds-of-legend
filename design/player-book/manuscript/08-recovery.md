@@ -87,11 +87,11 @@ for recovery, apply that limit to Grit as well.
 
 ## Choosing a scar
 
-Surviving an incident in which you reached 0 HP leaves a permanent descriptive
-scar. Choose it with the DA once the danger has passed: a pale seam, singed hair,
-a shaking hand when thunder sounds, or a remembered voice. One incident can include
-several falls and rescues; it leaves one scar, rather than a new entry for every
-hit at 0. A later incident can add another.
+If you survived after falling to 0 HP, choose a permanent scar with the DA once
+the danger passes. It might be a pale seam, singed hair, a shaking hand when
+thunder sounds, or a remembered voice. Take one scar for the whole incident, even
+if you fell to 0 HP several times or took further hits at 0. A later incident can
+leave another scar.
 
 A scar changes no attribute, HP, movement, Boons, Banes or future death rolls. It
 cannot require a treatment track or remove a body part. Its emotional meaning
@@ -128,12 +128,11 @@ Grit stays spent, scars remain and lasting conditions follow their own remedies.
 
 ## First aid and treatment
 
-Stabilization is the immediate rescue. **First Aid** is slower care that anyone can
-provide: spend **ten uninterrupted minutes**, use one supply of clean dressings
+If someone is Dying, stabilize them first when you can. Anyone can give **First
+Aid**. Spend **ten uninterrupted minutes**, use one supply of clean dressings
 and medicine, and make a **Knowledge roll** for yourself or one willing, Dying or
 stabilized living creature within reach. Restore **2/4/6 HP** on Weak/Standard/Strong.
-Resolve the supply's inventory die after use. A Dying patient continues making death rolls during treatment. Stabilize
-them first when possible.
+Check the supply’s inventory die after use. A Dying patient keeps making death rolls while you work.
 
 Each recipient can receive **one treatment attempt between safe overnight rests**,
 shared by all healers. Use ordinary first aid or a learned treatment such as

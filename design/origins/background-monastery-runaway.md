@@ -1,6 +1,6 @@
 # Monastery Runaway
 
-*You left with a discipline in your bones and an unanswered question in your chest.*
+*You still wake before dawn, half expecting to hear the bell for practice.*
 
 *What did you take besides your training?*
 

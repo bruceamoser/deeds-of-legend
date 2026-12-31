@@ -1,6 +1,7 @@
 # Border Marches
 
-*Your neighbors know the difference between vigilance and fear, though keeping that distinction takes work.*
+*Even at harvest, someone stayed up in the watchtower. On your watch, you learned
+to count the riders as they came over the ridge.*
 
 *Who taught you to welcome a traveler and watch the road at once?*
 

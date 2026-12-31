@@ -1,6 +1,6 @@
 # Burglar
 
-*Every fine house has a service door and every service door has a story.*
+*You could tell which houses had a dog by the scratches on the service door.*
 
 *Which room did you leave untouched?*
 

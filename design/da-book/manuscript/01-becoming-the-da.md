@@ -8,16 +8,15 @@ As the **Dungeon Architect**, or **DA**, you portray the world beyond the heroes
 You give its inhabitants purposes, reveal what the characters can perceive, and
 apply the rules when an uncertain choice has consequences. The players decide what their heroes attempt.
 
-You do not need to prepare every road beyond the gate. You need to know who holds
-the lantern, what they want, and what might happen when someone answers it.
+Before anyone answers the signal, decide who holds the lantern, what they want and
+what they’ll do if someone signals back.
 
 ## Describing the scene
 
-Give the players something they can act upon. A ruined watchtower becomes useful
-when its beacon is still burning, someone is trapped beneath it, and the only
-visible stairs have collapsed. Describe a few distinct details, then let questions
-bring the rest into focus. A smell of wet ash or a voice behind the wall can do
-more work than a page of history.
+The watchtower stairs have collapsed. A light still burns at the top, and someone
+trapped below is calling through the wall. Give the players a few details, then
+listen to their questions. Which way is the voice coming from? Can they smell
+smoke?
 
 Tell players what their characters would reasonably know. A local knows which
 bridge charges a toll. A healer recognizes ordinary signs of injury. A hero
@@ -69,29 +68,25 @@ A narrow escape calls for movement, a crowded bridge for careful positioning,
 and an injured companion for someone with a free hand. Ask the player to declare
 their action before rolling, then follow its result.
 
-Attacks always hit. Defensive play changes the outcome and the damage suffered;
-it does not create a routine miss. Since damage is only part of an attack, pay
-attention to the push that opens a route, the condition that changes a plan, or
-the maneuver that allows someone else to act safely.
+Attacks always hit. A good defense can spare a hero some damage. Check the rest of
+the outcome, too. A push might clear the only way out, or a maneuver might let a
+companion cross the room safely.
 
-HP and SP carry forward until recovered. A brief pause does not reset them;
-first aid, magical healing, supplies and safe overnight rest support continued
-adventuring. Scars and spent Grit preserve the history of earlier danger. Do not
-assume a campaign needs a fixed number of fights between rests. An encounter can
-matter because it costs time, exposes a secret, changes an alliance, or leaves a
-scar, even when everyone later returns to full HP.
+A pause between fights restores no HP or SP. Check who can give First Aid, who can
+still cast a healing spell and where the company might rest. Let the players
+decide whether to press on. Even after a safe night’s rest, they may have lost
+time or given away a secret. Scars remain and spent Grit stays spent.
 
 ## Share the spotlight
 
-Watch who is making decisions. After one player negotiates with the watch captain,
-turn to the scout studying the courtyard or the healer tending a frightened
-witness. Invite a contribution without requiring every hero to roll in every scene.
-Sometimes the right contribution is a question or a choice to trust a companion.
+After one player negotiates with the watch captain, turn to the scout. “While
+they’re talking, what are you looking for in the courtyard?” Ask the healer how
+they’ll calm the frightened witness. Give each player a chance to answer. Ask for
+a roll only if the answer is in doubt and something is at stake.
 
-Read the characters' less frequently used cards during preparation. Put opportunities
-for them in the world: tracks worth following, a companion who needs first aid,
-an object whose history can be discovered. Present the opportunity clearly. A
-player should not need to guess that you prepared a scene for their expertise.
+Before the session, look for a card a player seldom gets to use. Give the tracker
+a trail to follow or the scholar an object with a history. Describe the tracks or
+the markings on the object and see what the players do.
 
 Let a good plan work. If the heroes bring the documents an official needs, obtain
 permission and take the safe road, do not move the ambush onto that road merely
@@ -115,4 +110,4 @@ new information, treasure and unresolved threats. Confirm HP, SP, treatment allo
 Grit and supplies with the players. Use their plans to prepare the next session.
 
 For a first outing, run [The Bell at the Crossing](03a-bell-at-the-crossing.md)
-or borrow its ferry house, the stranded travelers and the false signal.
+or borrow its ferry house, the stranded travelers and Brin’s lie about the bell.

@@ -6,11 +6,14 @@ Gnomes are fey creatures, smaller even than halflings, with deft hands, keen sen
 
 Some say the gnomes left the world of fairie to explore possibilities its inhabitants had overlooked. Others insist they were thrown out, and disagree enthusiastically about what invention caused the trouble. Gnomes tell both stories. Whether anyone remembers the whole truth is another question.
 
-Inventing and tinkering delight many gnomes: an unfamiliar mechanism invites examination, an accepted limitation invites an experiment. Others apply that same searching intelligence to music, medicine, argument or the behavior of friends. A gnome does not inherit a workshop or a profession. Their fey nature and extraordinary mind travel with them wherever they grow up.
+Give a gnome a device they’ve never seen before and they may spend the afternoon
+taking it apart. Tell them it can’t be improved and you may lose them for a week.
+Some turn that same curiosity to music, medicine, argument or the behavior of
+friends.
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +1 at creation and per level; base Speed 5; Size Small.
 

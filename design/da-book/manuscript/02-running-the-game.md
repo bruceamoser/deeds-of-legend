@@ -1,8 +1,8 @@
 # Running the Game
 
-A player wants to slip past a watchman, pull a companion from a river, or convince
-a frightened witness to speak. Begin with the intended action. The dice enter when
-you know what is uncertain and why the answer matters.
+A player wants to slip past a watchman, pull a companion from a river or convince
+a frightened witness to speak. Before you ask for a roll, find out how the hero
+means to do it and what could go wrong.
 
 If a card gives a specific action and outcome, follow the card.
 
@@ -21,11 +21,11 @@ know the answer, or the chosen ability cannot target what the hero cannot see.
 When uncertainty carries a consequence, call for an attribute or use the attribute
 printed on the declared card. The six attributes are **Brawn, Fortitude, Agility,
 Guile, Knowledge and Reason**. Do not add a skill bonus or replace an ability's
-attribute because another attribute is stronger. A **Force action** calls for
-Brawn; “Force” is not a seventh kind of roll.
+attribute because another attribute is stronger. When a player declares a **Force
+action**, ask them to roll Brawn.
 
-A player declares a card before rolling. Afterward, resolve the chosen action's
-outcome. An unexpected low result is not permission to switch to another card.
+Ask the player to choose a card before rolling. Once the dice land, use the result
+on that card, even on a low roll.
 
 ## Difficulty without changing the target
 
@@ -41,9 +41,8 @@ Strong plus a benefit.
 
 Use a single Bane for a meaningful obstacle, two for a severe obstacle and three
 for an exceptional obstacle that remains possible. Apply Boons in the same way
-for useful advantages. These descriptions help you make consistent judgments;
-they do not turn an impossible action into a difficult roll. Do not count the
-same circumstance twice under different names.
+for useful advantages. Count each circumstance once. If the attempt is impossible,
+explain what stands in the way and skip the roll.
 
 > **Example: the rain-slick ledge.** A hero follows a narrow ledge under pressure.
 > You assign 1 Bane for its slippery footing. An ally supplies plausible Aid for
@@ -89,11 +88,10 @@ conceal location: footprints in ash, a ringing bell or a moving curtain still ma
 Active searching or attempting to hide during combat costs a Main Action unless
 a card says otherwise.
 
-For an unscripted search or concealment roll, say what each outcome can achieve in
-that scene. Do not assume every Weak search finds nothing, or that every Weak
-stealth roll grants Hidden. It might reveal the direction of a sound while leaving
-its source unknown, or reach shelter while leaving a visible trail. These are
-scene rulings, not new universal outcome tables.
+For a search or an attempt to hide that no card covers, agree on the possible
+results before rolling. On Weak, a scout might hear which way a sound came from
+but still have to find its source. A fleeing hero might reach cover and leave a
+trail of wet footprints.
 
 Never put every route to an essential clue behind one roll. If players inspect the
 thing that contains the answer, give them the answer. Other rolls can determine
@@ -118,9 +116,9 @@ task and space available. Do not quietly raise it whenever another helper joins.
 > into the next attempt. Hauling a boulder uphill could instead retain its progress
 > because the task is cumulative.
 
-A three-person attempt yields 3–9 progress before special effects. Use that range
-to avoid accidentally assigning an unreachable target. A target represents the
-amount of combined work, not a new difficulty threshold for each roll.
+Three heroes can earn 3–9 progress in one attempt before special effects. Check
+that they can reach the target in time. Compare their combined progress to the
+target after everyone has rolled.
 For timed abilities, track the full work interval before resolving the effect.
 When an ability has several uses, track the time or action for the one the hero
 declares. Make combat, crafting and treatment rolls individually.
@@ -195,7 +193,13 @@ given by the spell.
 
 A sustained spell lasts through the end of the caster's next turn. Starting on that turn, the caster spends a Maneuver and 0 SP by turn end to maintain it through the end of the following turn, within its printed duration. Track one sustained spell per caster. Fixed-duration magic lasts for its printed time; directing an effect spends its printed action.
 
-A conscious target of a magical hold may spend a Main Action to attempt escape when its spell allows it. An NPC attempting escape makes the player caster roll the spell's Hold attribute; Weak frees that target. A player target instead rolls the spell's Escape attribute; Strong frees that hero. Use the spell’s named Hold or Escape attribute for that attempt, even if its initial Defense or casting Attribute differs. This permission overrides the magical hold's action restriction, not separate unconsciousness or physical Grappled 3.
+If the spell allows it, a conscious captive can spend a Main Action to escape even
+when the magic would normally prevent that action. When an NPC struggles, the
+player who cast the spell rolls its Hold attribute. Weak frees the NPC. A trapped
+hero rolls the spell’s Escape attribute and gets free on Strong. Use those
+attributes even if the spell lists different ones for casting or Defense. The
+attempt applies only to the magical hold. You still can’t act if you’re
+unconscious for another reason or physically held at Grappled 3.
 
 Track cancellation progress against the individual casting. Its usual target is 2 + the affected spell's printed SP cost. See Magic and spellbooks for the full timing and control procedures.
 
@@ -211,9 +215,8 @@ Track cancellation progress against the individual casting. Its usual target is 
 | An NPC attacks an NPC | A player or the DA assuming that role rolls the defender's named attribute; read the attacker's defense outcomes. |
 | An NPC heals or performs another consequential task | A player or the DA rolls the acting NPC's printed attribute and outcomes. |
 
-Apply ordinary modifiers in each case. Rolling for an NPC does not transfer control
-of that NPC. Events well away from the heroes can be resolved by your judgment
-without simulating a battle nobody is playing.
+Apply the usual modifiers. Whoever rolls for an NPC, the DA still decides what the
+NPC does. For a distant battle, you can decide the outcome without rolling.
 
 ## Explain temporary and lasting conditions
 
@@ -227,11 +230,10 @@ temporary Blinded 2 does not end Blinded 1* from an unresolved curse. See the
 
 ## Return to the scene
 
-When immediate opposition ends, resolve remaining urgent consequences before
-moving on. A Dying character still needs their survival procedure. Burning can be
-put out when companions have the time and means to do so; combat need not continue
-merely to count safe, uncontested extinguishing actions. A curse or
-persistent condition remains until its own remedy applies.
+After the last foe falls or flees, keep taking turns while anyone is Dying. Once
+the danger has passed, companions with time and a way to put out a fire can do so
+without counting turns. A curse or persistent condition still needs its own
+remedy.
 
 Offer First Aid when supplies and ten minutes are available. If the party has a
 safe hour, a Brief Rest restores 6 HP and 3 SP once per day. First Aid and

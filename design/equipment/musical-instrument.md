@@ -8,7 +8,8 @@
 
 **Market price:** 12 coins. **Bulk:** 1.
 
-One portable ordinary instrument chosen by the owner. Enables ordinary performance, not an ability grant or social bonus.
+Choose an ordinary portable instrument. You can play it. Owning it gives you no
+extra abilities or bonus on social rolls.
 
 Buying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.
 

@@ -1,8 +1,7 @@
 # Summoned Companions
 
-You call across a boundary, and something answers: paws on stone, a flicker of
-ancestral light, a shape unfolding from cold air. The creature acts through your
-attention. You direct it on your turn.
+You call across a boundary. Paws patter on stone, an ancestor’s light flickers, or
+a shape unfolds from cold air. You direct the creature on your turn.
 
 Your summoning spell tells you which companions you can call. Find its category
 in Summon Selection and choose a creature whose rating is no higher than the
@@ -53,16 +52,15 @@ Ordinary unsummoned healers pay their own cost.
 
 ## Give a useful order
 
-“Attack that creature,” “defend this spot,” “move into cover,” and “help them cross”
-are clear intentions. The creature still needs the printed capability and enough
-commanded actions to carry them out. A previous order never buys activity next turn.
-Outside combat, you must continue directing a longer task for its full time.
+“Attack that creature,” “defend this spot,” “move into cover,” and “help them
+cross” all tell your companion what you want. Check its profile and give it enough
+actions to do the job. Give it a fresh command each turn. Outside combat, keep
+directing it until the work is done.
 
 Roll the creature's attack attribute, not your own, and read its player-facing
 attacker outcomes. When it is attacked, roll the defense attribute named by the
 incoming attack using the creature's value. Apply the profile's attack or defense
 Boons/Banes and resistance normally. There is never a second opposed roll.
 
-The profiles below include only the summoned form's permitted capabilities. A
-monster's dramatic description does not grant its summoned form extra actions,
-active auras, independent attacks or skills.
+Use the summoned form’s profile. Your companion can use only the actions, auras
+and skills listed there. It can’t attack on its own.

@@ -6,11 +6,11 @@ Tallfolk stand well above most neighboring peoples. Long arms, powerful frames a
 
 Some enjoy the attention their height brings; others become practiced at folding themselves out of the way. Their bodies offer reach and leverage, but neither strength nor stature decides their character. A Tallfolk healer may work with extraordinary gentleness, while a shy scholar learns to endure being the first person everyone notices.
 
-Their origins and communities belong to the campaign. They need no named giant ancestor or distant kingdom to take their place beside other adventurers. Choose how your hero lives at this scale, and which of its advantages they have learned to use.
+Where did your hero grow up? Did anyone else at home have to duck under that lintel?
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +3 at creation and per level; base Speed 6.
 

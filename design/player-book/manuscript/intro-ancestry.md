@@ -1,12 +1,21 @@
 # Ancestry, culture and background
 
-Choose two ancestry traits, a culture and a background. Any ancestry may come from any culture. You decide whether your hero shares the temperament their people are known for. It gives no automatic attribute modifier.
+Choose two ancestry traits, a culture and a background. Any ancestry may come from
+any culture. You decide whether your hero shares the temperament their people are
+known for. Temperament alone never changes an attribute.
 
 Your ancestry supplies inherited traits. Culture describes a community and its traditions; background recalls something you did or experienced before adventuring. Only a trait’s printed rules grant mechanical benefits. Base-statistic changes are permanent; other benefits last while their stated circumstances apply.
 
 ## Stature and space
 
-For ancestry comparisons, Gnomes, Halflings and Goblins are Small; Humans, both Elves, both Dwarves, Tallfolk and Oath-Bound are Medium. Gnomes are physically smaller than halflings within the same category. Tallfolk remain Medium despite their height. A Large creature is one explicitly described as Large by its own entry. These labels provide the comparison used by Under Their Noses; they grant no automatic changes to damage, reach, Speed, Bulk capacity or equipment rules. Use physical description to decide whether a body can fit through an opening; an explicit trait may change the cost or difficulty of doing so.
+For ancestry comparisons, Gnomes, Halflings and Goblins are Small; Humans, both
+Elves, both Dwarves, Tallfolk and Oath-Bound are Medium. Gnomes are physically
+smaller than halflings within the same category. Tallfolk remain Medium despite
+their height. Count a creature as Large only if its entry says so. Compare sizes
+when you use Under Their Noses. Size alone leaves damage, reach, Speed, Bulk
+capacity and equipment rules unchanged. Use physical description to decide whether
+a body can fit through an opening; an explicit trait may change the cost or
+difficulty of doing so.
 
 ## Your other beginnings
 

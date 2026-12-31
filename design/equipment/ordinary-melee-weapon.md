@@ -9,7 +9,9 @@
 - **Requirements / supply:** No DP; ordinary equipment
 - **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.
 
-A melee implement described by its owner. Attacks define damage, range, restrictions and other mechanics. Multiple compatible learned attacks share this item. No inherent damage profile. Record whether it occupies one hand or two when described; appearance still adds no damage. Changing grip follows Handle an Item, not an assumed free potion hand.
+Describe your weapon and record whether it takes one hand or two. You can use it
+for every compatible attack. Each attack sets its damage, range and restrictions.
+If you need a hand free for a potion, follow Handle an Item to change your grip.
 
 No DP price. Purchase does not grant training or an ability.
 

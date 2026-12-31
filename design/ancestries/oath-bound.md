@@ -10,7 +10,7 @@ Life among other peoples gives them relationships, work and ambitions of their o
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +2 at creation and per level; base Speed 6.
 

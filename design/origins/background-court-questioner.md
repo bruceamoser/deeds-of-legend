@@ -1,6 +1,6 @@
 # Court Questioner
 
-*You learned that an answer can be perfectly truthful and still hide everything important.*
+*You learned to answer a courtier’s question truthfully without giving away a thing.*
 
 *Who once answered a question you were afraid to ask?*
 

@@ -166,6 +166,9 @@ for src in M['chapters']:
  body.append(reading(s,p,compact=n=='05'))
  for supplement in M.get('shared_sections',{}).get(src,[]):
   sp=D/supplement
+  # Keep the ancestry rules heading with the opening text on the illustrated page.
+  if supplement == 'rules/ancestry-procedures.md':
+   body.append('#pagebreak(weak:true)\n')
   body.append('#heading(level:2,outlined:true)['+inline_text(name(sp))+']\n#metadata('+q(key(sp))+')<'+key(sp)+'>\n'+reading(clean_editorial(sp.read_text()),sp))
  scene={'01':('signal',294),'02':('embers',231),'03':('roads',310),'06':('sight',330),
         '08':('forest-sanctuary',270),'09':('command',326)}.get(n)

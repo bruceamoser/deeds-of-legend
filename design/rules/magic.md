@@ -1,6 +1,6 @@
 # Magic and spellbooks
 
-A spellbook gathers a related family of spells. Its colored rows show the sections you learn as your studies deepen; each learned section adds spells to your repertoire.
+Use the colors in a spellbook to see which spells you learn together.
 
 ## Learning your books
 
@@ -34,7 +34,14 @@ Players make the rolls. When an NPC casts against heroes, each affected player r
 
 A **Reaction** spell names its trigger and when to respond. Spend your available Reaction when that event occurs. A defense bonus applies before the roll; a reduction or redirection applies at the timing stated in its block. The ordinary action conversions still apply to casting, including using a Main Action for a Maneuver spell.
 
-A **Ritual** is a Main Action that takes its full printed casting time, usually outside combat. Pay SP and supply any listed materials at the beginning, following a printed daily schedule or payment timing when given. Work continuously for the stated time or scheduled work period, keeping the required subjects and materials present. Finish the Ritual before receiving its effect. An interrupted Ritual must be started again with fresh costs. Ritual work is active activity rather than restorative rest. Materials described as consumed are used up by the attempt at the printed time, or at the beginning when no time is given.
+A **Ritual** is a Main Action that takes its full printed casting time, usually
+outside combat. Pay SP and supply any listed materials at the beginning, following
+a printed daily schedule or payment timing when given. Work continuously for the
+stated time or scheduled work period, keeping the required subjects and materials
+present. Finish the Ritual before receiving its effect. An interrupted Ritual must
+be started again with fresh costs. Time spent performing a Ritual doesn’t count
+toward rest. Materials described as consumed are used up by the attempt at the
+printed time, or at the beginning when no time is given.
 
 ## Duration and sustained magic
 
@@ -58,19 +65,41 @@ For a player-created zone, retain its casting result for later automatic damage 
 
 Use your class’s casting attribute for the initial casting roll. **Defense** names the hero's initial defense against an NPC casting. **Hold attribute** names the player caster's roll when an NPC struggles free; **Escape attribute** names the player target's roll when escaping an NPC's hold. Use the attribute for the attempt you are making, even when it differs from the one used to cast the spell.
 
-A conscious held target may spend a Main Action on its turn to attempt escape, even when the hold restricts its ordinary actions. This permission overrides the hold, not separate unconsciousness. When an NPC struggles against your spell, roll its printed Hold attribute: on Weak, that NPC breaks free; on Standard or Strong the hold remains. This response spends no action of yours. When your hero struggles against an NPC spell, roll its printed Escape attribute: on Strong, your hero breaks free; on Weak or Standard the hold remains. Players still apply appropriate Boons and Banes. For NPC-only exchanges use the existing DA procedure.
+A conscious held target may spend a Main Action on its turn to attempt escape,
+even when the hold restricts its ordinary actions. A target unconscious for
+another reason can’t try to escape. When an NPC struggles against your spell, roll
+its printed Hold attribute: on Weak, that NPC breaks free; on Standard or Strong
+the hold remains. This response spends no action of yours. When your hero
+struggles against an NPC spell, roll its printed Escape attribute: on Strong, your
+hero breaks free; on Weak or Standard the hold remains. Players still apply
+appropriate Boons and Banes. For NPC-only exchanges use the existing DA procedure.
 
 Escape removes only that casting's hold on that target. Other targets and independent conditions remain. Once free, use any movement, Maneuver or Reaction still available. Sustaining the spell and answering an escape attempt are different events: no automatic escape roll or extra SP payment occurs during upkeep. Physical Grappled 3 retains its own release rules; a spell's escape permission applies to its named magical hold.
 
-For example, Entangle is cast with Reason. Against an NPC casting, the hero initially defends with Agility. An NPC spending its Main Action to escape a hero's roots makes that hero roll Reason to keep the hold; Weak frees the NPC. A hero caught by an NPC's roots instead spends a Main Action and rolls Agility; Strong frees the hero. Hold Person uses Reason for all four fields because its bindings answer mental resolve rather than a physical gap.
+For example, Entangle is cast with Reason. Against an NPC casting, the hero
+initially defends with Agility. An NPC spending its Main Action to escape a hero's
+roots makes that hero roll Reason to keep the hold; Weak frees the NPC. A hero
+caught by an NPC's roots instead spends a Main Action and rolls Agility; Strong
+frees the hero. Hold Person uses Reason for all four fields so you roll Reason to
+cast, defend, hold or escape.
 
 ## Summons, forms and invitations
 
-A spell that creates a summoned form uses its listed profile, one immediate Main command on arrival, continuing commands and the six-square tether from Summoned Companions. Commands maintain these forms for the printed duration; they use the command procedure rather than sustained-spell upkeep. Their HP tracks the form, and they disperse at 0 HP or when their controller becomes unconscious or dies. Healing they perform spends the controller's SP. Summoned forms receive activity through commands and return to energy when their duration ends.
+A spell that creates a summoned form uses its listed profile, one immediate Main
+command on arrival, continuing commands and the six-square tether from Summoned
+Companions. Commands maintain these forms for the printed duration; they use the
+command procedure rather than sustained-spell upkeep. Their HP tracks the form,
+and they disperse at 0 HP or when their controller becomes unconscious or dies.
+Healing they perform spends the controller's SP. When the spell ends, the form
+dissolves.
 
 The roster's ratings 1, 3 and 7 describe which profiles a calling can produce. The spell names its permitted category and maximum rating. Use the summoned profile rather than the DA creature's combat entry. Animal shapes worn by a hero instead keep that hero's HP, attributes and resources, using the spell's stated movement and natural attacks.
 
-A Familiar bond or invitation to a named planar being concerns an independent creature. It keeps its own needs, choices and relationships. Negotiate its service through the ordinary social procedures. A resurrection restores the named person only with that person's agreement. Lifegiving and True Resurrection share one lifetime return per person; Grit is separate.
+Your Familiar has needs and loyalties of its own, as does a planar being you
+invite by name. Either can refuse to help. Negotiate its service through the
+ordinary social procedures. A resurrection restores the named person only with
+that person's agreement. Lifegiving and True Resurrection share one lifetime
+return per person; Grit is separate.
 
 ## Illusions and informed choices
 
