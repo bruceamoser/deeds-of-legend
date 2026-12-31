@@ -13,7 +13,7 @@ Bruce authorized both records, both approved JPGs and publication of the site. T
 | Player’s Book | 979-8-9833693-4-4 | 244 | $45 |
 | Dungeon Architect’s Guide & Bestiary | 979-8-9833693-5-1 | 304 | $50 |
 
-Bruce approved the revised US prices on December 31. Both Bowker records still showed Pending after the new amounts were saved and reopened. The PDF prices remain undecided. DriveThru stores zero in both disabled download fields. Set the prices before enabling any downloads.
+Bruce approved the revised US prices on December 31. Both Bowker records still showed Pending after the new amounts were saved and reopened. The [standalone PDF prices](pricing.md#digital-editions) are $18 for the Player’s Book and $20 for the Guide. DriveThru saved those prices with sales disabled. No digital files were uploaded there during this pricing pass.
 
 Both are English-language trade paperbacks by Bruce Moser, Games, forthcoming April 2, 2027. Bowker locks the publisher to Omniscient Forge LLC. The credits use Bruce’s spelling, OmniscientForge LLC. The edition number accepts values above one only and the optional copyright selector ended in 2026. Both fields are blank there. The books state First edition and © 2024–2027 Bruce A. Moser.
 
