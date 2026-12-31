@@ -77,6 +77,18 @@ def wrap(key, src):
     out.save(OUT/'kdp'/(key+'-wrap.pdf'),deflate=True)
 
 
+def player_maps():
+    for paper,pages in (('tabloid',2),('letter',3)):
+        dest=OUT/'printables'/f'crossing-maps-{paper}.pdf'
+        subprocess.run([os.environ.get('TYPST','typst'), 'compile','--root','.',
+                        '--font-path','design/player-book/fonts','--input','paper='+paper,
+                        'design/da-book/table-maps.typ',str(dest)],cwd=ROOT,check=True)
+        with pdf.open(dest) as doc:
+            assert len(doc)==pages
+            assert all(page.rect==pdf.Rect(0,0,1224 if paper=='tabloid' else 612,792)
+                       for page in doc)
+
+
 def prepare(key):
     title,count,sheets,start,sample,first,last = BOOKS[key]
     path = next((ROOT/'design'/(key+'-book')/'output').glob('heroes*.pdf'))
@@ -95,6 +107,8 @@ def prepare(key):
     shutil.copy2(path, OUT/'readers'/('Deeds of Legend - '+title+'.pdf'))
     extract(src,sheets,start,start+3)
     extract(src,sample,first,last)
+    if key == "da":
+        player_maps()
     wrap(key,src)
     layout(key,src,title,start)
 

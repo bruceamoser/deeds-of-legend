@@ -27,3 +27,10 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [x] Verify both private itch.io drafts with the approved covers, updated credits, separate printable sheets and three sample spreads per book. Verify the $18 and $20 standalone PDF prices on both itch.io and DriveThruRPG.
 - [ ] Before launch, check the DriveThru digital files and decide whether to offer print buyers a discounted PDF. Keep sales disabled pending Bruce’s approval.
 - [x] Keep book and site changes in separate repositories. No sales or paid orders.
+
+## The Bell at the Crossing · [1408](https://github.com/bruceamoser/deeds-of-legend/issues/1408)
+
+- [x] Bruce approved Guide pages 12–16. Check the nine links in the five-page sample, both six-line notes areas and all seven starting positions. The handcart fills F6–G6 between two timber rails. [Foundry 406](https://github.com/bruceamoser/deeds-of-legend-foundry/issues/406) tracks the map layers.
+- [x] Compare all 303 reader pages and both printer interiors with the preceding proofs. Only pages 12–16 changed. Keep both wraps. Check the unmarked Letter and tabloid maps at one inch per square.
+- [x] Replace the itch.io Guide PDF and opening gallery images. Confirm four previews, the table tools, $20 and Draft after reload.
+- [x] Deploy the [sample](https://omniscientforge.com/downloads/deeds/bell-at-the-crossing.pdf) and Resources preview in publisher commit 206e0ae. Verify both downloads by SHA-256, compare the five live pages with the reader at 144 dpi and check all nine link destinations. Check the Resources page at 390 and 1280 pixels.

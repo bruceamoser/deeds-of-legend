@@ -61,7 +61,7 @@ def inline(tokens,p):
    i=j
   i+=1
  return ''.join(out)
-def render(s,p,skip=True,tablefont=9.3,wide=False,worksheet=False):
+def render(s,p,skip=True,tablefont=9.3,wide=False,worksheet=False,adventure_table=None):
  ts=md.parse(s);out=[];i=0
  while i<len(ts):
   t=ts[i]
@@ -92,6 +92,8 @@ def render(s,p,skip=True,tablefont=9.3,wide=False,worksheet=False):
    n=len(rows[0]);head='('+','.join(rows[0])+',)';rr='('+','.join('('+','.join(r)+',)' for r in rows[1:])+',)'
    widths=''
    hdr=' '.join(rows[0])
+   if adventure_table:
+    widths=',pad:5pt,widths:'+adventure_table
    if wide:
     if n==3 and 'Defense' in hdr:widths=',widths:(130pt,75pt,1fr)'
     elif n==6:widths=',widths:(80pt,48pt,55pt,1fr,1fr,1fr)'
@@ -126,6 +128,29 @@ body=['#import "../template.typ": *\n']
 chapter_art={'01-becoming-the-da.md':'shadow-lantern.png','02-running-the-game.md':'discipline-instruments.png','03-building-adventures.md':'ruined-observatory.png','04-places-and-people.md':'backgrounds.png','05-building-encounters.md':'abilities.png','06-hazards-and-environment.md':'climbing-kit.png','07-treasure-and-rewards.md':'treasure.png','08-campaigns-and-consequences.md':'disciplines.png','09-using-the-bestiary.md':'broken-chain.png'}
 for src in M['chapters']:
  p=D/src;n=p.name.split('-')[0];label='ADVENTURE' if n=='03a' else 'CHAPTER '+str(int(n))
+ if n=='03a':
+  s=p.read_text()
+  # Render every Markdown paragraph once, with scene-specific placement.
+  sections={
+   'intro':3,'truth':3,'people':2,'routes':2,'ferry':3,'toll':5,
+   'loft':2,'hatch':3,'guard':4,'clues':2,'delay':2,'reward':2,
+  }
+  widths={'people':'(90pt,192pt,1fr)','routes':'(80pt,113pt,1fr)','clues':'(195pt,1fr)'}
+  parts=[]
+  for (tag,count),segment in zip(sections.items(),re.split(r'^##? ',s,flags=re.M)[1:],strict=True):
+   title,raw=segment.strip().split('\n',1)
+   paras=re.split(r'\n\s*\n',raw.strip())
+   if len(paras)!=count:
+    raise ValueError(f'Review adventure layout for {title}: expected {count} paragraphs')
+   values=[q(title)]
+   for para in paras:
+    values.append('['+render(para,p,tablefont=10,adventure_table=widths.get(tag)).strip()+']')
+   parts.append(tag+': ('+', '.join(values)+')')
+  for file in ('crossing.png','toll-yard.png','toll-blockade.svg','signal-room.png'):
+   asset(BOOK/'maps'/file)
+  asset(D/'player-book/art/interior/bell-loft.png')
+  body.append('#import "../crossing.typ": adventure\n#adventure('+q(key(p))+',('+',\n'.join(parts)+'))\n')
+  continue
  body.append('#chapter('+q(label)+','+q(name(p))+','+q(key(p))+')\n')
  s=p.read_text()
  if p.name in chapter_art:
@@ -145,13 +170,6 @@ for src in M['chapters']:
  scene={'01':('signal',294),'02':('embers',231),'03':('roads',310),'06':('sight',330),
         '08':('forest-sanctuary',270),'09':('command',326)}.get(n)
  if scene:body.append(art(scene[0]+'.png',h=scene[1],fit='cover'))
- if n=='03a':
-  body.append('#block(breakable:false)[#heading(level:2)[The crossing at a glance]\n'+art('crossing-routes.svg',h=290,caption='Connected locations. The service route lets the rescuers avoid the painted threshold.')+']\n')
-  body.append(art('bell-loft.png',h=211,fit='cover'))
-  body.append('#pagebreak(weak:true)\n#heading(level:2)[The false toll: battle map]\n'+art('toll-yard.svg',h=440,caption='Starting positions are suggestions. Roll initiative normally if a fight begins.'))
-  body.append('#map-notes[Reinforcements, routes and cover]\n')
-  body.append('#pagebreak(weak:true)\n#heading(level:2)[The signal room: battle map]\n'+art('signal-room.svg',h=420,caption='The sentries guard the room. The stores alcove and rescue route remain outside that boundary.'))
-  body.append('#map-notes[Sentries, stores and the rescue route]\n')
  if n=='09':
   body.append('#block(breakable:false)[#heading(level:2)[Read the movement before moving the figures]\n'+art('stability-sequence.svg',h=294)+art('summon-tether.svg',h=301)+']\n')
  if n=='10':
@@ -264,7 +282,7 @@ for field,title in [('family','Family'),('habitat','Habitat'),('role','Role')]:
  body.append('#reading-columns(('+','.join('['+b+']' for b in blocks)+',))\n')
 body.append(art('citadel.png',h=268,fit='cover'))
 (GEN/'body.typ').write_text('\n'.join(body))
-(GEN/'pdf-manifest.json').write_text(json.dumps({'sources':{s:hashlib.sha256((D/s).read_bytes()).hexdigest() for s in sources},'assets':[str(p.relative_to(ROOT)) for p in assets],'asset_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in assets},'build_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [BOOK/'book.typ',*sorted((D/'publication').glob('*')),BOOK/'template.typ',BOOK/'build_pdf.py',BOOK/'creature_layout.py',BOOK/'source-manifest.json',ART_MANIFEST,D/'publication.typ',ROOT/'release/version.json']} ,'links':links,'player_book_references':sorted(plain_links),'creatures':len(creatures),'monster_abilities':len(M['monster_abilities']),'summons':len(M['summons']),'wound_results':len(wound_rows)},indent=2)+'\n')
+(GEN/'pdf-manifest.json').write_text(json.dumps({'sources':{s:hashlib.sha256((D/s).read_bytes()).hexdigest() for s in sources},'assets':[str(p.relative_to(ROOT)) for p in assets],'asset_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in assets},'build_hashes':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [BOOK/'book.typ',BOOK/'crossing.typ',*sorted((D/'publication').glob('*')),BOOK/'template.typ',BOOK/'build_pdf.py',BOOK/'creature_layout.py',BOOK/'source-manifest.json',ART_MANIFEST,D/'publication.typ',ROOT/'release/version.json']} ,'links':links,'player_book_references':sorted(plain_links),'creatures':len(creatures),'monster_abilities':len(M['monster_abilities']),'summons':len(M['summons']),'wound_results':len(wound_rows)},indent=2)+'\n')
 args=argparse.ArgumentParser();args.add_argument('--compile',action='store_true');opts=args.parse_args()
 if opts.compile:
  typst=os.environ.get('TYPST') or shutil.which('typst') or '/tmp/hol-typst/typst-x86_64-unknown-linux-musl/typst'

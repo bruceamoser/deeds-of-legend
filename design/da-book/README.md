@@ -15,7 +15,8 @@ and the Great Library visual style.
 - `../rules/conditions.md` and `../rules/wounds.md`: conditions and descriptive scar prompts.
 - `../bestiary/art/manifest.json`: unique portraits for all creatures, with stable VTT references.
 - `book.typ`, `template.typ`, `../publication/covers.typ`: title pages, layout and cover.
-- `draw_diagrams.py`, `art/`: five editable adventure maps and rules diagrams.
+- `draw_diagrams.py`, `art/`: two rules diagrams.
+- `crossing.typ`, `maps/`, `table-maps.typ`: numbered locations, tactical maps and printable player copies. [Map details](art-plan.md).
 
 Creature cards keep defenses together and show player-defense outcomes, damage
 types and unique actions. Summon eligibility appears in linked header markers.
