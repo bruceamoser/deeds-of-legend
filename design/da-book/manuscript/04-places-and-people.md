@@ -104,8 +104,7 @@ on it.
 
 After an adventure, change a few visible details. The damaged bridge gains a new
 rail. A market stall sells charms shaped like the creature the heroes drove away.
-A family leaves a chair empty for someone who did not return. These signs make
-choices matter without needing a regional simulation.
+A family leaves a chair empty for someone who did not return.
 
 Return to people as their wants change. An employer may become a partner, a rescued
 stranger a critic, a frightened rival a dependable guide. Keep their earlier actions

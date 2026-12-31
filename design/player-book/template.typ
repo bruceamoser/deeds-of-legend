@@ -72,7 +72,7 @@
 ]
 // A fractional block gives the remaining page height without making a new page.
 #let tail-art(asset) = block(height: 1fr, layout(size => {
-  if size.height >= 110pt { align(center+horizon, illustration(asset, height: calc.min(size.height - 12pt, 340pt))) }
+  if size.height >= 110pt { align(center+horizon, illustration(asset, height: calc.min(size.height - 12pt, if asset in ("learned-relics","origins") {520pt} else {340pt}), fit:if asset=="origins" {"cover"} else {"contain"})) }
 }))
 #let rule-table(cols, head, rows, widths: auto, pad: 5pt, font-size: 9.3pt) = {
   set text(size: font-size)
@@ -99,7 +99,7 @@
 #let cost-matrix(head,spellbooks,techniques) = {
   set text(size:11pt,hyphenate:false)
   set par(leading:.2em)
-  table(columns:(75pt,)+(1fr,)*(head.len() - 1),inset:(x:1.5pt,y:7.6pt),align:(x,y)=>if x==0 {left} else {center},
+  table(columns:(75pt,)+(1fr,)*(head.len() - 1),inset:(x:1.5pt,y:9pt),align:(x,y)=>if x==0 {left} else {center},
     stroke:.4pt+rgb("#cfc7b3"),fill:(x,y)=>if y==0 {forest} else if calc.odd(y) {ivory} else {paper},
     table.header(..head.map(c=>block[
       #show link: set text(fill:ivory)
@@ -113,7 +113,7 @@
 #let ability-directory(rows) = {
   set text(size:9pt,hyphenate:false)
   set par(leading:.25em,spacing:3pt)
-  table(columns:(125pt,105pt,77pt,1fr),inset:(x:5pt,y:3.5pt),stroke:.3pt+rgb("#cfc7b3"),
+  table(columns:(125pt,105pt,77pt,1fr),inset:(x:5pt,y:5.5pt),stroke:.3pt+rgb("#cfc7b3"),
     fill:(x,y)=>if y==0 {forest} else if calc.odd(y) {ivory} else {paper},
     table.header(repeat:true,..([Ability],[Requirements],[Action],[What it does]).map(c=>text(fill:ivory,weight:"bold",c))),
     ..rows.flatten())
@@ -140,12 +140,14 @@
     box(icons))
 ]
 #let card(title, tier, req, action, attr, tags, price, key, body, icons: []) = {
+  let featured = tier=="7" and ("Blade","Leader","Shadow").any(c=>req.contains("Class "+c))
   let roomy = req.contains("Class Shepherd") or (req.contains("Class Intellect") and tier != "7")
+  let medium = tier=="7" and ("Intellect","Warden").any(c=>req.contains("Class "+c))
   let whole = block(width:100%,stroke:.7pt+gold,radius:3pt,clip:true,fill:rgb("#fbf8ef"),above:7pt,below:5pt)[
     #card-heading(title,key,tier:tier,icons:icons)
-    #block(inset:(x:8pt,y:if roomy {10pt} else {5pt}))[
-      #set text(size:if roomy {10.8pt} else {9.4pt})
-      #set par(leading:if roomy {.36em} else {.27em},spacing:.45em)
+    #block(inset:(x:8pt,y:if featured {15pt} else if medium {9pt} else if roomy {10pt} else {5pt}))[
+      #set text(size:if featured {11.5pt} else if medium {9.9pt} else if roomy {10.8pt} else {9.4pt})
+      #set par(leading:if featured {.4em} else if medium {.31em} else if roomy {.36em} else {.27em},spacing:.45em)
       #set list(indent:9pt,body-indent:3pt,spacing:1.5pt)
       #text(size:8.6pt,weight:"bold")[#action · #attr]
       #h(1fr)#text(size:8pt,price)
@@ -160,9 +162,9 @@
     block(breakable: height > 675pt, whole)
   })
 }
-#let catalog-card(title,key,body,icons:[]) = block(width:100%,stroke:.7pt+gold,radius:3pt,clip:true,fill:rgb("#fbf8ef"),above:7pt,below:5pt,breakable:false)[
+#let catalog-card(title,key,body,icons:[],extra:0pt) = block(width:100%,stroke:.7pt+gold,radius:3pt,clip:true,fill:rgb("#fbf8ef"),above:7pt,below:5pt,breakable:false)[
   #card-heading(title,key,icons:icons)
-  #block(inset:7pt)[
+  #block(inset:(x:7pt,y:7pt + extra))[
     #set text(size:9.4pt)
     #set par(leading:.27em,spacing:.45em)
     #set list(indent:9pt,body-indent:3pt,spacing:1.5pt)
@@ -170,15 +172,20 @@
   ]
 ]
 #let profile-pair(cards) = layout(size => {
-  let larger = cards(true)
-  if measure(block(width:size.width,larger)).height <= 680pt {larger} else {cards(false)}
+  let selected = cards(0)
+  for level in (1,2,3) {
+    let candidate = cards(level)
+    if measure(block(width:size.width,candidate)).height > 680pt {break}
+    selected = candidate
+  }
+  selected
 })
-#let companion-card(title,key,asset,intro,body,spacious:false) = block(width:100%,stroke:.8pt+gold,radius:4pt,clip:true,fill:rgb("#fbf8ef"),breakable:false,above:6pt,below:8pt)[
+#let companion-card(title,key,asset,intro,body,spacious:0) = block(width:100%,stroke:.8pt+gold,radius:4pt,clip:true,fill:rgb("#fbf8ef"),breakable:false,above:6pt,below:8pt)[
   #card-heading(title,key,title-size:16pt)
-  #block(inset:if spacious {11pt} else {7pt})[
+  #block(inset:(7pt,11pt,14pt,17pt).at(spacious))[
     #show heading.where(level:3): it => block(above:3pt,below:2pt,text(size:10pt,weight:"bold",it.body))
-    #set text(size:if spacious {10.6pt} else {9.5pt})
-    #set par(leading:if spacious {.36em} else {.3em},spacing:.45em)
+    #set text(size:(9.5pt,10.6pt,11pt,11.4pt).at(spacious))
+    #set par(leading:if spacious > 0 {.36em} else {.3em},spacing:.45em)
     #intro
     #v(5pt)#line(length:100%,stroke:.5pt+gold)#v(3pt)
     #body
@@ -212,6 +219,15 @@
 
 // Prose pages are composed from paragraphs and intact short tables. The final
 // page is split near its midpoint, instead of leaving one long left column.
+// These directories have a fixed number of rows on one page. Splitting by
+// count keeps live page references out of the paragraph measurement loop.
+#let lookup-columns(items,gap:5pt) = {
+  let split = calc.ceil(items.len()/2)
+  let blocks = items.map(it => block(above:0pt,below:gap,it))
+  grid(columns:(1fr,1fr),gutter:18pt,
+    [#for it in blocks.slice(0,split) {it}],
+    [#for it in blocks.slice(split) {it}])
+}
 #let reading-columns(items, gap:5pt) = context {
   let w = 255pt
   let blocks = items.map(it => block(above:0pt,below:gap,it))

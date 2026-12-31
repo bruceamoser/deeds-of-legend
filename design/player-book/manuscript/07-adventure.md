@@ -1,9 +1,7 @@
 # Beyond the Battlefield
 
-The road matters. So do the people at its end. A warm welcome, a sound bridge and
-a name remembered at the right moment can carry your company farther than another
-weapon. Your abilities include ways to navigate these scenes, but you always begin
-with what your hero says and does.
+If you remember the gatekeeper’s name, use it. If you suspect a trapdoor under
+the rug, say where you’re looking. Start with what your hero says and does.
 
 ## Explore with purpose
 
@@ -34,8 +32,8 @@ a worse position or a closing opportunity. A **complication** adds a problem whi
 preserving any progress already earned. A **benefit** gives a useful advantage.
 The DA explains the stakes before asking for the roll.
 
-If you can repeat an attempt indefinitely without cost, danger or changed circumstances,
-the table may be better served by describing the time and completing it. If failure
+If you can keep trying without cost or danger and nothing else changes,
+consider agreeing on how long it takes and finishing the job without a roll. If failure
 would seal an escape route or alert a guard, say so before rolling. Weak always means
 its stated progress, not an unannounced success or an automatic failure.
 

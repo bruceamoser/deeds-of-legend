@@ -2,12 +2,10 @@
 
 Dry clicking answers the heroes' footsteps. Scraps tied to a ruined wall mark a
 safe path through the debris. Coins beneath a bridge have been sorted with surprising
-care. Before a creature attacks, it can already tell the players something about
-the place they have entered.
+care. Let the heroes see the coins before they meet whoever sorted them.
 
-The bestiary gives you creatures to portray and complete cards to run. Use the
-signs, purpose and counterplay alongside the statistics. A creature is more useful
-when you know why it is here and what might make it leave.
+Use the signs, purpose and counterplay on the creature’s card to decide why
+it’s here and what might make it leave.
 
 ## Read from the top down
 

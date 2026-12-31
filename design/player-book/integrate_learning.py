@@ -53,12 +53,12 @@ for sec in re.split(r'^## ',text,flags=re.M)[1:]:
   body=[]
   for e in subset:
    n,meta,effect=e.strip().split('\n',2);dp,level=re.findall(r'\d+',meta)
-   body.append(('#v(5pt)#line(length:100%,stroke:.4pt+gold)#v(5pt)\n' if body else '')+'#text(weight:"bold",'+q(n)+') #h(1fr) '+dp+' DP'+(' · Level '+level if int(level)>=3 else '')+'\n\n#text(size:9.5pt,'+q(effect)+')\n\n')
+   body.append(('#v(5pt)#line(length:100%,stroke:.4pt+gold)#v(5pt)\n' if body else '')+'#text(weight:"bold",'+q(n)+') #h(1fr) '+dp+' DP'+(' · Level '+level if int(level)>=3 else '')+'\n\n#text(size:10.9pt,'+q(effect)+')\n\n')
   panels.append('#catalog-card('+q(title+'\n'+('Advanced practice' if advanced else 'Foundations'))+','+q('spellcraft-'+title.lower().replace(' ','-')+('-advanced' if advanced else ''))+',icons:discipline-mark("spellcraft","",size:22pt))['+''.join(body)+']')
 # Place the three paths side by side. Each path reads down from its first entry.
 columns=['['+panels[i]+'\n'+panels[i+1]+']' for i in range(0,len(panels),2)]
 magic+='#grid(columns:(1fr,1fr,1fr),gutter:9pt,'+','.join(columns)+')\n'
-magic+='#pagebreak(weak:true)\n'+directory_title+'#reading-columns(('+','.join(directory)+',))\n'
+magic+='#pagebreak(weak:true)\n'+directory_title+'#lookup-columns(('+','.join(directory)+',))\n'
 magic+='#illustration("study",height:268pt,fit:"cover")\n#pagebreak()\n#include "../mastery-index.typ"\n'
 # Every book begins on a left-hand page and occupies exactly one facing spread.
 for d in ['Elements','Life','Mentalism','Divination','Invocation','Force','Wards','Spellcraft']:

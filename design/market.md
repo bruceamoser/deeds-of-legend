@@ -1,8 +1,7 @@
 # Coins and the ordinary market
 
- All prices are whole **coins**, with no
-metal denominations. Prices establish a usable town market, not a historical
-currency conversion. Use the prices and supply rules below.
+Count prices in whole **coins**, whatever the metal. The prices below assume
+a well-supplied town.
 
 ## What a coin buys
 
@@ -131,10 +130,10 @@ ability access. Extended hazardous work needs a specific agreement with the DA.
 
 ## Availability, selling and crafting
 
-These prices assume a supplied town. Ordinary travel goods are common. Specialist
-tools, potions and unusual supplies need an appropriate seller. Special equipment
-prices are valuation benchmarks: the DA decides whether an item is actually on
-sale. No automatic stock refresh after a rest or new scene.
+Most towns sell ordinary travel goods. For specialist tools, potions and unusual
+supplies, find the right seller. The listed price tells you what a special item
+is worth. The DA decides whether anyone sells it. A rest or a change of scene
+doesn’t automatically replenish stock.
 
 For an unusual shortage or remote seller, the DA may quote double ordinary prices;
 otherwise use the printed value rather than maintaining regional multipliers.
@@ -145,7 +144,7 @@ adventure decisions, not a universal cap on player purchases.
 rounded down, or trades for its full listed value with a willing trader. A 12-coin weapon sells for 6 coins or trades for 12 coins of goods. Pay any shortfall in coins; unused trade value is not cash change. A trade cannot be redeemed for coins, vouchers or other cash equivalents at full value. Card-granted items use the same rule, and selling
 never renews their grant. Consumables and materials with uncertain remaining supply
 have no standard resale offer. Goods freshly crafted or acquired at full supply
-may attract half-price offers, but the buyer must actually need that quantity.
+may attract half-price offers, but the buyer must need that quantity.
 Special items still require an available willing trader; apply the same half-sale/full-trade rule to the agreed item valuation. Treasure such as gems has its stated
 trade value, without a second automatic half-price reduction.
 

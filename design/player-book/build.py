@@ -174,10 +174,11 @@ def render(s,p,base=2,skip_title=True):
    widths=''
    if p.parent.name=='characters':widths=', pad: 4pt, font-size: 9.5pt, widths: ('+','.join(['1fr']+['auto']*(n-1))+')'
    if p.name=='summon-choices.md':widths=', pad: 2pt, font-size: 8.5pt, widths: (27pt, 1.3fr, 1fr)'
-   if p==DESIGN/'class.md' and n==4:widths=', pad: 4pt, font-size: 10pt, widths:(1fr,1.2fr,70pt,1.3fr)'
+   if p==DESIGN/'class.md' and n==4:widths=', pad: 7.5pt, font-size: 10.6pt, widths:(1fr,1.2fr,70pt,1.3fr)'
    if p.parent.name=='classes' and n==3:widths=', pad: 7pt, font-size: 10.6pt, widths:(45pt,1fr,1.4fr)'
    if p.parent.name=='recipes':widths=', widths:(65pt,1fr)'
-   if p.name=='starting-coins.md':widths=', pad: 2pt, font-size: 8.7pt, widths: (1fr,27pt)'
+   if p.name=='02a-starting-sp.md':widths=', pad:8pt,font-size:11pt'
+   if p.name=='starting-coins.md':widths=', pad: 3.5pt, font-size: 9.6pt, widths: (1fr,27pt)'
    if p.name=='wounds.md' and n==5:widths=', widths: (30pt, 1.4fr, 1.65fr, 1.1fr, 25pt)'
    out.append('#rule-table('+str(n)+','+head+','+rr+widths+')\n\n')
   i+=1
@@ -229,8 +230,8 @@ def card(p):
  icons=''.join('#discipline-mark('+q(d.lower())+','+q(r)+')' for d,r in re.findall(r'([A-Za-z]+) ([123])',req) if (DESIGN/'disciplines'/(d.lower()+'.md')).exists())
  return '#card(icons: ['+icons+'],'+','.join(map(q,[name(p),'U' if tier=='Universal' else tier,req,action,attr,tags,'Basic action' if tier=='Universal' else ('Class choice' if card_type=='Signature' else price+' DP'),key(p)]))+')[\n'+render(s,p)+']\n'
 
-def flow(entries,gap='5pt'):
- return '#reading-columns(('+','.join('['+c+']' for c in entries)+',), gap:'+gap+')\n'
+def flow(entries,gap='5pt',layout='reading-columns'):
+ return '#'+layout+'(('+','.join('['+c+']' for c in entries)+',), gap:'+gap+')\n'
 
 def reading(s,p):
  chunks=[];pending=''
@@ -251,9 +252,9 @@ def manuscript(filename,n,title,artbrief=None):
   v+='#illustration("welcome", height:93pt, fit:"cover")\n'
   v+='#twocol[\n#set par(leading:.28em,spacing:.4em)\n#show heading.where(level:3): it=>block(above:5pt,below:3pt,text(size:11.5pt,weight:"bold",fill:forest,it.body))\n'+render(chapter,p)+']\n'
  elif filename=='05-disciplines.md':
-  v+='#block[#set text(size:12pt)\n'+reading(p.read_text(),p)+']\n#illustration("fields-of-study",height:444pt)\n'
+  v+='#block[#set text(size:12pt)\n'+reading(p.read_text(),p)+']\n#illustration("fields-of-study",height:497pt)\n'
  elif filename=='09-abilities.md':
-  v+=reading(p.read_text(),p)+'#tail-art("learned-relics")\n'
+  v+='#block[#set text(size:12pt)\n'+reading(p.read_text(),p)+']\n#tail-art("learned-relics")\n'
  elif filename=='11-summons.md':
   v+=reading(p.read_text(),p)+'#tail-art("summoning-ring")\n'
  elif filename=='14-reference.md':
@@ -261,7 +262,7 @@ def manuscript(filename,n,title,artbrief=None):
   start,tail=p.read_text().split('| Maximum SP, level 1+',1)
   recovery,glossary=tail.split('## Glossary',1)
   v+=reading(start+'\n## Resources and recovery\n\n| Situation | Rule |\n|---|---|\n| Maximum SP, level 1+'+recovery,p)
-  v+='#pagebreak(weak:true)\n#block[#set text(size:11.3pt)\n'+reading('## Glossary'+glossary,p)+']\n'
+  v+='#pagebreak(weak:true)\n#block[#set text(size:11.9pt)\n'+reading('## Glossary'+glossary,p)+']\n'
  elif filename=='07-adventure.md':
   before,after=p.read_text().split('## Work as a group',1)
   objective=DESIGN/'rules/objectives.md';record(objective,'objective-reference')
@@ -407,7 +408,7 @@ def ability_browser(paths,tier):
 
 def recipe_card(p):
  record(p,'recipes')
- return '#catalog-card('+q(name(p))+','+q(key(p))+')['+render(clean(p),p)+']\n'
+ return '#catalog-card(extra:5pt,'+q(name(p))+','+q(key(p))+')['+render(clean(p),p)+']\n'
 
 
 def section(n,title):return '#chapter('+q(n)+','+q(title)+')\n'
@@ -418,11 +419,11 @@ parts.append(hp_reference())
 parts.append(sp_reference())
 parts.append(coin_reference())
 parts.append(section('3','Ancestry, Culture and Background'))
-parts.append('#heading(level:2)[Ten peoples, side by side]\nUse the lineup to compare the ten ancestries when choosing your hero’s height and build.\n\n#illustration("ancestry-lineup",height:198pt)\n#text(size:10pt)[Left to right: Human, High Elf, Wood Elf, Hill Dwarf, Deep Dwarf, Halfling, Tallfolk, Gnome, Goblin and Oath-Bound.]\n#v(9pt)\n')
+parts.append('#heading(level:2)[Ten peoples, side by side]\nUse the lineup to compare the ten ancestries when choosing your hero’s height and build.\n\n#illustration("ancestry-lineup",height:250pt)\n#text(size:10pt)[Left to right: Human, High Elf, Wood Elf, Hill Dwarf, Deep Dwarf, Halfling, Tallfolk, Gnome, Goblin and Oath-Bound.]\n#v(9pt)\n')
 
 ancestry_intro=BOOK/'manuscript/intro-ancestry.md'
 record(ancestry_intro,'section')
-parts.append('#metadata('+q(key(ancestry_intro))+')<'+key(ancestry_intro)+'>\n'+reading(ancestry_intro.read_text(),ancestry_intro))
+parts.append('#metadata('+q(key(ancestry_intro))+')<'+key(ancestry_intro)+'>\n'+'#block[#set text(size:11.5pt)\n'+reading(ancestry_intro.read_text(),ancestry_intro)+']\n')
 for a in ANC_NAMES:
  p=DESIGN/'ancestries'/f'{a}.md'
  record(p,'ancestry')
@@ -461,7 +462,7 @@ parts.append(manuscript('05-disciplines.md','5','Disciplines and Character Paths
 p=DESIGN/'rules/magic.md';record(p,'magic-reference')
 # Keep each part of the casting procedure together across the three reference pages.
 magic_parts=re.split(r'(?=^## (?:Duration and sustained magic|Summons, forms and invitations)$)',p.read_text(),flags=re.M)
-(GEN/'magic-rules.typ').write_text('#metadata('+q(key(p))+')<'+key(p)+'>\n'+'#pagebreak(weak:true)\n'.join('#block[#set text(size:11.5pt)\n'+reading(part,p)+']\n' for part in magic_parts))
+(GEN/'magic-rules.typ').write_text('#metadata('+q(key(p))+')<'+key(p)+'>\n'+'#pagebreak(weak:true)\n'.join('#block[#set text(size:'+('12.3pt' if part.startswith('## Summons') else '11.5pt')+')\n'+reading(part,p)+']\n' for part in magic_parts))
 subprocess.run([os.sys.executable,str(BOOK/'integrate_learning.py')],check=True)
 parts.append('#include "learning.typ"\n')
 parts.append(manuscript('06-playing.md','6','Playing the Game','Overhead square-grid scene: one guardian blocks a doorway while companions use cover and a forced push opens an escape route. Clear spaces and no decorative grid distortion.'))
@@ -528,8 +529,8 @@ for tier,title in [('Universal','Basic action index'),('1','Level 1 signature in
  parts.append(('#pagebreak(weak:true)\n' if tier in ('Universal','3') else '')+'#heading(level:2,'+q(title)+')\n')
  entries=[]
  for c in sorted((c for c in card_records if c['tier']==tier and (tier=='Universal' or c['type']=='Signature')),key=lambda x:x['name'].casefold()):
-  entries.append('#block(breakable:false)[#set text(size:9pt)\n#grid(columns:(1fr,23pt),gutter:5pt,[#xref('+q(c['key'])+')[#strong[#text('+q(c['name'])+')]]#linebreak()#text(size:8pt)['+c['requirements']+']],align(right)[#pageref('+q(c['key'])+')])]\n')
- parts.append(flow(entries,gap='2.7pt'))
+  entries.append('#block(breakable:false)[#set text(size:9.8pt)\n#grid(columns:(1fr,23pt),gutter:5pt,[#xref('+q(c['key'])+')[#strong[#text('+q(c['name'])+')]]#linebreak()#text(size:8.6pt)['+c['requirements']+']],align(right)[#pageref('+q(c['key'])+')])]\n')
+ parts.append(flow(entries,layout='lookup-columns',gap='6.8pt' if tier in ('Universal','1') else '4pt'))
 parts.append('#include "../spell-index.typ"\n')
 (GEN/'body.typ').write_text(''.join(parts))
 manifest={'included':included,'cards':card_records,'internal_links':links,'external_design_references_rendered_as_text':sorted(excluded),'expected':{'ability':len(card_records),'ancestry':10,'trait':50,'vision-reference':1,'ancestry-reference':1,'culture':18,'background':34,'class':10,'discipline':0,'path':0,'equipment':45,'recipes':10,'summon':73,'character':6}}

@@ -1,9 +1,8 @@
 # Campaigns and Lasting Consequences
 
-The company returns with the missing workers and a story the village will repeat
-for years. One hero returns with a scar. Another has spent the last Grit they were
-saving for a desperate hour. The road is open again, but the people who opened it
-have changed.
+The company brings the missing workers home. One hero has a new scar. Another
+spent the last of their Grit at the crossing. Before the company sets out again,
+check what each player has marked on their sheet.
 
 ## When to award a level
 

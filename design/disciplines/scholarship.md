@@ -121,4 +121,4 @@ Once Bridge of Words is established, gain 1 Boon on translation rolls using note
 
 ### The Lost Lexicon
 DP: 5 | Level: 7
-Main Action · 1 hour · Knowledge, with at least three substantial texts or a text and a willing fluent speaker. Add 3/5/7 progress toward reconstructing an unfamiliar nonmagical writing system. On completion create a working glossary that serves as a reference for Patient Translation for anyone who can read your notes. Missing vocabulary, ciphers and magical meanings remain separate questions; the glossary does not grant fluent speech.
+Main Action · 1 hour · Knowledge, with at least three substantial texts or a text and a willing fluent speaker. Add 3/5/7 progress toward reconstructing an unfamiliar nonmagical writing system. When you finish, make a glossary. Anyone who can read your notes can use it as a reference for Patient Translation. Missing vocabulary, ciphers and magical meanings remain separate questions; the glossary does not grant fluent speech.

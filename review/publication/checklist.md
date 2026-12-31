@@ -15,7 +15,11 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [ ] Confirm final Bowker processing. Avoid duplicate submissions.
 - [x] Complete the second [copy review](editorial.md), add 18 original illustrations, revise sparse pages and repeat the spread, duplication, sheet and printer checks. [Foundry #405](https://github.com/bruceamoser/deeds-of-legend-foundry/issues/405) tracks the wording.
 - [x] Build readers, handouts, KDP interiors and wraps, DriveThru interiors. [Reproduction and measurements](production.md).
-- [ ] Retrieve the requested DriveThru templates and finish wraps. Recheck account verification, printer validation and physical output before sale.
+- [x] Resolve [all 78 flags](remaining.md) under [1398](https://github.com/bruceamoser/deeds-of-legend/issues/1398). Retain 14 writing areas and check all 22 play aid pages against the old proof.
+- [x] Complete the [section review](sections.md), check opening lines, illustrations, spell spreads and numeric links, and rebuild both books.
+- [x] Retrieve the two matching Lightning Source jobs and fit the DriveThru wraps. Keep them separate from the KDP covers.
+- [x] Update both public samples in publisher commit 6d7732f. Confirm the live downloads, previews, Workshop and legacy links.
+- [ ] Recheck account verification, printer validation and physical output before sale. No paid order or retail activation without Bruce’s approval.
 - [x] Refresh site, both samples and worksheets. Test at 320, 390 and 1440 pixels and run all 47 site tests. Local publisher commit f740201.
 - [x] Bruce approved publication. Deployed publisher a6653ee. Verified the [live page](https://omniscientforge.com/deeds-of-legend/), Workshop, Resources, previous address, seven images and four downloads. All 15 sample and handout pages still match the final readers at 144 dpi.
 - [x] Keep book and site changes in separate repositories. No sales or paid orders.

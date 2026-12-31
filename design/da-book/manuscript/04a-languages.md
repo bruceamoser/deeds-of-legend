@@ -2,8 +2,7 @@
 
 Give languages places to live. A river port may speak three, while a remote valley
 uses a local language and a handful of trade phrases. An old bridge may carry a
-warning in a language nobody nearby reads. These details invite the heroes to
-listen, find help and form relationships.
+warning in a language nobody nearby reads. Who on the far bank can read it?
 
 Use the shared language list as a ready starting point. You do not need to invent
 a family tree of every language before the first session. Decide what the party
@@ -71,9 +70,8 @@ that problem and its consequences. A Knowledge roll does not confer an unknown
 language. Where a task supports progress, use the existing procedure and the
 applicable card rather than inventing a separate translation die.
 
-An interpreter has knowledge, motives and limits like any other person. Establish
-what they can actually translate. Routine honest interpretation needs no second
-roll for every sentence. If deception or misunderstanding matters, show evidence
+Decide what the interpreter can translate and what they want in return. If they
+translate ordinary speech honestly, skip the extra rolls. If deception or misunderstanding matters, show evidence
 and use the normal player-roll rules. Never replace a card's explicit shared-language
 requirement with an unannounced exception.
 
@@ -113,7 +111,5 @@ If your campaign grants fluency through study, tell players what it takes and
 when to record the new language. A translation, a tutor's help or a temporary
 spell can make a language useful before a character learns it.
 
-Keep the reward visible. A letter understood, a name pronounced correctly or a
-conversation without an intermediary can show the benefit more clearly than an
-extra modifier. Languages give your world voices; the rules need only make those
-voices usable at the table.
+When the heroes return to the marsh, hand the reader of Reed Speech the ferryman’s
+account. This time they can tell the others which boat crossed after sunset.

@@ -1,10 +1,9 @@
 # Playing the Game
 
-A drawn blade changes the conversation. A broken bridge changes the journey. The
-rules help you decide what those changes mean when timing, danger and the choices
-of several characters meet.
+The watchman draws his blade. Do you draw yours, call for help or slip past him
+while he’s watching your companion?
 
-Begin with what your hero is doing. You can use a learned ability, take a universal
+Tell the DA what your hero does. You can use a learned ability, take a universal
 action, or describe something the situation makes possible. The DA establishes the
 circumstances and calls for a roll only when uncertainty has consequences.
 
@@ -262,7 +261,7 @@ If you use the effect, choose the Slide path or where to stop a Push or Pull.
 Follow any restrictions printed in the effect. A Push or Pull changes elevation
 only if its effect allows it. A creature thrown by an ability follows that ability's
 directions. You can stop before using the full distance. Collision damage occurs
-only if the target actually hits something.
+only if the target hits something.
 
 Apply **Stability** once to the initial target, reducing the available forced
 movement to a minimum of 0. Stability is normally 0. Use the highest explicit

@@ -98,6 +98,8 @@ def render(s,p,skip=True,tablefont=9.3,wide=False,worksheet=False):
     elif n==5 and 'Injury' in hdr:widths=',widths:(28pt,1.2fr,1.5fr,1.4fr,24pt)'
     elif n==2:widths=',widths:(1fr,2fr)'
    if p.parent.name in ('creatures','summons'):widths+=',compact:true,pad:3pt'
+   if p.name=='04a-languages.md' and 'Existing entry' in hdr:widths+=',pad:10pt';tablefont=10.4
+   if p.name=='conditions.md':widths+=',pad:5.7pt';tablefont=9.8
    blank=',blank:true' if all(all(c=='[]' for c in r[1:]) for r in rows[1:]) else ''
    if worksheet and blank:
     widths=(',widths:(1fr,1.6fr)' if n==2 else ',widths:(1.35fr,1fr,1fr,1fr,1.3fr,1fr,1.05fr)')+',pad:10pt';tablefont=10
@@ -145,6 +147,7 @@ for src in M['chapters']:
  if scene:body.append(art(scene[0]+'.png',h=scene[1],fit='cover'))
  if n=='03a':
   body.append('#block(breakable:false)[#heading(level:2)[The crossing at a glance]\n'+art('crossing-routes.svg',h=290,caption='Connected locations. The service route lets the rescuers avoid the painted threshold.')+']\n')
+  body.append(art('bell-loft.png',h=211,fit='cover'))
   body.append('#pagebreak(weak:true)\n#heading(level:2)[The false toll: battle map]\n'+art('toll-yard.svg',h=440,caption='Starting positions are suggestions. Roll initiative normally if a fight begins.'))
   body.append('#map-notes[Reinforcements, routes and cover]\n')
   body.append('#pagebreak(weak:true)\n#heading(level:2)[The signal room: battle map]\n'+art('signal-room.svg',h=420,caption='The sentries guard the room. The stores alcove and rescue route remain outside that boundary.'))
@@ -203,13 +206,14 @@ for src in M['appendices']:
    # Shared ownership/precedence boilerplate belongs in this appendix's introduction.
    s2=re.sub(r'(?:\*\*Limits:\*\* )?Only creatures whose entries list this ability possess it\. Printed\s+(?:entry values and restrictions apply; no ability grants unlisted actions\.|limits apply\.)','',s2)
    cards.append('#reference-card('+q(name(p2))+','+q(key(p2))+')['+render(s2,p2)+']')
-  body.append('#reading-columns(('+','.join('['+c+']' for c in cards)+',))\n')
+  body.append('#reading-columns(reference:true,('+','.join('['+c+']' for c in cards)+',))\n')
   body.append(art('bellow.png',h=226,fit='cover'))
  if letter=='C':
   rows=[]
   for src2 in sorted(M['summons'],key=lambda s:(assemble.field(assemble.read(s),'Eligibility'),assemble.title(s))):
    p2=D/src2;rows.append([cref(p2),inline_text(assemble.field(p2.read_text(),'Eligibility')),'#pageref('+q(key(p2))+')'])
-  body.append(table(['Summoned form','Category / tier','Page'],rows,widths='(1fr,150pt,40pt)'))
+  body.append(table(['Summoned form','Category / tier','Page'],rows,widths='(1fr,150pt,40pt)').replace('#rule-table(','#rule-table(pad:4.45pt,'))
+  profiles=[]
   for src2 in M['summons']:
    p2=D/src2;s2=clean_editorial(p2.read_text())
    s2='\n'.join(l for l in s2.splitlines() if not l.startswith(('Main command: Main + Maneuver;','**Summoned form — player reference.**')))
@@ -221,7 +225,10 @@ for src in M['appendices']:
    match=re.search(r'(\| Attack \|.*?)(?=\n\n)',rest,re.S)
    if not match:raise ValueError('Summon missing attack table: '+src2)
    acts=match[1];details=rest.replace(acts,'',1)
-   body.append('#creature('+q(name(p2).replace(' (CV',' — Summoned (CV'))+','+q(key(p2))+',['+render(pre,p2)+'],['+render(acts,p2,wide=True,tablefont=8.8)+'],('+','.join('['+c+']' for c in chunks(details,p2))+',))\n')
+   profiles.append('#creature(room:room,'+q(name(p2).replace(' (CV',' — Summoned (CV'))+','+q(key(p2))+',['+render(pre,p2)+'],['+render(acts,p2,wide=True,tablefont=8.8).replace('pad:3pt','pad:3pt + room*0.7pt').replace('font-size:8.8pt','font-size:8.8pt + room*0.32pt')+'],('+','.join('['+c+']' for c in chunks(details,p2))+',))\n')
+  for i in range(0,len(profiles),2):
+   pair=profiles[i:i+2]
+   body.append('#pagebreak(weak:true)\n#summon-pair(room=>['+''.join(pair)+'],count:'+str(len(pair))+')\n')
   body.append(art('chains.png',h=336,fit='cover'))
  if letter=='D':
   body.append('#pagebreak(weak:true)\n#set page(fill:paper)\n')
@@ -244,7 +251,7 @@ for label,sorter in [('Name',lambda r:r['name']),('CV',lambda r:(r['cv'],r['name
  body.append(('' if label=='Name' else '#pagebreak(weak:true)\n')+'#heading(level:2)[By '+label+']\n')
  rows=[[cref(r['p']),str(r['cv']),'#pageref('+q(key(r['p']))+')'] for r in sorted(records,key=sorter)]
  # Divide into short tables; ordinary reading flow packs and balances columns.
- tables=[table(['Creature','CV','Page'],rows[i:i+32],widths='(1fr,25pt,27pt)',font=10.6).replace('#rule-table(','#rule-table(pad:5.2pt,') for i in range(0,len(rows),32)]
+ tables=[table(['Creature','CV','Page'],rows[i:i+32],widths='(1fr,25pt,27pt)',font=10.6).replace('#rule-table(','#rule-table(pad:5.2pt,' if label=='Name' and i<64 else '#rule-table(pad:5.85pt,') for i in range(0,len(rows),32)]
  body.append('#reading-columns(('+','.join('['+t+']' for t in tables)+',))\n')
 body.append('#set text(size:10.2pt)\n')
 for field,title in [('family','Family'),('habitat','Habitat'),('role','Role')]:
@@ -272,11 +279,13 @@ if opts.compile:
   raise ValueError('Missing page references: '+str(sorted(ref_keys-folios.keys())))
  common+=['--input','folios='+json.dumps(folios,separators=(',',':'))]
  subprocess.run([typst,'compile',*common,str(BOOK/'book.typ'),str(raw)],check=True)
- metadata={}
+ # All four audits must observe exactly the same layout.
+ queries=[]
  for tag in ['art-placement','card-size','card-edge','summon-marker']:
   value='it.value' if tag=='card-size' else 'it.value + (page:it.location().page(),)'
-  result=subprocess.check_output([typst,'eval',*common,'--in',str(BOOK/'book.typ'),f'query(<{tag}>).map(it => {value})'],text=True)
-  metadata[tag]=json.loads(result)
+  queries.append(f'{tag}:query(<{tag}>).map(it => {value})')
+ result=subprocess.check_output([typst,'eval',*common,'--in',str(BOOK/'book.typ'),'('+','.join(queries)+')'],text=True)
+ metadata=json.loads(result)
  final_folios={e['key']:e['page'] for e in metadata['card-edge'] if e['edge']=='start'}
  if folios!=final_folios:
   raise ValueError('Printed reference pages differ from final card positions')
