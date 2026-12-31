@@ -24,4 +24,6 @@ Publication polish [1396](https://github.com/bruceamoser/deeds-of-legend/issues/
 - [ ] Recheck account verification, printer validation and physical output before sale. No paid order or retail activation without Bruce’s approval.
 - [x] Refresh site, both samples and worksheets. Test at 320, 390 and 1440 pixels and run all 47 site tests. Local publisher commit f740201.
 - [x] Bruce approved publication. Deployed publisher a6653ee. Verified the [live page](https://omniscientforge.com/deeds-of-legend/), Workshop, Resources, previous address, seven images and four downloads. All 15 sample and handout pages still match the final readers at 144 dpi.
+- [x] Verify both private itch.io drafts with the approved covers, updated credits, separate printable sheets and three sample spreads per book. Verify the $18 and $20 standalone PDF prices on both itch.io and DriveThruRPG.
+- [ ] Before launch, check the DriveThru digital files and decide whether to offer print buyers a discounted PDF. Keep sales disabled pending Bruce’s approval.
 - [x] Keep book and site changes in separate repositories. No sales or paid orders.

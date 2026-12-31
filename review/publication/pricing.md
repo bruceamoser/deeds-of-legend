@@ -1,4 +1,4 @@
-# Deeds of Legend · US softcover pricing
+# Deeds of Legend · US softcover and PDF pricing
 
 Checked December 31, 2026 for publication April 2, 2027. Bruce asked for about $7 a book using the Galaxies pricing method. With equal sales through Amazon.com and DriveThruRPG, **$45 for the Player’s Book and $50 for the Dungeon Architect’s Guide & Bestiary** yield about **$14.01 on the $95 pair**, or about $7 per book. A pair sold on Amazon.com earns $11.16, compared with $16.85 on DriveThruRPG. Buyers pay any applicable shipping and tax separately.
 
@@ -35,3 +35,19 @@ Both books use premium color, white stock, 8½ × 11 inch trim and perfect bindi
 | [Dungeon Crawl Classics RPG](https://tabletopbookshelf.com/products/dungeon-crawl-classics-rpg) | $29.95 | 470+ | 11 × 9 × 1 in listed exterior dimensions | Black and white softcover |
 
 The pair sits above these listings. The smaller books use substantially less paper per page. Dungeon Crawl Classics is close in size but uses monochrome interiors. At $39 the Guide would earn $0.65 on DriveThru and fall $1.92 short of covering Amazon printing. Premium color on Letter stock drives that difference.
+
+## Digital editions
+
+Bruce approved whole-dollar US prices on December 31, 2026. Both stores show the same standalone prices. Each itch.io draft includes the reader PDF, a separate four-page printable file and three sample spreads. The two books cost $38 if bought separately.
+
+| PDF draft | Reader pages | US price | itch.io estimate | DriveThru estimate | Equal mix |
+|---|---:|---:|---:|---:|---:|
+| [Player’s Book](https://itch.io/game/edit/5869300) | 243 | $18 | $15.38 | $11.70 | $13.54 |
+| [Dungeon Architect’s Guide & Bestiary](https://itch.io/game/edit/5869301) | 303 | $20 | $17.12 | $13.00 | $15.06 |
+| Both, two transactions | 546 | $38 | $32.50 | $24.70 | $28.60 |
+
+The account gives [itch.io](https://itch.io/docs/creators/payments) 10%. The estimates also deduct typical US processing of 2.9% plus $0.30 per transaction. [DriveThru’s non-exclusive agreement](https://help.drivethrupartners.com/hc/en-us/articles/12780816206871-Exclusive-vs-Non-Exclusive-Partner-Accounts) pays 65% of the PDF price. Figures exclude tax, payout charges, exchange fees, refunds, discounts and tips. Equal mix assumes half of sales through each channel.
+
+Neon Relic’s 157-page PDF is $18 on both stores. For comparison, [Pathwarden](https://ghost-spark.itch.io/pathwarden) lists at $14.99 and [Crowns 2nd Edition](https://ward-against-evil.itch.io/crowns-2e) at $15. The Deeds Player’s Book matches Neon Relic’s price. The Guide adds 60 pages over the Player’s Book and includes 192 illustrated creatures.
+
+DriveThru records 605886 and 605887 remain private. The separate print add-on fields still show $0.00. Confirm a print and PDF offer before enabling the formats together.
