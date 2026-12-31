@@ -14,7 +14,7 @@ and the Great Library visual style.
 - `../rules/languages.md`: shared language reference; `manuscript/04a-languages.md` adds worldbuilding guidance.
 - `../rules/conditions.md` and `../rules/wounds.md`: conditions and descriptive scar prompts.
 - `../bestiary/art/manifest.json`: unique portraits for all creatures, with stable VTT references.
-- `book.typ`, `template.typ`, `cover.typ`: title pages, layout and cover.
+- `book.typ`, `template.typ`, `../publication/covers.typ`: title pages, layout and cover.
 - `draw_diagrams.py`, `art/`: five editable adventure maps and rules diagrams.
 
 Creature cards keep defenses together and show player-defense outcomes, damage
@@ -47,4 +47,4 @@ compression preserves text, page count and links.
 Review rendered pages as well as automated checks. See [PDF review record](pdf-review.md),
 [art direction](art-plan.md) and [research references](references.md). Structural
 checks do not certify encounter balance. CV and encounter budgets are playtest
-estimates. This is a digital playtest edition, not a printer-certified PDF/X file.
+estimates. See the [production notes](../../review/publication/production.md) for separate reader and softcover builds.

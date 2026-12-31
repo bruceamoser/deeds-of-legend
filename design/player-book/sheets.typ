@@ -11,9 +11,9 @@
     table.header(..head.map(h=>table.cell(fill:ivory,strong(h)))),
     ..range(count*head.len()).map(i=>[]))
 }
-#let sheet-title(subtitle) = grid(columns:(45pt,1fr,110pt),gutter:10pt,
- image("art/dol-crest.png",height:50pt),
- [#text(font:"Almendra",size:25pt,weight:"bold")[Deeds of Legend]#linebreak()#text(font:"Cinzel",size:10pt,subtitle)],
+#let sheet-title(subtitle) = grid(columns:(78pt,1fr,110pt),gutter:10pt,
+ image("art/dol-crest.png",width:76pt,height:50pt,fit:"contain"),
+ [#text(font:"Almendra",size:25pt,weight:"bold")[Deeds of Legend]#v(6pt)#text(font:"Cinzel",size:10pt,subtitle)],
  [#field("LEVEL",height:25pt)#v(3pt)#field("PLAYER",height:25pt)])
 #let page-sheet(body) = {
  pagebreak(weak:true)
@@ -54,7 +54,7 @@
  #sheet-title("Training & abilities")
  #v(8pt)#grid(columns:(2fr,1fr),gutter:7pt,field("CHARACTER NAME"),field("SAVED DP"))
  #strip("Disciplines")
- #rows(([DISCIPLINE],[PATH],[LEARNED STEP],[DP PAID / GRANT]),(2fr,40pt,1fr,1.5fr),10,height:17pt)
+ #rows(([DISCIPLINE],[PATH],[LEARNED STEP],[DP PAID / GRANT]),(1.4fr,1.5fr,1fr,1.1fr),10,height:17pt)
  #strip("Learned abilities & class signatures")
  #rows(([ABILITY],[LEVEL],[ACTION],[REQUIREMENTS / PAGE]),(2fr,35pt,70pt,1.5fr),14,height:16pt)
  #strip("Ancestry traits & other lasting benefits")

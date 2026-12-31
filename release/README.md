@@ -1,8 +1,9 @@
 # Starter-kit releases
 
 Every starter-kit release includes **both** the Player’s Book and the Dungeon
-Architect’s Guide & Bestiary. Version and edition date live in `version.json`;
-both title pages read that file. Git history holds previous sources, and GitHub
+Architect’s Guide & Bestiary. The internal bundle version and build date live in `version.json`.
+Both books read their first-edition metadata from `design/publication/edition.json`.
+See [softcover production](../review/publication/production.md) for separate print files. Git history holds previous sources, and GitHub
 Releases hold published downloads. Do not keep archived editions in the source tree.
 
 ## Build and package
@@ -19,9 +20,9 @@ TYPST=/path/to/typst python3 scripts/build_starter_kit.py
 The script runs current-source audits, assembles and builds both books, checks PDF
 coverage, links and source freshness, and creates `dist/v<version>/` containing:
 
-- `Heroes-of-Legend-Players-Book.pdf`
-- `Heroes-of-Legend-DA-Guide-and-Bestiary.pdf`
-- `Heroes-of-Legend-Starter-Kit-v<version>.zip` (both PDFs, README and verification files)
+- `Deeds-of-Legend-Players-Book.pdf`
+- `Deeds-of-Legend-DA-Guide-and-Bestiary.pdf`
+- `Deeds-of-Legend-Starter-Kit-v<version>.zip` (both PDFs, README and verification files)
 - `manifest.json` (version, source commit, dirty flag, page counts and PDF hashes)
 - `SHA256SUMS.txt`
 

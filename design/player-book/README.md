@@ -12,7 +12,7 @@ Great Library palette. The PDF is `output/heroes-of-legend-players-book.pdf`.
 - `../rules/languages.md`: shared language rules and choices, also included in the DA book.
 - `../rules/wounds.md`: descriptive scar prompts.
 - `template.typ`: typography, page furniture, ability headers, tables and callouts.
-- `book.typ`, `sheets.typ`, `cover.typ`: assembly, printable sheets and approved cover.
+- `book.typ`, `sheets.typ`, `../publication/covers.typ`: assembly, printable sheets and approved cover.
 - `art/interior/`: generated illustrations and discipline symbols; full-resolution masters.
 - `art/interior-prompts.json` and `art/revision-prompts.json`: saved generation prompts.
 - `ability-summaries.json`: authored one-line directory descriptions, keyed by card ID.
@@ -83,7 +83,7 @@ Generated files and PDFs are ignored build artifacts. Use the
 always includes this book and the Dungeon Architect’s Guide & Bestiary.
 See [QA report](qa-report.md) for validation and [current rules](decision-log.md)
 for important cross-references. Rendered-page review remains required after layout
-changes; this digital playtest edition is not a print-production certification.
+changes. See the [softcover proof instructions](../../review/publication/production.md) before preparing print files.
 
 
 Each of the 29 spellbooks occupies one even/odd facing spread. The colored list

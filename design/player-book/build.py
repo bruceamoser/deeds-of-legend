@@ -161,8 +161,11 @@ def render(s,p,base=2,skip_title=True):
     elif x.type=='inline':row.append('['+inline(x.children,p)+']')
     elif x.type=='tr_close':rows.append(row)
     i+=1
+   if p.parent.name=='characters' and len(rows[0])==6:
+    rows=[['[Attribute]','[Score]']]+[list(pair) for pair in zip(*rows)]
    n=len(rows[0]);head='('+','.join(rows[0])+',)';rr='('+','.join('('+','.join(r)+',)' for r in rows[1:])+',)'
    widths=''
+   if p.parent.name=='characters':widths=', pad: 4pt, font-size: 9.5pt, widths: ('+','.join(['1fr']+['auto']*(n-1))+')'
    if p.name=='summon-choices.md':widths=', pad: 2pt, font-size: 8.5pt, widths: (27pt, 1.3fr, 1fr)'
    if p==DESIGN/'class.md' and n==4:widths=', pad: 4pt, font-size: 10pt, widths:(1fr,1.2fr,70pt,1.3fr)'
    if p.parent.name=='classes' and n==3:widths=', pad: 4pt, font-size: 10pt, widths:(45pt,1fr,1.4fr)'
@@ -184,7 +187,14 @@ def doc(p,kind='entry',wide=False,break_before=False):
   text='#catalog-card('+q(name(p))+','+q(key(p))+', icons: '+icons+')['+render(s,p)+']\n'
  else:
   text='#entry('+q(name(p))+','+q(key(p))+')\n'+render(s,p)
- if kind=='character': text='#block[\n#set par(leading:.32em,spacing:.5em)\n'+text+']\n'
+ if kind=='character':
+  first,second=s.split('## Your learned techniques',1)
+  text=('#[\n#set text(size:11.5pt)\n#set par(leading:.43em,spacing:.6em)\n'
+        '#entry('+q(name(p))+','+q(key(p))+')\n#v(8pt)\n'+reading(first,p)+
+        '#record-space(("Current HP", "Current SP", "Grit left", "First aid"),"Conditions, death marks and scars")\n'
+        '#pagebreak()\n#text(font:"Cinzel",size:15pt,weight:"bold",'+q(name(p).split(' —')[0])+')\n#v(10pt)\n'+
+        reading('## Your learned techniques'+second,p)+
+        '#record-space(("Coins", "Bulk", "Left hand", "Right hand"),"Supplies and equipment changes")\n]\n')
  if kind=='path': text='#block(breakable: false)[\n'+text+']\n'
  return prefix+(text if wide else '#twocol[\n'+text+']\n')
 def card(p):
@@ -234,7 +244,7 @@ def manuscript(filename,n,title,artbrief=None):
   v+='#illustration("welcome", height:93pt, fit:"cover")\n'
   v+='#twocol[\n#set par(leading:.28em,spacing:.4em)\n#show heading.where(level:3): it=>block(above:5pt,below:3pt,text(size:11.5pt,weight:"bold",fill:forest,it.body))\n'+render(chapter,p)+']\n'
  elif filename=='05-disciplines.md':
-  v+=reading(p.read_text(),p)+'#illustration("fields-of-study",height:265pt)\n'
+  v+=reading(p.read_text(),p)+'#illustration("fields-of-study",height:360pt)\n'
  elif filename=='09-abilities.md':
   v+=reading(p.read_text(),p)+'#tail-art("learned-relics")\n'
  elif filename=='11-summons.md':
@@ -395,11 +405,11 @@ parts.append(hp_reference())
 parts.append(sp_reference())
 parts.append(coin_reference())
 parts.append(section('3','Ancestry, Culture and Background'))
-parts.append('#heading(level:2)[Ten peoples, side by side]\nUse the lineup to compare the ten ancestries when choosing your hero’s height and build.\n\n#illustration("ancestry-lineup",height:265pt)\n#text(size:10pt)[Left to right: Human, High Elf, Wood Elf, Hill Dwarf, Deep Dwarf, Halfling, Tallfolk, Gnome, Goblin and Oath-Bound.]\n#pagebreak(weak:true)\n')
+parts.append('#heading(level:2)[Ten peoples, side by side]\nUse the lineup to compare the ten ancestries when choosing your hero’s height and build.\n\n#illustration("ancestry-lineup",height:198pt)\n#text(size:10pt)[Left to right: Human, High Elf, Wood Elf, Hill Dwarf, Deep Dwarf, Halfling, Tallfolk, Gnome, Goblin and Oath-Bound.]\n#v(9pt)\n')
 
 ancestry_intro=BOOK/'manuscript/intro-ancestry.md'
 record(ancestry_intro,'section')
-parts.append('#metadata('+q(key(ancestry_intro))+')<'+key(ancestry_intro)+'>\n'+reading(ancestry_intro.read_text(),ancestry_intro)+'#illustration("origins", height: 250pt, fit: "cover")\n')
+parts.append('#metadata('+q(key(ancestry_intro))+')<'+key(ancestry_intro)+'>\n'+reading(ancestry_intro.read_text(),ancestry_intro))
 for a in ANC_NAMES:
  p=DESIGN/'ancestries'/f'{a}.md'
  record(p,'ancestry')
@@ -441,6 +451,7 @@ parts.append(manuscript('06-playing.md','6','Playing the Game','Overhead square-
 for shared,kind in [('vision.md','vision-reference'),('ancestry-procedures.md','ancestry-reference')]:
  p=DESIGN/'rules'/shared;record(p,kind)
  parts.append('#entry('+q(name(p))+','+q(key(p))+')\n'+reading(clean(p),p))
+parts.append('#tail-art("origins")\n')
 parts.append(manuscript('07-adventure.md','7','Beyond the Battlefield','An adventuring company shares a riverside camp with travelers; one mends a rope, one bargains, one watches the forest.'))
 p=DESIGN/'rules/languages.md';record(p,'language-reference')
 parts.append('#entry("Languages",'+q(key(p))+')\n'+reading(clean(p),p))
@@ -467,6 +478,7 @@ parts.append(summon_roster())
 for p in sorted((DESIGN/'bestiary/summons').glob('*.md'),key=name):parts.append(summon_card(p))
 parts.append(section('12','Scars and Survival'))
 p=DESIGN/'rules/wounds.md';record(p,'scar-reference');parts.append('#metadata('+q(key(p))+')<'+key(p)+'>\n'+render(clean(p),p,base=1))
+parts.append('#tail-art("wounds")\n')
 parts.append(section('13','Ready-to-Play Heroes'))
 parts.append('#twocol[These six level-1 heroes show complete creation, including their starting DP and paid equipment. Use one as written or follow its ledger as an example. A changed choice must still meet requirements. Lira is an archer built as a Blade; the Warden provides another route to a wilderness-focused hero.]\n')
 hero_intro=(DESIGN/'characters/README.md').read_text()
@@ -479,11 +491,12 @@ for p in sorted((DESIGN/'characters').glob('*.md'),key=name):
 parts.append(manuscript('14-reference.md','14','Table References'))
 parts.append('#include "../sheets.typ"\n')
 for tier,title in [('Universal','Basic action index'),('1','Level 1 signature index'),('3','Level 3 signature index'),('7','Level 7 signature index')]:
- parts.append(('#pagebreak(weak:true)\n' if tier=='Universal' else '')+'#heading(level:2,'+q(title)+')\n')
+ parts.append(('#pagebreak(weak:true)\n' if tier in ('Universal','3') else '')+'#heading(level:2,'+q(title)+')\n')
  entries=[]
  for c in sorted((c for c in card_records if c['tier']==tier and (tier=='Universal' or c['type']=='Signature')),key=lambda x:x['name'].casefold()):
   entries.append('#block(breakable:false)[#set text(size:9pt)\n#grid(columns:(1fr,23pt),gutter:5pt,[#xref('+q(c['key'])+')[#strong[#text('+q(c['name'])+')]]#linebreak()#text(size:8pt)['+c['requirements']+']],align(right)[#pageref('+q(c['key'])+')])]\n')
- parts.append(flow(entries,gap='1.5pt'))
+ parts.append(flow(entries,gap='2.7pt'))
+parts.append('#include "../spell-index.typ"\n')
 (GEN/'body.typ').write_text(''.join(parts))
 manifest={'included':included,'cards':card_records,'internal_links':links,'external_design_references_rendered_as_text':sorted(excluded),'expected':{'ability':len(card_records),'ancestry':10,'trait':50,'vision-reference':1,'ancestry-reference':1,'culture':18,'background':34,'class':10,'discipline':0,'path':0,'equipment':45,'recipes':10,'summon':73,'character':6}}
 manifest['presentation_sources']=[{'path':rel(p),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in [BOOK/'ability-summaries.json',BOOK/'art/ancestry-expansion-prompts.json',BOOK/'art/ancestry-lineup-prompt.json',ROOT/'release/version.json',BOOK/'book.typ',DESIGN/'publication.typ']]
