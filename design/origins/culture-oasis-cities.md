@@ -1,6 +1,7 @@
 # Oasis Cities
 
-*Water is hospitality, memory and responsibility. Every caravan brings another version of the world.*
+*When a caravan arrived, you passed water down the line. By the time you got the
+cup back, you’d heard all the news from the next city.*
 
 *Whose well did your family help keep?*
 

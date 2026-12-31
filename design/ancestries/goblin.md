@@ -4,13 +4,15 @@
 
 Goblins are small, quick-bodied people with prominent ears and alert, expressive faces. For generations, orcs enslaved them, and outsiders learned to associate goblins with the cruelty of those who held them. Freedom did not immediately erase that reputation. It did give goblins the chance to build lives whose purpose was their own.
 
-Many now seek a place through useful work, trade, exploration and the steady proof of being a reliable neighbor. Resourcefulness honed under deprivation can become skilled repair, careful husbandry or a gift for seeing value where others see rubbish. Cooperation can become friendship and enterprise rather than a necessity of survival.
+Goblins who once had to make do with scraps can often spot a sound hinge in a heap
+of rusted iron. Some make a living repairing tools or raising livestock. Friends
+who once depended on each other for survival may now keep a shop together.
 
 A goblin adventurer may want to support a community, win recognition or discover what freedom feels like beyond familiar roads. Others were born free and have never seen an orc.
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +1 at creation and per level; base Speed 5; Size Small.
 

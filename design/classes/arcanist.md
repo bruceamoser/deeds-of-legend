@@ -1,10 +1,13 @@
 # Arcanist
 
-*You study the impossible until your hands can give it a shape the world must briefly accept.*
+*How did they cast that spell from behind a closed door?*
 
 A thread of ash climbs the stair against the draft. You hold up a hand and the company stops. Someone has worked magic here. The ash is going to show you where they stood.
 
-An Arcanist asks what a spell can do in this particular room, with these people in it. An elemental working might change the ground under a fight. A careful ritual might be the answer to a door the company would rather leave intact. Bent Trajectory lets an attack come from an unexpected angle. Study the Pattern suits a reader of workings, and Deliberate Spark is for the caster who sees an advantage in moving friends and foes a little farther apart.
+A spell you know by heart may take some thought in a crowded room. Bent Trajectory
+lets you choose where your spell attack starts. Study the Pattern can tell you
+what a spell already at work is doing. Deliberate Spark pushes everyone near the
+spark, including you. Mind where you’ll land.
 
 You might savor a clean diagram or love the apprentice who asks the awkward question. What magical shortcut do you refuse to take? What impossible thing would make you put your notes down and try it anyway?
 

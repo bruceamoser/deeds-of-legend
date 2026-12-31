@@ -9,22 +9,20 @@ its appearance, name or allegiance may be enough. If you change its mechanics,
 record the new values explicitly and review its CV as an estimate. A renamed
 creature should not acquire hidden abilities during the fight.
 
-## Build the table experience first
+## How does it fight?
 
 Write a short description of the creature itself, then choose one recognizable
 combat behavior. A predator separates prey; a sentinel holds a route; a spirit
 makes approaching it unsettling. Select printed actions that express that behavior.
 Give the heroes signs and counterplay they can discover.
 
-Add another action only when it creates a useful choice. A bite that does exactly
-what the claw does adds reading without changing a decision. A bite that holds a
-target, at the cost and restrictions of grappling, can change the fight. Do not
-grant every creature a complex suite merely because the book has room.
+If a bite does exactly what a claw does, pick one. If the bite lets the creature
+grab its prey, you have a reason to keep both. Include the costs and restrictions
+of grappling.
 
-Use the normal action economy. Mark each ability Main, Maneuver, Reaction or Passive;
-print its trigger, target, range, shape, outcomes, duration and limits as applicable.
-A powerful breath can be a Main Action with a printed use restriction. “Procedure:
-Breath” is not an action cost.
+Mark each ability Main, Maneuver, Reaction or Passive. Give its trigger, target,
+range, shape, outcomes, duration and limits as applicable. If a dragon spends its
+Main Action to breathe fire, say so and tell the DA how often it can do it.
 
 ## Fill the card completely
 
@@ -39,15 +37,14 @@ Breath” is not an action cost.
 | Adventure use | Signs, purpose, tactics, retreat, counterplay, habitat and loot |
 | Summoning | Explicit eligibility and separate profile, or ineligible |
 
-Armor DR is physical resistance. The list repeats that number for clarity; it does
-not add another reduction. Use Boons and Banes for Evasion and Threat, not a new
-target number or an unexplained signed statistic. Nonzero Stability needs an explicit
-grant and remains capped at 3.
+Enter Armor DR again under Physical resistance. Apply that reduction once. Write
+Evasion and Threat in Boons or Banes. For Stability above 0, name the ability or
+item that grants it. Stability can’t exceed 3.
 
-Write DA attacks in defense order. If an attack produces 2/4/6 on Weak/Standard/Strong
-attacker outcomes, its ordinary defense table reads 6/4/2. Reverse the whole outcome,
-including conditions and displacement, not just the damage. Store the player-facing
-version for any eligible summon and check both against each other.
+List DA attacks in defense order. An attack that deals 2/4/6 on
+Weak/Standard/Strong attack rolls deals 6/4/2 on Weak/Standard/Strong defense
+rolls. Move the conditions and displacement with the damage. For a summon, check
+the player’s attack results against the DA’s defense results.
 
 ## Adapt a monster ability
 
@@ -60,7 +57,7 @@ profile must restrict activity to paid commands, remove independent Reactions an
 state its own allowed actions. Being a spirit does not automatically grant movement
 through walls; being a construct does not automatically grant every condition immunity.
 
-## Estimate CV transparently
+## Estimate CV
 
 To compare a creature you create to the bestiary, estimate **CV = ceiling(3 × sqrt(E × O) × U)**,
 minimum 1. Use the result alongside your judgment of the encounter.
@@ -85,28 +82,28 @@ several ways to help its allies. You might use 1.70–1.85 for a creature with
 several consequential Maneuvers and Reactions. Record your reasoning so you can
 adjust the estimate after the encounter.
 
-If a creature deals no direct damage, this formula cannot establish its contribution
-by multiplying by zero. Evaluate it in the mixed encounter it supports. Area damage,
-healing, repeated control and unreachable firing positions also need explicit tests.
-Do not disguise their uncertainty behind a precise-looking CV.
+If the creature deals no direct damage, the formula gives you no useful estimate.
+Try it alongside the creatures it helps. Test how much difference it makes when it
+can hit several heroes, heal allies, keep a hero pinned or fire from a ledge the
+heroes can’t reach.
 
-## Test the choice the creature creates
+## Try the encounter
 
 First run the creature with ordinary companions and modest terrain against actual
 characters. Record their cards, defenses, supplies and tactics. Test a stronger
 terrain advantage separately. If the creature has a counter, record whether players
 could discover it and whether using it was worthwhile.
 
-Look beyond total damage. A creature can be numerically survivable and unpleasant
-because it removes too many turns. Another can die quickly but create a memorable
-rescue or movement puzzle. Revise the action or situation responsible instead of
-raising all numbers until the fight lasts longer.
+Count how many turns each player spent unable to act. If a hero sat out most of
+the fight, look at the ability that kept them there. If the heroes killed the
+creature quickly but had to scramble to rescue a friend, the encounter may have
+gone just as you hoped.
 
-For a new summon, also test command affordability, the initial free command, tether
-pressure and the cost of replacing a lost form. Check that uncommanded forms provide
-no active scouting, alerts or attacks and disappear at the end of a controller's
-turn in which they received no command. A summoned healer charges its controller;
-the form cannot receive healing. These restrictions are part of its actual play value.
+For a summon, try the initial free command. What can the controller afford to do
+on later turns? How often does the tether break, and what does it cost to replace
+the form? A summon without a command can’t scout, warn anyone or attack. It
+disappears at the end of the controller’s turn. The controller pays for any
+healing the summon casts. The summon itself can’t receive healing.
 
 After a change, check the creature's outcomes and update its CV estimate.
 Compare the estimate with what happened at the table.

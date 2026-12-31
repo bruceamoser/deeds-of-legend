@@ -4,12 +4,13 @@
 
 Humans have no single stature, complexion or way of making a home. A short life beside the elder peoples can give an ordinary season an urgent importance: learn the trade, mend the friendship, see what lies beyond the ridge. Some make roots; others make roads between the places they love.
 
-Adaptability takes many forms. One human gathers languages and acquaintances; another learns by failing until a stubborn problem yields. Neither ambition nor restlessness is compulsory. A human hero may want a quiet life enough to undertake a dangerous journey to protect it.
+One human gathers languages and acquaintances. Another keeps coming back to a
+stubborn problem until it yields. A human hero may want a quiet life enough to
+undertake a dangerous journey to protect it.
 
 ## Rules
 
-Choose two of the five traits below. These are invitations to a familiar fantasy,
-not a required personality. Any ancestry may grow up in any culture.
+Choose two of the five traits below.
 
 **Starting values:** HP contribution +2 at creation and per level; base Speed 6.
 

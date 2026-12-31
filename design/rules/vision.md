@@ -1,6 +1,7 @@
 # Vision and perception
 
-Light and perception determine what a hero can observe and target. An ability grants the sense, rating or range it names; use the shared definitions here to resolve it.
+Check the light where your target stands. If you’re using a special sense, check
+its range and what it lets you detect.
 
 ## Light and sight
 
@@ -33,4 +34,6 @@ For example, a Deep Dwarf with The Stone Tells You can pinpoint a creature movin
 
 ## Other forms of perception
 
-Sonar, seismic, thermal and spiritual perception are distinct forms of perception. A named sense uses its own means of gathering information. Its rules state what it perceives and how that information supports observation and targeting; its granting ability supplies any printed range.
+Sonar, Seismic Vision, thermal senses and spiritual perception work differently.
+Check each ability to see what you can detect, how far away and whether you can
+aim at what you sense.

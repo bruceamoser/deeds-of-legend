@@ -32,7 +32,7 @@ Main command: Main + Maneuver; Maneuver command: Maneuver + movement. One comman
 |---|---|---|---|---|---|
 | Thorn-wrapped staff | Brawn | None | 2 physical damage. | 4 physical damage. Grappled 1. | 6 physical damage. Grappled 2. |
 
-**Thorn-wrapped staff:** One visible creature within 2 squares. The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.
+**Thorn-wrapped staff:** One visible creature within 2 squares. The holder suffers its own Grappled contribution. For this holder, keep only the higher result. Release freely; separation beyond reach, unconsciousness or death ends the hold.
 
 ## Maneuvers
 

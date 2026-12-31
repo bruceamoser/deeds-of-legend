@@ -1,6 +1,6 @@
 # Household Guard
 
-*Keeping a household safe meant knowing its people, not only its locks.*
+*You knew who came home late and which children could slip past you in the dark.*
 
 *Whose laughter could you recognize from the gate?*
 

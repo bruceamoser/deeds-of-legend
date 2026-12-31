@@ -1,6 +1,6 @@
 # Walled Communities
 
-*Your home knows the comfort of a gate and the danger of believing it solves everything.*
+*You knew the sound of the gate bolts sliding home. Some nights you had to run to get inside in time.*
 
 *Who always greeted you from the wall?*
 

@@ -33,7 +33,8 @@ Your sword's appearance is yours to invent; the attack describes what it accompl
 Attacks connect even on a Weak roll. Read the damage and any other effects for your result. A stronger result may push an enemy away, expose
 a weakness, leave them burning, or put an ally where they need to be.
 
-Healing and rest restore HP. If you survive a fall to 0 HP, you choose a scar. Any Grit you spent stays spent.
+Healing and rest restore HP. If you survive a fall to 0 HP, you choose a scar. It
+carries no mechanical penalty. Any Grit you spent stays spent.
 
 ## Learn one roll
 
@@ -85,7 +86,8 @@ time to sound the horn. A Standard or Strong result opens it now.
 **DA:** The catch tears loose. The span drops with a crack, giving you a route across.
 The rider lowers the horn and draws a blade instead.
 
-Oren chose the Force action. It told him to roll Brawn. Had the rider reached the horn first, the company would have crossed the bridge with reinforcements on the way.
+Oren rolled Brawn because he chose Force. Had the rider reached the horn first,
+the company would have crossed the bridge with reinforcements on the way.
 
 ## Using your abilities
 
@@ -97,7 +99,7 @@ something the book does not list, describe it to the DA so they can make a rulin
 
 Agree on the tone of the campaign and why your heroes travel together. Discuss what
 kinds of danger, injury and horror people want included or left offstage. Anyone can
-ask to pause a scene or change an uncomfortable detail. If you survive at 0 HP, you describe your scar. It carries no mechanical penalty.
+ask to pause a scene or change an uncomfortable detail.
 
 Choose names, something each hero wants, and a connection between companions. Decide
 how to share maps and record supplies. The DA should explain what your characters

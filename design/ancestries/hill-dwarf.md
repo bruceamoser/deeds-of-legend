@@ -6,11 +6,13 @@ Long ago, dwarven peoples took different roads. Some built their halls within mo
 
 Hill Dwarves are the broad, stocky surface people: solid limbs, strong backs, dense hair and faces weathered by forge heat, mountain wind or ordinary years of work. Their halls connect stone interiors to roads, daylight and neighboring communities. Deep Dwarves are their distant kin, but a stranger would seldom mistake one for the other.
 
-Endurance, craft and a lasting memory are familiar expressions of Hill Dwarf identity. A remembered debt may be a kindness worth returning as readily as an injury worth answering. A dwarf need not live in a mountain, work a forge or keep a grudge; the same steady body can belong to a sailor, gardener or traveling musician.
+A Hill Dwarf may remember a kindness for as long as a grudge. Years after you
+helped a dwarf on the road, you might find a place at their table or a berth on
+their ship.
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +3 at creation and per level; base Speed 5.
 

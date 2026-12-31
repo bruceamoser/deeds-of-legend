@@ -36,7 +36,7 @@ Main command: Main + Maneuver; Maneuver command: Maneuver + movement. One comman
 |---|---|---|---|---|---|
 | Potter's grip | Brawn | 1 Boon | 3 physical damage. | 6 physical damage. Grappled 1. | 9 physical damage. Grappled 2. |
 
-**Potter's grip:** One adjacent creature. The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.
+**Potter's grip:** One adjacent creature. The holder suffers its own Grappled contribution. For this holder, keep only the higher result. Release freely; separation beyond reach, unconsciousness or death ends the hold.
 
 ## Maneuvers
 

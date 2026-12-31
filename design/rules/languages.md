@@ -1,9 +1,8 @@
 # Languages
 
-A familiar greeting can open a door that gold cannot. An inscription can preserve
-an enemy's warning long after the enemy is dust. Languages tell you whom your hero
-can understand and which voices shaped their life. They do not determine ancestry,
-allegiance or character.
+Who taught you your first language? You may know the language of the people who
+raised you, the merchants you traded with or an enemy whose warnings you learned
+to read.
 
 
 ## Choose your languages
@@ -19,7 +18,7 @@ people speak where you grew up or traveled.
 If Common was your only home language, choose another ordinary language learned
 through neighbors, work or travel. Choose these starting languages for free alongside your culture and background.
 
-Apply explicit extra grants afterward. **A Foot in Two Worlds** lets a Human choose
+Then add any languages your traits or abilities give you. **A Foot in Two Worlds** lets a Human choose
 another ancestry, learn one language native to it and gain one trait from its trait
 list, while keeping Human base HP and Speed. A signed language is an ordinary
 language when the campaign uses it. Follow any explicit restriction on a grant.
@@ -32,9 +31,9 @@ rating, and attributes grant no automatic extra languages.
 
 ## Ordinary languages
 
-These are starting options, not a required history of the world. Their names
-describe familiar traditions; anyone raised among their speakers may learn them.
-Each row is one language unless it explicitly asks you to name a particular one.
+Use these names or choose ones that fit the campaign. Anyone who grows up among
+the speakers can learn their language. Each row gives one choice. Where a row
+covers several local languages, name the one you speak.
 
 | Language | Where you might learn or encounter it |
 |---|---|
@@ -47,15 +46,13 @@ Each row is one language unless it explicitly asks you to name a particular one.
 | Orc | Orc communities and their neighbors; border settlements, expeditions and oral histories. |
 | Giant | Giant communities and peoples who trade with them; landmarks, stone records and remembered journeys. |
 | Kobold | Kobold communities and their neighbors; tunnel works, workshops and trading posts. |
-| Harbor Cant | Multilingual ports and ship crews. A full local language, not universal knowledge of every sailor's slang. |
+| Harbor Cant | A local language spoken in multilingual ports and aboard ship. Slang varies from crew to crew. |
 | Way Sign | A complete signed language shared by participating communities. Communication requires sight and usable signing gestures. |
 
 ## Uncommon and ancient languages
 
-These languages are not included in an unrestricted *ordinary language* grant.
-Choose one only when a grant explicitly allows it or the DA makes it an ordinary
-option for the campaign before character creation. Their availability reflects
-the setting, not a higher numerical bonus.
+Choose one of these only if a rule specifically allows it or the DA adds it to the
+ordinary languages before character creation. Rarity gives no bonus.
 
 | Language | Where it becomes useful |
 |---|---|
@@ -66,10 +63,9 @@ the setting, not a higher numerical bonus.
 | Elemental | Speech used by elemental beings capable of language. It does not let you command fire, weather or an unintelligent elemental. |
 | Elder Tongue | Choose one named lost or ancient scholarly language. Different vanished civilizations need not share it. |
 
-A sacred text may be written in Common, Dwarven or any other language. “Sacred,”
-“scholarly” and “courtly” describe use, not automatic additional languages.
-Beasts' calls, a spirit's images and a construct's signal lights are forms of
-communication, not languages you gain by choosing a row in these tables.
+A priest might write a sacred text in Common or Dwarven. Mark the language you
+know, even if you use it only at court, in worship or in study. The choices here
+don’t teach you animal calls, a spirit’s images or a construct’s signal lights.
 
 ## Use languages at the table
 

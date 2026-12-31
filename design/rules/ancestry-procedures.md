@@ -1,12 +1,17 @@
 # Reach, defense and recovery
 
-Ancestry traits use the ordinary action, targeting and recovery procedures together with their printed grants.
+When you use an ancestry trait, follow the usual rules for actions, targets and
+recovery unless the trait says otherwise.
 
 ## Touch and object interactions
 
 Ordinary physical reach extends to an adjacent square. A touch ability is one whose rules or narrative require contact with its target. An ability’s printed adjacency requirement describes distance; its description establishes whether it uses physical contact.
 
-An explicit reach grant gives its printed distance for the interactions it names. Long Reach gives Tallfolk a range of 2 squares for object interactions and non-attack touch abilities. Use the ordinary action cost each time: picking up an object costs a Maneuver, and a touch ability spends its printed action and costs. Attack range follows the attack’s printed rules.
+Extra reach applies only to the uses the trait names. Long Reach gives Tallfolk a
+range of 2 squares for object interactions and non-attack touch abilities. Use the
+ordinary action cost each time: picking up an object costs a Maneuver, and a touch
+ability spends its printed action and costs. Attack range follows the attack’s
+printed rules.
 
 For example, a Tallfolk with Long Reach can pick up a key 2 squares away with a Maneuver, or use a healing touch ability on an ally 2 squares away. Each use follows its ordinary action cost.
 

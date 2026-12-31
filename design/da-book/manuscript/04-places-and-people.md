@@ -26,7 +26,7 @@ fungus garden; a beacon tower becomes a smuggler's signal post.
 | A lair | How does its inhabitant enter, feed and escape? What warns an approaching visitor? |
 | A refuge | Who offers shelter? What makes it safe now? What responsibilities accompany hospitality? |
 
-## Draw for decisions
+## Drawing your maps
 
 On a regional map, show routes, obstacles and recognizable landmarks. Exact miles
 are unnecessary when they do not affect a choice. If two routes differ in travel
@@ -38,8 +38,8 @@ and usable exits. Judge whether an obstruction protects the target from that
 attack. Partial cover gives the attacker 1 Bane. Heavy cover leaves a narrow
 attack path and gives the attacker 3 Banes. When the defender rolls, give them
 that many Boons instead. Apply cover once and use the usual Boon and Bane rules.
-A blocked path prevents the attack. Use the ability's targeting requirements
-to determine whether an unseen target can be targeted.
+A blocked path prevents the attack. If the attacker can’t see the target, check
+whether the ability allows them to aim another way.
 
 Give melee heroes approaches, ranged heroes sight lines, and movement abilities
 places to matter. Avoid filling every battlefield with the same waist-high walls.
@@ -48,28 +48,26 @@ choices before a creature takes its first turn.
 
 > **Example: the working mill.** The yard offers open movement. Sacks inside create
 > difficult terrain; the mill wall blocks sight entirely. A doorway provides an
-> attack path only where a target is visible through it. The wheel is machinery,
-> not automatically an extra creature with a turn. If it presents a hazard, define
-> that hazard's trigger and resolution before someone risks it.
+> attack path only where a target is visible through it. If the wheel can hurt
+> someone, decide what sets it in motion and what happens to anyone caught in it.
+> Resolve that hazard when it triggers. The wheel gets no turn of its own.
 
 ## People you can portray quickly
 
-Write four things for an important NPC: a recognizable detail, a current want, a
-useful piece of knowledge, and a boundary they hesitate to cross. Add a name and
-one relationship. You now have enough to answer most questions naturally.
+Give each important NPC a name and a connection to someone else. Jot down how the
+heroes will recognize them, what they want, what they know and where they draw the
+line.
 
 | NPC | At the table | What changes their mind |
 |---|---|---|
 | A keeper of a roadside shrine | Repairs travelers' straps while listening; wants the road safe. | A practical plan for the missing pilgrims matters more than flattery. |
 | A quarry foreman | Dust in every seam; knows where the newest tunnel broke through. | Will stop work if shown a real danger, but needs a way to pay the crew. |
-| A local broker | Remembers favors precisely; knows which goods are scarce. | Accepts a useful introduction or an agreed trade, not imaginary coin value. |
-| A young watch officer | Rehearses orders under their breath; fears being blamed. | Written evidence or a respected witness may resolve their uncertainty. |
+| A local broker | Remembers favors precisely and knows which goods are scarce. | Accepts a useful introduction or an agreed trade. |
+| A young watch officer | Rehearses orders under their breath and fears taking the blame. | Will listen to a respected witness or look at written evidence. |
 
-These descriptions do not grant abilities, resistances or skill modifiers. If an
-NPC needs a combat role, select a fitting existing creature card and describe the
-person around it. If their important noncombat task needs mechanics, record its
-attribute and applicable capability openly rather than inventing a hidden unbeatable
-score after the player acts.
+Use a suitable creature card if the NPC fights. These details give the NPC no
+extra abilities, resistances or skill modifiers. If a task outside combat needs a
+roll, tell the players which attribute and ability apply before they act.
 
 ## Factions with room to change
 
@@ -82,17 +80,15 @@ and paid wages. A shrine's custodians want the newly exposed burial chamber left
 undisturbed. Both may oppose a merchant who hides evidence of the breach. The
 heroes can help several people without accepting every demand from any one group.
 
-Keep a short record of what each group learns about the heroes. Information must
-travel. A distant faction does not automatically know a private decision made
-in a sealed room. If a messenger carries the news, that person becomes a useful
-part of the adventure.
+Keep track of who tells each faction about the heroes. Who overheard the bargain
+behind closed doors? How far can the messenger get before the heroes catch up?
 
-## Cultures without cages
+## Customs and loyalties
 
-Culture describes learned customs and community experience; ancestry does not
-force one culture, profession or loyalty. Let towns contain disagreement and
-travelers carry habits from elsewhere. Ask players how their own origins fit
-rather than assigning a personality from a character option.
+Ask the players which customs their heroes learned at home and which they picked
+up on the road. People from the same town can disagree. Let each player decide
+where their hero’s loyalties lie and what trade they learned, whatever their
+ancestry.
 
 Likewise, a deity, spirit or tradition can have a local name without changing a
 card's action or healing cost. A priest and a scholar may describe Life energy
@@ -100,12 +96,12 @@ differently while using the same underlying rules. If you want a setting choice
 to change a rule, discuss that change explicitly before character choices depend
 on it.
 
-## Let places remember
+## When the heroes return
 
 After an adventure, change a few visible details. The damaged bridge gains a new
 rail. A market stall sells charms shaped like the creature the heroes drove away.
 A family leaves a chair empty for someone who did not return.
 
-Return to people as their wants change. An employer may become a partner, a rescued
-stranger a critic, a frightened rival a dependable guide. Keep their earlier actions
-in view so the relationship grows from play rather than replacing itself each visit.
+What does the quarry foreman remember about the company? If the heroes helped the
+crew get paid, the foreman might offer to guide them through the tunnels next
+time.

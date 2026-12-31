@@ -11,7 +11,10 @@ goal or reach a significant turning point. A negotiated settlement can qualify
 just as well as a battle. Tell the group what kind of progress you intend to
 recognize so they do not feel required to seek unnecessary fights.
 
-Help players create level-1 heroes by choosing ancestry and two traits, one discipline each from culture, background and class, one class signature, then spend starting DP on techniques and spells. Starting DP is 10 + Guile + Knowledge + Reason, plus explicit benefits.
+Help each player choose an ancestry and two traits, one discipline each from
+culture, background and class, and one class signature. At level 1 they have 10 +
+Guile + Knowledge + Reason DP, plus explicit benefits, to spend on techniques and
+spells.
 
 The DA awards milestone levels. From level 2 onward, gain **6 + the new level DP**, plus explicit trait benefits. Save points or spend them when the DA judges you are somewhere safe. Add ancestry HP + class HP to maximum HP. Add the same amount to current HP if the hero is above 0 HP. At 0 HP, increase only the maximum. Add **2 maximum SP**, keeping current SP unchanged. Neither a level gain nor a signature change refreshes spent Grit.
 
@@ -48,8 +51,7 @@ work interrupts the rest. Brief waking and routine watch can fit within it.
 
 Track current HP and SP between encounters. First Aid takes ten minutes and
 works on its own or alongside a rest. A shorter pause can also give the heroes
-time to spend DP in a safe place. Let pressure come from time, enemies and
-objectives already in play. Honor the safety you established for the group.
+time to spend DP in a safe place. If the heroes have an hour before the patrol returns, give them that hour.
 
 ## Keep the survival sequence clear
 
@@ -101,19 +103,15 @@ Spend one uninterrupted hour in safety resting, meditating, or enjoying quiet le
 
 ## Scars and a hero's death
 
-A survived incident that brought a hero to 0 leaves one descriptive scar. Several
-falls during that incident do not require several rolls or injury records. Ask the
-player what they wish to remember. Scars carry no penalties, Boons or treatment
-requirements. Do not turn a cosmetic description into a lost limb or compelled
-behavior. [Scars and Survival](../../rules/wounds.md) offers prompts.
+When a hero survives a fall to 0 HP, ask their player what they want to remember. Choose one scar for the whole incident, however many times the hero fell. Scars give no Boons or penalties and need no treatment. Leave the hero’s body and behavior in the player’s hands. See [Scars and Survival](../../rules/wounds.md) for ideas.
 
 If a hero dies, give their player a moment for Last Words, a final gesture or silence. Abilities
 that prevent death resolve at their stated triggers. Returning a dead hero
 to life requires a resurrection ritual.
 
-Let the company decide what comes next: a funeral, a journey home, a promise or
-an urgent escape. Discuss a replacement character promptly so the player can
-return to participation. Agree on entry circumstances and resources openly.
+Ask what the company does next. Is there time for a funeral, or do they need to
+flee? Talk with the player about where their next hero can join the company and
+what they’ll bring.
 
 ## Capture, retreat and retirement
 
@@ -132,8 +130,7 @@ When escape is possible, describe it. Withdrawing may cost equipment, position o
 an objective, but those consequences should follow the scene. Do not promise safety
 and then invent pursuit that the opposition had no way to organize.
 
-A player may choose retirement before death. Their hero can become a local ally,
-a mentor or someone the next company hopes to impress. Preserve that person's
-achievements without turning them into a free source of unlimited abilities or
-supplies. The campaign's continuity comes from its relationships and consequences,
-not from requiring the same four people to survive every chapter.
+A player can retire a hero who’s still alive. Ask where the hero settles and what
+they’d be willing to do for their old companions. A retired hero might teach a
+newcomer or put the company up for the night. Agree on how much help they can
+offer.

@@ -46,7 +46,7 @@ Damage and effects are **Weak / Standard / Strong player defense**. Each slash s
 
 **Weak defense:** Grappled 1. **Standard defense:** Grappled 1.
 
-**Limit:** The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.
+**Limit:** The holder suffers its own Grappled contribution. For this holder, keep only the higher result. Release freely; separation beyond reach, unconsciousness or death ends the hold.
 
 ### Follow the Pack
 

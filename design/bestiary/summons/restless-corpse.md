@@ -40,7 +40,7 @@ Roll its printed attack attribute and read the attacker outcomes below. When it 
 | Clutching hands | Brawn | None | 1 physical damage. | 2 physical damage. Grappled 1. | 3 physical damage. Grappled 2. |
 
 
-**Clutching hands:** One adjacent creature. The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.
+**Clutching hands:** One adjacent creature. The holder suffers its own Grappled contribution. For this holder, keep only the higher result. Release freely; separation beyond reach, unconsciousness or death ends the hold.
 
 ## Maneuvers
 

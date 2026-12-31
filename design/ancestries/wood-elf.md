@@ -6,11 +6,13 @@ Wood Elves are shorter and more lightly built than High Elves, with dark hair, n
 
 Quick movement often accompanies quick feeling. Curiosity, anger and affection can arrive with equal force; many Wood Elves trust the first useful opening and discover its consequences afterward. Their rashness can become daring, and their impulsiveness can become generosity. Neither prevents a Wood Elf from learning patience or taking a promise seriously.
 
-Their bodies lend themselves to balance and movement. Woodlands give those gifts abundant expression, but a Wood Elf raised among rooftops, ships or crowded streets remains a Wood Elf. Their community determines what those quick hands learn to do.
+A Wood Elf raised in the woods may balance on a high branch as easily as one
+raised aboard ship walks a spar. In a crowded city, a child with the same knack
+might take to the rooftops.
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +2 at creation and per level; base Speed 6.
 

@@ -15,9 +15,8 @@ Check your intended class's minimums before settling the array.
 | Knowledge | Apply learning, recognize patterns, craft and use learned techniques. |
 | Reason | Notice details, perceive danger, judge a situation and keep your thinking clear. |
 
-These are not exclusive lists. Roll the attribute printed on the ability you use.
-Some techniques deliberately use an unusual attribute, such as Knowledge for a
-carefully studied attack. There is no added skill rating.
+Use the table for examples. When you use an ability, roll the attribute it names.
+Some attacks call for Knowledge. Add no skill rating.
 
 Your chosen attributes stay fixed as you gain levels. Use those values for creation
 DP and class eligibility. An item can change your effective attribute while its
@@ -62,7 +61,10 @@ Every hero can use basic actions such as melee and ranged attacks, Aid, Stabiliz
 
 Choose one signature at each of levels 1, 3 and 7 without spending DP. Choose from your class’s options for that level. Each signature is an ability you can use in its own right. Some offer an additional benefit when you also know another named signature; that benefit appears in the ability’s rules.
 
-You may change a signature selection. Choose a replacement from the same milestone and update any benefits that depend on knowing both signatures. Each earned milestone still supplies one selection; changing it neither spends nor grants DP, repeats an acquisition benefit, nor restores used resources.
+You can swap a signature for another from the same milestone. Keep one per
+milestone and update any benefits that depend on the pair you know. You neither
+pay nor regain DP. You can’t collect a starting benefit twice or recover spent
+resources by swapping.
 
 ## Equipment and starting numbers
 

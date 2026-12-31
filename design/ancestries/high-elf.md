@@ -6,11 +6,13 @@ High Elves are tall and strongly built, with pointed ears and the fine, angular 
 
 Their long lives encourage a broad view of consequences. Many listen through an argument before speaking, practice a movement until it wastes no effort, or remember a slight long after its author has forgotten it. Confidence can harden into arrogance, especially when patience is mistaken for superior judgment. Others learn that living a long time is no guarantee of being right.
 
-A High Elf might be a laborer, a wanderer or a scholar. Strength and deliberation belong to their physical and temperamental inheritance; wealth, titles and courtly manners depend on the life they have led.
+A High Elf may spend years learning the courtesies of a royal court. Ask one who
+has spent those years at sea how to greet a prince and you may get a sailor’s
+answer.
 
 ## Rules
 
-Choose two of the five traits below. Temperamental tendencies are invitations, not a required personality. Any ancestry may grow up in any culture. Each chosen characteristic carries the benefits and side effects in its description.
+Choose two of the five traits below. Record each benefit and side effect together.
 
 **Starting values:** HP contribution +2 at creation and per level; base Speed 6.
 

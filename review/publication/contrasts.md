@@ -18,18 +18,18 @@ Read the preceding sentence as well. “The quiet bell then means the signal sto
 4. Cover the correction with a finger. If a player could now roll the wrong dice, spend the wrong resource or miss an exception, keep the distinction. If the preceding line already shows what happened, cut the explanation.
 5. Read the result aloud in its intended voice. A clue the DA reads privately can name Nera. A description for the players at the ferry must let them discover who’s in the loft.
 
-## Other examples to review
+## Examples from the second review
 
 | Passage | Finding | Editorial decision |
 |---|---|---|
-| Player, Beyond the Battlefield. “It is not a universal permission to identify every edible mushroom.” | An abstract noun hides what the forager knows. | Suggest “Even an experienced forager won’t recognize every mushroom.” Keep the card’s specific limits. |
-| Player, Equipment. “It is not a promise of four doses.” | An unnecessary metaphor after the d4 rule. | Suggest “The bottle could run dry on the first use.” |
+| Player, Beyond the Battlefield. “It is not a universal permission to identify every edible mushroom.” | An abstract noun hides what the forager knows. | “Even an experienced forager might have to leave an unfamiliar mushroom alone.” The card lists the limits. |
+| Player, Equipment. “It is not a promise of four doses.” | An unnecessary metaphor after the d4 rule. | The d4 bottle can run dry after the first use. |
 | Guide, Places and People. “Accepts a useful introduction or an agreed trade, not imaginary coin value.” | An invented objection in a table cell. | End after “trade.” |
-| Guide, Hazards and Environment. “not as a toll on every useful observation.” | A metaphor repeats the instruction to show what the heroes uncovered. | End the sentence after “consequence.” |
+| Guide, Hazards and Environment. “not as a toll on every useful observation.” | A metaphor repeats the instruction to show what the heroes uncovered. | Ask for Reason when the search is uncertain and something is at stake. |
 | Player, Summons. “Roll the creature’s attack attribute, not your own” | A real choice between two available numbers. | Keep the correction. |
 
 ## Repeat the search
 
 Run `python3 scripts/review_contrasts.py` from the repository root. The script prints the file, starting line, table column where relevant, reason to look and surrounding paragraph or cell. It groups matches within one passage. Run it on a chapter or a directory by passing its path. Check generated headings and rendered pages separately. No search can decide whether a correction earns its place.
 
-The original adventure produced 13 passages to inspect, including the first clue cell and the paragraph about Nera resting. All five pages received a contextual edit. The two manuscript directories still contain other candidates. The suggestions above are examples for a later pass. They have not changed those chapters.
+The original adventure produced 13 passages to inspect, including the first clue cell and the paragraph about Nera resting. All five pages received a contextual edit. The [second review](readback.md) records the decisions for the next 59 passages and the section review of both readers. The eight remaining matches guard against specific mistakes in play.

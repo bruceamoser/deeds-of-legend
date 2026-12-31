@@ -39,7 +39,7 @@ Roll its printed attack attribute and read the attacker outcomes below. When it 
 
 **Snapping jaws:** One adjacent creature.
 
-**Pinning bite:** One adjacent creature. The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.
+**Pinning bite:** One adjacent creature. The holder suffers its own Grappled contribution. For this holder, keep only the higher result. Release freely; separation beyond reach, unconsciousness or death ends the hold.
 
 ## Maneuvers
 

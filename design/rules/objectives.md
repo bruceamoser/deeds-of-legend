@@ -12,9 +12,17 @@ When you reach the target, accomplish the agreed result. Count progress toward t
 
 ## Social encounters
 
-State the concession sought and who can grant it. The DA determines whether persuasion, evidence, deception, a bargain or pressure can work. Set one objective for listeners who share a motive; use separate objectives for listeners with different interests. State known boundaries and deal-breakers before the roll when the characters could recognize them.
+Tell the DA what you want and who can agree to it. The DA decides whether a plea,
+evidence, a lie, a bargain or a threat could work. Set one objective for listeners
+who want the same thing. Give listeners with different interests separate
+objectives. Before anyone rolls, the DA tells you which terms your hero knows the
+listeners would refuse.
 
-An exchange is one meaningful statement or response, normally about a minute outside combat. In combat, an exchange costs a Main Action. Listeners must be able to perceive and understand the approach. A new roll needs a new relevant fact, offer, demonstration or changed circumstance. Repeating the same argument earns no progress. Different speakers cannot obtain extra rolls by repeating it.
+An exchange is one meaningful statement or response, normally about a minute
+outside combat. In combat, an exchange costs a Main Action. Listeners must be able
+to perceive and understand the approach. A new roll needs a new relevant fact,
+offer, demonstration or changed circumstance. Repeating the same argument earns no
+progress or extra roll, even if a different hero makes it.
 
 Completing the objective earns the agreed concession. The listener keeps their own motives, and each player decides what their hero thinks and does. Agree on an attainable concession before rolling. If circumstances change enough to require a new objective, the DA explains what changed and why the existing progress no longer answers the problem. A permitted Weak roll still advances the objective.
 

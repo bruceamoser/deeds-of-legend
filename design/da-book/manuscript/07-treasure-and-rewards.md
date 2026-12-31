@@ -7,17 +7,16 @@ them to the keeper of the next landing.
 Use the [ordinary market](../../market.md) for prices. Count money in **coins** regardless of metal. Prices do not increase merely because a
 hero gains a level.
 
-## Begin with useful scale
+## What the reward will buy
 
 A simple meal costs 1 coin and a plain bed costs 2 per night, meals separate. A
 Rope Coil costs 5; an ordinary melee weapon costs 12; a Lesser Healing Bottle costs
-20. These anchors help you describe what a reward means to people in the world.
+20. A hero with a 20-coin share could buy the bottle or pay for ten nights in a plain bed.
 
 Choose the reward by considering the party’s supplies, needs and opportunities
 to spend. A dangerous commission might pay for new equipment, while a smaller
 favor earns a night’s lodging or an introduction.
-Coins let heroes pay for equipment, supplies and services. Award DP with
-milestone levels.
+Award DP when the heroes reach a milestone level.
 
 | Reward | What the party gains | Prepare for play |
 |---|---|---|
@@ -41,15 +40,14 @@ same takings as one leaving a successful robbery. Keep the equipment required fo
 its printed actions consistent with its description. Do not remove essential
 gear solely because the party might recover it.
 
-Give rewards for resolving the problem. A negotiation that opens a route may
-fulfill the same contract as a fight. If rescuing a captive is the objective,
-payment should not secretly depend on defeating the captors afterward.
+Pay the heroes when they do what the patron asked. If they talked the captors into
+releasing a prisoner, they’ve earned the rescue fee.
 
 > **Example: the crossing commission.** A patron promises 80 coins to the company
 > for a rescue and safe access. Four heroes can divide that into 20 each. The rescued
-> workers also offer a Rope Coil and Lever and Wedges, each worth 5. If accepted,
-> those are two carried items, not 10 extra coins in addition to the items. The
-> party earns the contract payment whether it negotiates with the robbers or fights.
+> workers also offer a Rope Coil and Lever and Wedges, each worth 5. If the heroes
+> accept, add both items to their packs and count their Bulk. The payment stays
+> at 80 coins whether the company bargains with the robbers or fights them.
 
 ## Selling and trading
 
@@ -88,13 +86,12 @@ At the end of each travel day, check food and water once for each person who use
 lasts 1 hour. Establish where they search and which supplies they can replenish
 before the roll. At the end of the hour, apply the rolled steps up to d8 for a Food Bundle or d6 for a Water Flask.
 
-A d4 healing bottle has a 25% chance to empty after each use. That does not mean
-it contains exactly four doses. A supply that has survived several checks remains
-at its current die until a check changes it.
+Each time someone drinks from a d4 healing bottle, there’s a 25% chance it runs
+dry. If it lasts through five uses, roll the same d4 after the sixth.
 
 Healing bottles use d4: Lesser restores 6 HP, Greater 10,
-and Superior 16, before Life resistance and missing-HP limits. Their price buys
-potency as well as uncertain longevity. Use their printed healing without a spell roll or SP payment.
+and Superior 16, before Life resistance and the recipient’s HP limit. Apply the
+listed healing without a spell roll or SP cost.
 
 A potion needs a free hand and the giver's Maneuver. An unconscious or restrained
 recipient counts as willing. Another recipient spends a Reaction if conscious and
@@ -131,16 +128,13 @@ introducing them as routine treasure.
 
 ## Understanding what was found
 
-An item states whether understanding is required to use it. Some magical weapons
-work at once; another object may require identification. Use the appropriate
-identification card and reveal what its outcome says. Possessing a mysterious
-object does not grant every fact about it, but ordinary inspection still reveals
-its visible form and obvious operation.
+Describe what the heroes can see and how the item works if that’s obvious. Check
+the item’s entry. Some magical weapons work as soon as a hero picks them up. If
+the item requires identification, use the appropriate card and reveal what the
+result allows.
 
-Give useful clues to dangerous properties. A written warning, an earlier owner's
-account or an observed effect lets the party investigate before committing. A
-curse can create a difficult decision without depending on the players having
-no chance to recognize risk.
+Give the heroes a chance to spot a curse before they risk using the item. They
+might find a written warning, talk to a former owner or see the curse take effect.
 
 ## Recipes, ingredients and work
 
@@ -161,12 +155,10 @@ for life salts. If a hero knows how to forage for moonmint, decide where it grow
 
 ## Services and lasting favors
 
-A treatment appointment costs 10 coins for one eligible attempt; it does not
-promise complete recovery. Identification service likewise buys an attempt with
-the right capability, not a guaranteed Strong result. Daily limits still apply
-across different providers.
+For 10 coins, a healer can make one treatment attempt if the patient is eligible.
+Pay an expert to try to identify an item and use the result they roll. Switching
+providers won’t reset a daily limit.
 
-An ally might waive a fee, offer a workshop, or introduce a specialist as a reward.
-State the scope: one appointment, use of the bench for a week, or an introduction.
-This makes favors useful without turning every grateful person into a permanent
-source of unlimited labor. Hired people retain their own concerns and choices.
+Say exactly what a grateful ally offers. A healer might waive the fee for one
+visit, a smith might lend a bench for a week, and either might introduce the
+heroes to a specialist.

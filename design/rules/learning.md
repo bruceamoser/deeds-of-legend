@@ -12,7 +12,12 @@ Every hero can make basic attacks, speak, climb, search and help. Learned abilit
 
 Damage and progress written as three numbers mean Weak / Standard / Strong. Roll 3d6 plus the stated attribute, applying normal Boons and Banes: Weak is 8 or less, Standard 9–14, Strong 15 or more. For attacks against your hero, you roll the printed defense. For exchanges between NPCs, a player or the DA rolls using the NPC procedure.
 
-Every attack hits. Remove immune damage types, then apply weakness, matching resistance and other reductions. Keep the final minimum of 1 if any positive damage component survived immunity. You can reduce a condition or forced movement to 0. The damage minimum applies only to damage. Attack damage is instant; conditions follow their normal timing and decay unless an ability states a duration. Stability and any explicit forced-movement defenses still apply.
+Every attack hits. Remove immune damage types, then apply weakness, matching
+resistance and other reductions. Keep the final minimum of 1 if any positive
+damage component survived immunity. Conditions and forced movement can still drop
+to 0. Attack damage is instant; conditions follow their normal timing and decay
+unless an ability states a duration. Stability and any explicit forced-movement
+defenses still apply.
 
 Spend the printed action each time you use an ability. Spend an available Reaction when its stated trigger occurs. Outside combat, follow the ability’s limit per exchange, task or event. An improvement costs no separate action unless stated. Passive training works while its requirements hold. If an entry lists 10 minutes, each roll takes 10 minutes of uninterrupted work. You cannot finish it with a combat Main Action. Normal condition restrictions and action conversions still apply.
 

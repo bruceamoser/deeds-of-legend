@@ -3,9 +3,8 @@
 A bridge has closed, a tomb has opened, or two allies have made promises that
 cannot both be kept. Which hero has the most to lose?
 
-Prepare the people, places and pressures around that problem. Leave the heroes'
-solutions to their players. A useful adventure can survive a bargain you did not
-expect, an avoided fight, or a villain captured before delivering a speech.
+Decide who’s involved and what they’ll do if the heroes stay out of it. Leave room
+for a bargain you didn’t expect or a villain captured before delivering a speech.
 
 ## Start with the problem
 
@@ -18,10 +17,10 @@ from reaching the only road out” gives you people, a place, a cause and severa
 possible solutions. The heroes might close the breach, learn the guardians'
 orders, find another road or fight their way through.
 
-Give the problem a visible face. A frightened apprentice arrives with a broken
-lantern. The ferryman has tied his boat ashore. An old rival asks for help and
-cannot afford to be proud. The opening should invite a decision the players can
-make with the information they have.
+Who brings the news? A frightened apprentice arrives with a broken lantern. The
+ferryman has tied his boat ashore. An old rival swallows their pride and asks for
+help. Give the players enough to decide whether to follow, question or turn them
+away.
 
 ## Give each hero a stake
 
@@ -30,23 +29,20 @@ friend draws another; a rare recipe interests a third. Ask players where their
 characters connect to the problem. Their answers can replace a disposable employer
 with someone the company already cares about.
 
-Keep the offered terms clear. If a patron promises payment, say what counts as
-completion. “Return my brother alive” and “reopen the crossing” are different
-contracts. If those goals later conflict, that conflict should come from the
-situation, not from a hidden change to the agreement.
+If a patron promises payment, say exactly what earns it. Would the patron pay if
+the heroes brought their brother home alive but left the crossing closed? Settle
+that before the company leaves and honor the bargain when they return.
 
 ## Make opposition want something
 
-An adversary's purpose tells you how they act when the plan goes wrong. A robber
-wants supplies. A sentinel preserves a boundary. A rival expedition wants credit
-for a discovery. These motives supply ways to bargain, distract, bypass or defeat
-them without inventing a special peaceful solution for every scene.
+A robber wants supplies. A sentinel has orders to guard a door. A rival expedition
+wants credit for a discovery. What might each of them accept in exchange for
+letting the heroes past?
 
-For each important adversary, note what they know, what they fear losing, and what
-would make them retreat or negotiate. An ancestry is not a motive. Two goblins may
-have different loyalties; a ghost may understand an offer a living guard rejects.
-Creature cards supply useful starting purposes and counterplay, not compulsory
-personalities for every individual.
+Use the creature card for ideas, then decide what this particular foe knows, what
+they fear losing and what might make them retreat or negotiate. Two goblins on the
+same watch may owe their loyalty to different people. A ghost might accept an
+offer a living guard would refuse.
 
 ## Build places that connect
 
@@ -63,9 +59,9 @@ Mark where a secret route emerges and who can see the exit.
 
 ## Clues should connect the adventure
 
-For every fact the heroes need, provide several plausible ways to learn it. A
-signal's meaning might appear in a keeper's log, in a diagram by the bell, and in
-the ferryman's memory. Any one of them can tell the heroes what the signal means.
+Give the heroes several ways to learn each fact they need. They might find the
+signal in a keeper’s log, study a chart by the bell or ask the ferryman to tap out
+the rhythm.
 
 Distinguish finding evidence from interpreting it. Reading a legible name does not
 need a roll. An identification card may reveal properties of an enchanted object
@@ -83,24 +79,23 @@ Choose events that follow from time or action. A caravan leaves at dusk. Water
 reaches a weakened foundation after the rain. A lookout runs for help if allowed
 to escape. Tell the players what their heroes can recognize about these dangers.
 
-Use a short sequence of likely developments, not a secret timer that advances
-whenever you want tension. If the heroes stop the messenger, the reinforcements
-should not arrive by an unexplained alternative route. If an event's timing is
-uncertain, decide and record it before the choice that depends upon it.
+Write down when each event will happen before the players commit to a plan. If the
+lookout gets away, how long will it take to bring help? If the heroes catch the
+lookout, who else knows they’re here?
 
 | Pressure | Visible sign | A way to change it |
 |---|---|---|
 | Workers prepare to abandon a site | Carts are being loaded; a foreman announces departure. | Secure the road or persuade them a workable rescue is underway. |
 | A rival takes the same route | Familiar bootprints cross the fresh mud. | Travel faster, negotiate, or choose another entrance. |
-| A dangerous machine keeps operating | Its cycle is audible and its controls are visible. | Stop its power, operate the controls, or pass during a safe interval. |
+| A dangerous machine keeps running | The heroes can hear each stroke and see the controls. | Cut the power, stop the machine or slip past between strokes. |
 | A captive is being moved | A witness reports preparations and the destination. | Intercept the transfer or arrange access at its destination. |
 
 ## Mix the kinds of choices
 
-An investigation needs people who know different parts of the truth. A rescue
-needs a person in danger and a route that can carry them out. An expedition needs
-places worth discovering and a reason to choose one route over another. A siege
-needs supplies, loyalties and exits as well as enemies.
+For an investigation, decide which witnesses know different parts of the story. In
+a rescue, trace the route out with the injured person in tow. Give an expedition a
+choice of routes. For a siege, check who has the supplies and who controls the
+exits.
 
 Look at the party’s abilities. Whose tracks lead away from the quarry? Who has
 the authority to agree to a truce? What could a crafter repair to get the workers

@@ -39,7 +39,7 @@ Main command: Main + Maneuver; Maneuver command: Maneuver + movement. One comman
 | Resin-bound grasp | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. Grappled 1. | 8 physical damage. Grappled 2. |
 | Driving strike | Brawn | 1 Boon | 2 physical damage. | 4 physical damage. Push 1. | 6 physical damage. Push 3. |
 
-**Resin-bound grasp:** One adjacent creature. The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.
+**Resin-bound grasp:** One adjacent creature. The holder suffers its own Grappled contribution. For this holder, keep only the higher result. Release freely; separation beyond reach, unconsciousness or death ends the hold.
 
 **Driving strike:** One adjacent creature. Apply Stability, terrain costs and normal collision rules to the printed distance.
 

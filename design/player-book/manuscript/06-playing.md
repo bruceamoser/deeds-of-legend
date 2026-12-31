@@ -35,9 +35,9 @@ printed attribute once. Weak is 8 or less, Standard 9–14, and Strong 15 or mor
 | Substantial help or a severe obstacle | 2 Boons or Banes |
 | Exceptional advantage or difficulty, still possible | 3 Boons or Banes |
 
-These are guides for the DA. They do not turn an impossible attempt into a possible
-one. Do not count the same obstacle twice under different names. Boons and Banes
-from distinct valid sources stack, cancel, and then use the three-die net limit.
+First decide whether the attempt is possible. Count each obstacle once. Add up
+Boons and Banes from separate sources, cancel them in pairs, then apply the limit
+of three extra dice.
 
 > **Example — keeping the best three.** An attack has 3 Boons and 1 Bane, leaving
 > 2 Boons. Roll five dice. On 1, 2, 4, 5, 6, retain 4, 5, 6 for 15. Brawn +1 makes
@@ -70,8 +70,9 @@ to act, the other finishes its remaining turns. Each side chooses its order as i
 
 On your turn, you have one **Main Action**, one **Maneuver**, and movement up to your
 **Speed**. You also have one **Reaction**, available for its stated trigger. Refresh
-that turn's budget at the start of your turn. A defense roll does not itself spend
-a Reaction. Choose your retained categories at turn start if Dazed or Grappled.
+your actions, movement and Reaction at the start of your turn. A defense roll
+alone costs no Reaction. If Dazed or Grappled, choose which actions you keep as
+your turn begins.
 
 You can split movement around your actions. You can convert your Main Action into
 a Maneuver and a Maneuver into another movement allowance. Conversion goes only
@@ -90,8 +91,7 @@ trigger additional free attacks**. Read the granting effect to see which attack 
 ## Attacking and defending
 
 Players roll. When your hero attacks, roll the attack's printed attribute and read
-its attacker outcomes. This is true even if the target is another player character;
-the receiving player does not also roll a defense.
+its attacker outcomes. Even when you attack another hero, only the attacker rolls.
 
 When a DA-controlled creature attacks you, roll the defense attribute specified by
 that attack. It might be Agility to evade a blow, Fortitude to withstand a bodily
@@ -192,10 +192,10 @@ with a held melee weapon or **Basic Unarmed** with a free hand. A DA creature us
 its bestiary Basic Melee. Resolve the attack **at the start of the provoking action**,
 before the original action takes effect.
 
-Then continue the original action if its actor is capable. Damage alone does not
-cancel it. Recheck targets and range before continuing. At 0 HP, an actor must regain HP before they can act again. Commit the action on declaration;
-if interrupted permanently, that action is spent. Pay the printed cost when the action continues into resolution. An unspent potion is not drunk
-by an interrupted character who can no longer act.
+You commit the action when you declare it. If you can still act after the attack,
+check your targets and range again, pay the cost and finish the action. Taking
+damage alone won’t stop you. At 0 HP you must regain HP before you can act. If you
+can’t finish, you lose the action but keep any items, HP or SP you haven’t spent.
 
 Drawing a weapon as part of attacking adds no separate action. Dropping an item is
 free. Stowing or picking up an item costs a Maneuver. Forced movement never provokes.
@@ -237,8 +237,8 @@ of range. Use the distance given for a spell or a technique with its own reach
 or trigger. A spell’s area extends according to its shape from the point you
 choose within range.
 
-A sight-required target must be visible to you or located by an explicit
-alternative-sense targeting grant. An attack needs a usable path to its target.
+If an attack requires sight, you must see the target unless a rule lets you use
+another sense to aim. The attack still needs a path to its target.
 The DA judges whether an obstruction protects the target from that attack.
 **Partial cover** gives the attacker **1 Bane**. **Heavy cover** gives the
 attacker **3 Banes** and still leaves a narrow attack path, as through a thicket.
@@ -307,8 +307,7 @@ on the target. Attacks against a Grappled target gain Boons equal to its rating.
 If you still have a Main Action, Force can reduce your grapple by 1/2/3. At
 Grappled 3 or higher, you can escape only if a grappler releases you or an outside
 intervention breaks the hold. For example, an ally can move the grappler out of
-reach or knock them unconscious. A grappler can freely release their own
-contribution. A maintained grapple lasts until the hold ends.
+reach or knock them unconscious. Each grappler can let go freely. Remove only that grappler’s contribution.
 
 Attacks are lethal by default. An ability such as Pinning Strike can give you a
 nonlethal option. Declare that option before rolling and follow the ability's
@@ -327,9 +326,9 @@ narration when the captive is secured and the immediate fight is over.
 
 ## Ending a fight
 
-A fight ends when the immediate opposition is resolved, not because everyone decides
-to ignore an active death roll. Resolve Dying before leaving combat timing. When it
-is safe to pause and companions can attend to an ordinary fire or similar immediate
-hazard, settle that hazard as the scene allows. Other conditions remain until their
-own removal, expiry or remedy. Safe overnight rest restores HP and SP; it does not erase scars, refund Grit,
-cure every condition or restore the dead. A brief pause gives no recovery.
+Once the fighting stops, keep taking turns until you resolve Dying and any
+immediate hazards. When it’s safe to pause, describe how you put out an ordinary
+fire or deal with a similar danger. Other conditions last until they expire or
+someone removes them. A brief pause restores nothing. Safe overnight rest restores
+HP and SP. You keep your scars. Rest can’t restore spent Grit or bring anyone back
+to life.
