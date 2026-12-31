@@ -1,6 +1,6 @@
 # Choose the Edge
 
-*Your spells arrive from an angle no one expected.*
+*Two sparks leap from the same fingertip.*
 
 ## Rules
 

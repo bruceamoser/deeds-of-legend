@@ -6,7 +6,7 @@ Goblins are small, quick-bodied people with prominent ears and alert, expressive
 
 Many now seek a place through useful work, trade, exploration and the steady proof of being a reliable neighbor. Resourcefulness honed under deprivation can become skilled repair, careful husbandry or a gift for seeing value where others see rubbish. Cooperation can become friendship and enterprise rather than a necessity of survival.
 
-A goblin adventurer may want to support a community, win recognition or simply discover what freedom feels like beyond familiar roads. Others were born free and have never seen an orc. Their ancestry carries a history; each goblin chooses what to make of the life ahead.
+A goblin adventurer may want to support a community, win recognition or discover what freedom feels like beyond familiar roads. Others were born free and have never seen an orc.
 
 ## Rules
 

@@ -4,18 +4,16 @@ The door has held for a hundred years. Tonight, someone on the other side is kno
 Your companions look at you. You have a lantern, a scar that aches before rain, and
 one very bad idea that might get everyone through this alive.
 
-**Deeds of Legend** is a fantasy roleplaying game about people who become remarkable
-through the choices they make. You might be a scholar who reads an opponent's stance
+In **Deeds of Legend**, you might play a scholar who reads an opponent's stance
 like a page, a guardian who plants a shield in the only safe doorway, or a wanderer
 who calls the forest to your friends' defense. Your character is built from ancestry,
 experience, class and learned abilities.
 
 ## At the table
 
-Each player speaks and acts for one hero. One participant is the **Dungeon Architect**,
-or **DA**: the person who describes the world, portrays the people and creatures in
-it, presents danger, and adjudicates uncertain situations. The DA tells you what your
-hero can perceive. You say what you try.
+One of you is the **Dungeon Architect**, or **DA**. The DA plays the people and
+creatures you meet, describes what you see and hear, and settles uncertain outcomes.
+Each other player speaks and acts for one hero. You say what you try.
 
 You do not need to act in a voice, memorize this book, or find a single correct
 solution. Ask questions. Describe a practical approach. Listen to what your companions
@@ -28,8 +26,7 @@ when a scene benefits from a square grid. A virtual tabletop can do the same wor
 
 ## Abilities in play
 
-Study
-disciplines to learn techniques and spells. When you use one, its entry tells you
+Study disciplines to learn techniques and spells. When you use one, its entry tells you
 the action to spend, the attribute to roll, its range and what each result does.
 Your sword's appearance is yours to invent; the attack describes what it accomplishes.
 
@@ -46,7 +43,7 @@ its attribute; otherwise the DA calls for the attribute that fits the attempt.
 
 | Total | Result | What it means |
 |---|---|---|
-| 8 or less | Weak | Make the printed progress; you have not necessarily completed your purpose. |
+| 8 or less | Weak | Make the printed progress. You may still have work to do. |
 | 9–14 | Standard | Apply the Standard outcome. |
 | 15 or more | Strong | Apply the Strong outcome. |
 
@@ -100,7 +97,7 @@ something the book does not list, describe it to the DA so they can make a rulin
 
 Agree on the tone of the campaign and why your heroes travel together. Discuss what
 kinds of danger, injury and horror people want included or left offstage. Anyone can
-ask to pause a scene or change an uncomfortable detail. Surviving at 0 leaves a player-chosen descriptive scar, without mechanical penalties.
+ask to pause a scene or change an uncomfortable detail. If you survive at 0 HP, you describe your scar. It carries no mechanical penalty.
 
 Choose names, something each hero wants, and a connection between companions. Decide
 how to share maps and record supplies. The DA should explain what your characters

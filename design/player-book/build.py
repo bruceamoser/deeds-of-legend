@@ -40,8 +40,15 @@ for old,new in {'flame':'elements','frost':'elements','storm':'elements','mind':
 def clean(p):
  s=p.read_text()
  if p.name.startswith('trait-'):
+  # When a card repeats its italic opening verbatim, print it once above
+  # the divider. Keep any independent rules or exceptions in full.
+  lead,sep,rules=s.partition('## Rules')
+  opening=lead.split('\n\n',1)[-1].strip().strip('*')
+  if sep and opening and rules.strip().startswith(opening) and rules.strip()[len(opening):len(opening)+1].isspace():
+   s=lead+sep+'\n\n'+rules.strip()[len(opening):].lstrip()
   s=re.sub(r'^\*\*Ancestry:\*\*[^\n]*\n','',s,flags=re.M)
   s=s.replace('**Duration:** While its stated circumstances apply; permanent for base statistics.','')
+  s=s.replace('**Duration:** As described; changes to base statistics are permanent.','')
  if p.parent.name=='origins':
   s=re.sub(r'^\*\*Type:\*\*[^\n]*\n','',s,flags=re.M)
   s=s.replace('Begin studying one of these disciplines. Choose a different discipline from each of your culture, background and class; together they give you three starting fields of study. Spend your starting DP on the abilities or spellbook sections you want to learn.', '')
@@ -168,7 +175,7 @@ def render(s,p,base=2,skip_title=True):
    if p.parent.name=='characters':widths=', pad: 4pt, font-size: 9.5pt, widths: ('+','.join(['1fr']+['auto']*(n-1))+')'
    if p.name=='summon-choices.md':widths=', pad: 2pt, font-size: 8.5pt, widths: (27pt, 1.3fr, 1fr)'
    if p==DESIGN/'class.md' and n==4:widths=', pad: 4pt, font-size: 10pt, widths:(1fr,1.2fr,70pt,1.3fr)'
-   if p.parent.name=='classes' and n==3:widths=', pad: 4pt, font-size: 10pt, widths:(45pt,1fr,1.4fr)'
+   if p.parent.name=='classes' and n==3:widths=', pad: 7pt, font-size: 10.6pt, widths:(45pt,1fr,1.4fr)'
    if p.parent.name=='recipes':widths=', widths:(65pt,1fr)'
    if p.name=='starting-coins.md':widths=', pad: 2pt, font-size: 8.7pt, widths: (1fr,27pt)'
    if p.name=='wounds.md' and n==5:widths=', widths: (30pt, 1.4fr, 1.65fr, 1.1fr, 25pt)'
@@ -204,7 +211,7 @@ def card(p):
  tier=field('Tier / minimum level');req=field('Requirements to learn');action=field('Action');attr=field('Attribute');card_type=field('Type');price=field('DP')
  tags=card_type
  card_records.append({'path':rel(p),'name':name(p),'tier':tier,'type':card_type,'action':action,'requirements':req,'key':key(p)})
- if field('Tags'):tags+=' / '+field('Tags')
+ if field('Tags'):tags=' / '.join(dict.fromkeys([card_type,*field('Tags').split(' / ')]))
  s=re.sub(r'^\*\*Action:\*\*.*\n','',s,count=1,flags=re.M)
  s=re.sub(r'^\*\*(?:Tier / minimum level|Type|Tags):\*\*.*\n','',s,flags=re.M)
  s=s.replace('## Rules','---')
@@ -244,11 +251,17 @@ def manuscript(filename,n,title,artbrief=None):
   v+='#illustration("welcome", height:93pt, fit:"cover")\n'
   v+='#twocol[\n#set par(leading:.28em,spacing:.4em)\n#show heading.where(level:3): it=>block(above:5pt,below:3pt,text(size:11.5pt,weight:"bold",fill:forest,it.body))\n'+render(chapter,p)+']\n'
  elif filename=='05-disciplines.md':
-  v+=reading(p.read_text(),p)+'#illustration("fields-of-study",height:360pt)\n'
+  v+='#block[#set text(size:12pt)\n'+reading(p.read_text(),p)+']\n#illustration("fields-of-study",height:444pt)\n'
  elif filename=='09-abilities.md':
   v+=reading(p.read_text(),p)+'#tail-art("learned-relics")\n'
  elif filename=='11-summons.md':
   v+=reading(p.read_text(),p)+'#tail-art("summoning-ring")\n'
+ elif filename=='14-reference.md':
+  # Break at the change from combat to resources so the table can share the page.
+  start,tail=p.read_text().split('| Maximum SP, level 1+',1)
+  recovery,glossary=tail.split('## Glossary',1)
+  v+=reading(start+'\n## Resources and recovery\n\n| Situation | Rule |\n|---|---|\n| Maximum SP, level 1+'+recovery,p)
+  v+='#pagebreak(weak:true)\n#block[#set text(size:11.3pt)\n'+reading('## Glossary'+glossary,p)+']\n'
  elif filename=='07-adventure.md':
   before,after=p.read_text().split('## Work as a group',1)
   objective=DESIGN/'rules/objectives.md';record(objective,'objective-reference')
@@ -341,12 +354,12 @@ def class_page(p):
  rows=['| '+str(dp)+' DP | '+names_at(dp,SPELLBOOK_DISCIPLINES)+' | '+names_at(dp,TECHNIQUE_DISCIPLINES)+' |' for dp in sorted(set(prices.values()))]
  cost_table=render('| Cost | Spellbook disciplines | Technique disciplines |\n|---|---|---|\n'+'\n'.join(rows),p)
  core='**Attributes ≥ 0:** '+attrs+'. **HP per level:** '+hp+'. **Casting:** '+stat+'. **Class SP contribution:** 2 × max(0, '+stat+'). **Starting coin contribution:** '+coins+'.\n\n**Starting disciplines:** '+starting+'\n\nChoose one free signature at each of levels 1, 3 and 7. Each works on its own. Some grant a further benefit if you know another named signature.\n'
- prose='#block(below:9pt)[#set text(size:11pt)\n#set par(leading:.36em,spacing:.8em)\n'+render(introduction,p)+']\n'
+ prose='#block(below:9pt)[#set text(size:11.7pt)\n#set par(leading:.36em,spacing:.8em)\n'+render(introduction,p)+']\n'
  choices=s[s.index('## Level 1 choices'):]
  choices=choices.split('## Signature identity in play')[0].split('## Signature identity')[0].split('## The character at the table')[0]
  choices=re.sub(r'\*\*Starting coin contribution:.*','',choices,flags=re.S)
  sigs='#grid(columns:(1fr,1fr,1fr),gutter:12pt,'+','.join('['+render('## '+part,p,base=1)+']' for part in choices.split('## ')[1:])+')'
- result='#pagebreak(weak:true)\n#class-panel('+q(name(p))+','+q(key(p))+')[\n#grid(columns:(1.05fr,1fr),gutter:16pt,['+prose+render(core,p,base=1)+'],[#illustration('+q('class-'+p.stem+'-cutout')+',height:308pt)])'+cost_table+']\n'
+ result='#pagebreak(weak:true)\n#class-panel('+q(name(p))+','+q(key(p))+')[\n#grid(columns:(1.05fr,1fr),gutter:16pt,['+prose+render(core,p,base=1)+'],[#illustration('+q('class-'+p.stem+'-cutout')+',height:390pt)])'+cost_table+']\n'
  result+='#v(8pt)\n#signature-menu['+sigs+']\n'
  return result
 
@@ -362,7 +375,7 @@ def hp_reference():
   cp=DESIGN/'classes'/f'{c}.md';classes.append('| '+name(cp)+' | '+re.search(r'HP contribution(?::\*\*)? (\+\d+)',cp.read_text()).group(1)+' |')
  intro='#pagebreak(weak:true)\n#heading(level:2)[Starting HP]\n#label("starting-hp")\nYour maximum HP brings together your heritage, training and endurance. Calculate it after choosing your traits and learning your starting abilities; then start at that maximum.\n\n#note[#align(center)[#text(size:12pt,weight:"bold")[10 + level × (ancestry + class) + Fortitude + explicit benefits]]]\n'
  table=lambda title,rows:render('## '+title+'\n| Choice | HP |\n|---|---:|\n'+'\n'.join(rows),p,base=1).replace('#rule-table(2,','#rule-table(widths:(1fr,45pt),pad:5pt,font-size:11pt,2,')
- intro+='#grid(columns:(1fr,1fr),gutter:18pt,['+table('Ancestry',ancestry)+'#heading(level:3)[Fortitude and benefits]\nAdd your Fortitude, including a negative value. Then add only benefits you actually chose. Hard as Bedrock, for example, adds 2 HP.\n\nAdd ancestry + class contributions at each new level after 1. Fortitude and fixed benefits apply once. Record current HP separately.],['+table('Class',classes)+'])\n'
+ intro+='#grid(columns:(1fr,1fr),gutter:18pt,['+table('Ancestry',ancestry)+'#heading(level:3)[Fortitude and benefits]\nAdd your Fortitude, including a negative value. Add the benefits you chose. Hard as Bedrock, for example, adds 2 HP.\n\nAdd ancestry + class contributions at each new level after 1. Fortitude and fixed benefits apply once. Record current HP separately.],['+table('Class',classes)+'])\n'
  intro+='#v(12pt)\n#heading(level:3)[Two different beginnings]\n#grid(columns:(1fr,1fr),gutter:18pt,[*Hill Dwarf Protector*\n\n10 + 3 ancestry + 3 class + 2 Fortitude = *18 HP*. With Hard as Bedrock, the total is *20*.],[*Halfling Arcanist*\n\n10 + 1 ancestry + 1 class − 1 Fortitude = *11 HP*, before any explicit benefits. Record 11 as both current and maximum HP.])\n'
  intro+='#tail-art("hp-vitality")\n'
  return intro
@@ -417,7 +430,7 @@ for a in ANC_NAMES:
  # Keep narrative, illustration and all five choices on one ancestry page.
  rules='\n'.join(line for line in rules.splitlines() if not line.startswith('- ['))
  parts.append('#pagebreak(weak:true)\n#entry('+q(name(p))+','+q(key(p))+')\n')
- parts.append('#grid(columns:(1.2fr,1fr),gutter:18pt,['+render(narrative,p)+'],[#illustration('+q('ancestry-'+a+'-cutout')+',height:230pt)])\n#v(10pt)\n'+render(rules,p))
+ parts.append('#grid(columns:(1.2fr,1fr),gutter:18pt,['+render(narrative,p)+'],[#illustration('+q('ancestry-'+a+'-cutout')+',height:262pt)])\n#v(10pt)\n'+render(rules,p))
  parts.append('#v(6pt)\n')
  parts.append(flow([doc(DESIGN/'ancestries'/x,'trait',wide=True) for x in re.findall(r'\]\((trait-[^)]+\.md)\)',p.read_text())]))
 for typ,title in [('culture','Cultures'),('background','Backgrounds')]:
@@ -439,12 +452,16 @@ for cname in CLASS_ORDER:
  p=DESIGN/'classes'/f'{cname}.md'
  parts.append(class_page(p)+'#pagebreak(weak:true)\n')
  sigs=list(dict.fromkeys(re.findall(r'\]\(\.\./cards/(signature-[^)]+\.md)\)',p.read_text())))
- parts.append(flow([card(DESIGN/'cards'/sig) for sig in sigs]))
+ cards=[card(DESIGN/'cards'/sig) for sig in sigs]
+ if cname in ('shepherd','intellect'):
+  # Give each milestone its own page, with all three choices together.
+  parts.append('#pagebreak(weak:true)\n'.join(flow(cards[i:i+3]) for i in range(0,len(cards),3)))
+ else:parts.append(flow(cards))
 parts.append(manuscript('05-disciplines.md','5','Disciplines and Character Paths'))
 p=DESIGN/'rules/magic.md';record(p,'magic-reference')
 # Keep each part of the casting procedure together across the three reference pages.
 magic_parts=re.split(r'(?=^## (?:Duration and sustained magic|Summons, forms and invitations)$)',p.read_text(),flags=re.M)
-(GEN/'magic-rules.typ').write_text('#metadata('+q(key(p))+')<'+key(p)+'>\n'+'#pagebreak(weak:true)\n'.join(reading(part,p) for part in magic_parts))
+(GEN/'magic-rules.typ').write_text('#metadata('+q(key(p))+')<'+key(p)+'>\n'+'#pagebreak(weak:true)\n'.join('#block[#set text(size:11.5pt)\n'+reading(part,p)+']\n' for part in magic_parts))
 subprocess.run([os.sys.executable,str(BOOK/'integrate_learning.py')],check=True)
 parts.append('#include "learning.typ"\n')
 parts.append(manuscript('06-playing.md','6','Playing the Game','Overhead square-grid scene: one guardian blocks a doorway while companions use cover and a forced push opens an escape route. Clear spaces and no decorative grid distortion.'))
@@ -464,7 +481,9 @@ for tier in ['Universal']:
   if p.name.startswith('signature-') or p.stem in redirects:continue
   m=re.search(r'\*\*Tier / minimum level:\*\*\s*(\w+)',p.read_text())
   if m and m.group(1)==tier:paths.append(p)
- if paths:parts.append(ability_browser(paths,tier))
+ if paths:
+  parts.append(ability_browser(paths,tier))
+  parts.append('#illustration("elixirs",height:278pt,fit:"cover")\n')
 parts.append(manuscript('10-equipment.md','10','Equipment and Recipes'))
 parts.append(doc(DESIGN/'market.md','market-reference',wide=True))
 for folder,title in [('equipment','Equipment entries'),('recipes','Recipes')]:
@@ -475,12 +494,27 @@ for folder,title in [('equipment','Equipment entries'),('recipes','Recipes')]:
  parts.append(flow(entries)+('#tail-art("recipes")\n' if folder=='recipes' else ''))
 parts.append(manuscript('11-summons.md','11','Summoned Companions'))
 parts.append(summon_roster())
-for p in sorted((DESIGN/'bestiary/summons').glob('*.md'),key=name):parts.append(summon_card(p))
+profiles=sorted((DESIGN/'bestiary/summons').glob('*.md'),key=name)
+# The first form fits below the roster. Keep subsequent pairs together and
+# enlarge the shorter profiles to use the available page at reading size.
+parts.append(summon_card(profiles[0]))
+pair=[]
+for p in profiles[1:]:
+ scene={'clockwork-scout':'scout','restless-corpse':'shambler'}.get(p.stem)
+ if scene:
+  assert not pair
+  parts.append('#pagebreak(weak:true)\n'+summon_card(p)+'#illustration('+q(scene)+',height:318pt,fit:"cover")\n')
+ else:
+  pair.append(summon_card(p))
+  if len(pair)==2:
+   parts.append('#pagebreak(weak:true)\n#profile-pair(spacious=>['+''.join(pair).replace('#companion-card(', '#companion-card(spacious:spacious,')+'])\n')
+   pair=[]
+assert not pair
 parts.append(section('12','Scars and Survival'))
 p=DESIGN/'rules/wounds.md';record(p,'scar-reference');parts.append('#metadata('+q(key(p))+')<'+key(p)+'>\n'+render(clean(p),p,base=1))
 parts.append('#tail-art("wounds")\n')
 parts.append(section('13','Ready-to-Play Heroes'))
-parts.append('#twocol[These six level-1 heroes show complete creation, including their starting DP and paid equipment. Use one as written or follow its ledger as an example. A changed choice must still meet requirements. Lira is an archer built as a Blade; the Warden provides another route to a wilderness-focused hero.]\n')
+parts.append('#twocol[Choose a level-1 hero and start playing, or follow the ledger to see how they spent their starting DP and coins. If you trade one choice for another, check its requirements. Lira, for example, is an archer who chose the Blade class. You could also build a wilderness archer as a Warden.]\n')
 hero_intro=(DESIGN/'characters/README.md').read_text()
 hero_rows=[line for line in hero_intro.splitlines() if line.startswith('|')]
 assert sum(line.startswith('| [') for line in hero_rows)==6, 'Expected six character overview rows'

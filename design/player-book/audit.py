@@ -30,11 +30,15 @@ for shared in ['vision.md','ancestry-procedures.md','objectives.md']:
 art=json.loads((B/'art/interior-prompts.json').read_text())+json.loads((B/'art/revision-prompts.json').read_text())+json.loads((B/'art/class-cutout-prompts.json').read_text())+json.loads((B/'art/reference-prompts.json').read_text())+json.loads((B/'art/ancestry-expansion-prompts.json').read_text())+[json.loads((B/'art/ancestry-lineup-prompt.json').read_text())]
 missing_art=[x['path'] for x in art if not (R/x['path']).is_file()]
 if missing_art:errors.append(f'{len(missing_art)} missing illustration assets')
-# Verify complete ancestry trait rules reach the PDF, not only the entry titles.
+# The default reading order interleaves the columns at italic lead-ins.
+# Check each complete trait against the PDF content stream in card order.
+trait_text=norm(subprocess.check_output(['pdftotext','-raw',str(pdf),'-'],text=True))
 for entry in (x for x in m['included'] if x['kind']=='trait'):
  source=(R/entry['path']).read_text()
  rules=source.split('## Rules',1)[1].split('**Ancestry:**',1)[0].strip()
- if norm(rules) not in n:errors.append('Ancestry trait rules missing or split: '+entry['path'])
+ opening=norm(source.split('\n\n')[1])
+ if opening and opening*2 in trait_text:errors.append('Repeated trait opening: '+entry['path'])
+ if norm(rules) not in trait_text:errors.append('Ancestry trait rules missing or split: '+entry['path'])
 for portrait in (B/'art/interior').glob('ancestry-*-cutout.png'):
  from PIL import Image
  with Image.open(portrait) as im:
@@ -85,7 +89,7 @@ for book in books:
    if norm(value) not in n:errors.append('Missing spell block text: '+spell['id'])
  for row in book['rows']:
   if norm(row[1]) not in n:errors.append('Missing spell: '+row[1])
-for phrase in ['Choose your languages', 'Ordinary languages', 'Uncommon and ancient languages', 'Use languages at the table', 'Keep learning grounded']:
+for phrase in ['Choose your languages', 'Ordinary languages', 'Uncommon and ancient languages', 'Use languages at the table', 'Learn a language']:
  if norm(phrase) not in n:errors.append('Missing language section: '+phrase)
 for row in (R/'design/rules/languages.md').read_text().splitlines():
  if row.startswith('| ') and not row.startswith('| Language'):

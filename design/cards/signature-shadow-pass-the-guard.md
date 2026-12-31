@@ -1,6 +1,6 @@
 # Read the Room
 
-*Your words turn a room before your enemies can settle it.*
+*You watch where their eyes go when the subject changes.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Grab and Hurl
 
-*Your hands turn bodies and momentum into weapons.*
+*You find a good grip and give a mighty heave.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Stand Together
 
-*You give frightened companions a place to stand together.*
+*Shoulder to shoulder, you watch each other’s blind side.*
 
 ## Rules
 

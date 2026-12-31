@@ -1,6 +1,6 @@
 # Coordinated Rush
 
-*Your companions know the moment your signal calls them to seize.*
+*You drop your hand. The whole line surges forward.*
 
 ## Rules
 

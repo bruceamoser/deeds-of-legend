@@ -1,6 +1,6 @@
 # Predict the Motion
 
-*You study a foe until its movements reveal a weakness.*
+*The weight shifts to the back foot. You know where the next step lands.*
 
 ## Rules
 

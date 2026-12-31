@@ -89,11 +89,11 @@
   })
 }
 
-#let signature-menu(body) = block(width:100%,stroke:.5pt+gold,inset:7pt,breakable:false)[
-  #set text(size:9pt)
-  #set par(leading:.2em,spacing:3pt)
-  #set list(spacing:1pt)
-  #show heading.where(level:2): it => block(above:0pt,below:4pt,text(size:10pt,weight:"bold",fill:forest,it.body))
+#let signature-menu(body) = block(width:100%,stroke:.5pt+gold,inset:12pt,breakable:false)[
+  #set text(size:11.3pt)
+  #set par(leading:.4em,spacing:3pt)
+  #set list(spacing:5pt)
+  #show heading.where(level:2): it => block(above:0pt,below:4pt,text(size:12pt,weight:"bold",fill:forest,it.body))
   #body
 ]
 #let cost-matrix(head,spellbooks,techniques) = {
@@ -140,11 +140,12 @@
     box(icons))
 ]
 #let card(title, tier, req, action, attr, tags, price, key, body, icons: []) = {
+  let roomy = req.contains("Class Shepherd") or (req.contains("Class Intellect") and tier != "7")
   let whole = block(width:100%,stroke:.7pt+gold,radius:3pt,clip:true,fill:rgb("#fbf8ef"),above:7pt,below:5pt)[
     #card-heading(title,key,tier:tier,icons:icons)
-    #block(inset:(x:7pt,y:5pt))[
-      #set text(size:9.4pt)
-      #set par(leading:.27em,spacing:.45em)
+    #block(inset:(x:8pt,y:if roomy {10pt} else {5pt}))[
+      #set text(size:if roomy {10.8pt} else {9.4pt})
+      #set par(leading:if roomy {.36em} else {.27em},spacing:.45em)
       #set list(indent:9pt,body-indent:3pt,spacing:1.5pt)
       #text(size:8.6pt,weight:"bold")[#action · #attr]
       #h(1fr)#text(size:8pt,price)
@@ -168,12 +169,16 @@
     #body
   ]
 ]
-#let companion-card(title,key,asset,intro,body) = block(width:100%,stroke:.8pt+gold,radius:4pt,clip:true,fill:rgb("#fbf8ef"),breakable:false,above:6pt,below:8pt)[
+#let profile-pair(cards) = layout(size => {
+  let larger = cards(true)
+  if measure(block(width:size.width,larger)).height <= 680pt {larger} else {cards(false)}
+})
+#let companion-card(title,key,asset,intro,body,spacious:false) = block(width:100%,stroke:.8pt+gold,radius:4pt,clip:true,fill:rgb("#fbf8ef"),breakable:false,above:6pt,below:8pt)[
   #card-heading(title,key,title-size:16pt)
-  #block(inset:7pt)[
+  #block(inset:if spacious {11pt} else {7pt})[
     #show heading.where(level:3): it => block(above:3pt,below:2pt,text(size:10pt,weight:"bold",it.body))
-    #set text(size:9.5pt)
-    #set par(leading:.3em,spacing:.45em)
+    #set text(size:if spacious {10.6pt} else {9.5pt})
+    #set par(leading:if spacious {.36em} else {.3em},spacing:.45em)
     #intro
     #v(5pt)#line(length:100%,stroke:.5pt+gold)#v(3pt)
     #body
@@ -198,8 +203,8 @@
 #let class-panel(title,key,body) = block(width:100%,stroke:.7pt+gold,radius:3pt,clip:true,breakable:false)[
   #card-heading(title,key,title-size:18pt)
   #block(inset:10pt)[
-    #set text(size:9.5pt)
-    #set par(leading:.28em,spacing:.5em)
+    #set text(size:10.8pt)
+    #set par(leading:.36em,spacing:.5em)
     #show heading.where(level:2): it => block(above:7pt,below:4pt,text(size:11pt,weight:"bold",it.body))
     #body
   ]

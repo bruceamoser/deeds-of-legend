@@ -1,6 +1,6 @@
 # Fast Talk
 
-*Your words turn a room before your enemies can settle it.*
+*You’re halfway through the explanation before they can object.*
 
 ## Rules
 

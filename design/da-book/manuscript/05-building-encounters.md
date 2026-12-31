@@ -1,19 +1,16 @@
 # Building Encounters
 
-An encounter asks the heroes to make a consequential choice. A fight might decide
-who holds a bridge, whether a prisoner escapes, or how much danger the company
-accepts to recover a lost object. Begin with that purpose. Then choose creatures
-and a place that make the decision interesting.
+Who holds the bridge if the heroes leave to chase a fugitive? Decide what’s at
+stake before you choose a map or a roster.
 
-**Combat Value**, or **CV**, helps compare creatures and assemble an initial roster.
-It does not account perfectly for a particular party, map or combination of abilities.
-Use the budgets in this chapter as estimates. Check how the actual roster, terrain
-and party affect the danger before you run the encounter.
+Use **Combat Value**, or **CV**, to compare creatures and estimate the danger.
+Check the estimate against the party’s strengths, the terrain and the ways the
+creatures can combine their abilities.
 
 ## Prepare the encounter in six decisions
 
 1. **Choose the objective.** What do the heroes want, and what does the opposition want?
-2. **Review the party.** Note actual levels, attack options, healing, control, mobility,
+2. **Review the party.** Note levels, attack options, healing, control, mobility,
    supplies, current HP/SP and available Grit.
 3. **Choose an initial CV budget.** Account for party size, level and intended danger.
 4. **Select a roster.** Give its members useful roles and understandable reasons to act.
@@ -27,7 +24,6 @@ reinforcement wave is part of the danger, even if it begins off the map.
 ## Starting budgets
 
 For four heroes of the same level, an initial standard budget is **32 + 8 × level**.
-Use the row below as a first estimate, then examine the actual matchup.
 
 | Level | Standard CV budget |
 |---:|---:|
@@ -49,8 +45,7 @@ Use the row below as a first estimate, then examine the actual matchup.
 | Hard | 1.5 | Signal the danger and review the roster's combined abilities carefully. |
 | Extreme | 2 | Treat as a deliberate major risk; make its stakes and alternatives clear. |
 
-Use these difficulty estimates alongside the party’s actual capabilities and
-resources. Pay particular attention to disabling effects. Several enemies that
+Check the heroes’ remaining resources. Several enemies that
 prevent heroes from acting can make an encounter much more dangerous than its
 CV total suggests.
 
@@ -163,11 +158,10 @@ than its total suggests.
 Healing follows the same rules for players and ordinary NPCs. A healer pays the
 printed SP cost before resolution and must have enough SP. Free hands, range,
 actions, Life resistance and opportunity attacks matter. An ordinary NPC healer has 6 SP unless its entry prints another reserve. Give the
-party visible information about enemy healing; track the actual reserve.
+party signs that an enemy can heal. Track the SP the healer spends.
 
-A flying creature needs the flight actually printed on its card. Review its ability
-to attack while staying out of reach and what the party can do about that. Do not
-assume every party has a ranged solution because bows exist in the equipment list.
+Check the card for flight. Can the creature attack from beyond the heroes’ reach?
+Check who brought a bow and who has a clear shot.
 Place cover, objectives or approaches that make the encounter playable, or present
 the creature as a danger to avoid until prepared.
 
@@ -175,8 +169,8 @@ Summons consume their controller's commands. At the end of its controller's turn
 an uncommanded summon disappears. Before then, it does nothing;
 it does not provide a free guard, scout or opportunity attack. Its six-square
 tether, inability to receive healing and disappearance when its controller falls
-all affect its usefulness. Count what it can actually do, not an imaginary independent
-turn. Do not automatically increase the budget to erase a summoner's investment.
+limit what it can do. Count only the actions its controller can command. The
+presence of a summoner alone is no reason to raise the budget.
 
 ## Observe, then adjust the estimate
 
@@ -187,5 +181,4 @@ happened to judge the danger of the next encounter.
 If an encounter disappoints, identify the cause before changing all its numbers.
 Was the enemy unreachable? Did the party overlook a capability because it was
 unclear? Did control remove too many turns? Did both sides spend their time healing?
-Adjust that part when preparing the next encounter. Preserve what made the
-situation memorable.
+Use the answer to decide what to change next time.

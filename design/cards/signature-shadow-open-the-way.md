@@ -1,6 +1,6 @@
 # Open the Way
 
-*You leave danger looking at the place where you used to stand.*
+*You ease the mechanism along without a click.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Rebuking Light
 
-*Harm to your companions kindles light along your weapon.*
+*A flash answers the blow that hurt your companion.*
 
 ## Rules
 

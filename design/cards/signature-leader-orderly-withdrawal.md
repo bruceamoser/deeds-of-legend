@@ -1,6 +1,6 @@
 # Lead by Example
 
-*You show the way through danger with your own movement.*
+*The others see you land the first blow.*
 
 ## Rules
 

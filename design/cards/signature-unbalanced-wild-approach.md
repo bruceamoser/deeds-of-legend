@@ -1,6 +1,6 @@
 # Go Berserk
 
-*Your fury turns pain and peril into a reason to keep moving.*
+*You throw yourself into the fight with your guard wide open.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Over My Body
 
-*You put yourself between another person and the worst of the blow.*
+*Somehow you’re still on your feet, still in the way.*
 
 ## Rules
 

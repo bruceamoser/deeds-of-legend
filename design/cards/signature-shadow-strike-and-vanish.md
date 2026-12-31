@@ -1,6 +1,6 @@
 # Hamstring
 
-*You strike where another presence has left an opening.*
+*You cut low as your opponent shifts their weight.*
 
 ## Rules
 

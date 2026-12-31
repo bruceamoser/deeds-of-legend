@@ -1,6 +1,6 @@
 # Make It Last
 
-*Your careful work leaves useful magic in familiar tools.*
+*A twist of your fingers turns down the flame.*
 
 ## Rules
 

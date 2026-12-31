@@ -1,6 +1,6 @@
 # Measured Guard
 
-*Your guard makes an opening of the stroke meant for you.*
+*You feel the weight of the blow before you answer.*
 
 ## Rules
 

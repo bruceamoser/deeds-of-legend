@@ -2,9 +2,20 @@
 
 The two softcovers are scheduled for April 2, 2027. Bruce supplied the day and month. The year is the next April after the December 2026 review. Prices follow his approximate $7 equal-channel target. See [pricing](pricing.md), [visual review](visual-review.md) and [the checklist](checklist.md).
 
-Bruce selected arched frames (direction B), the existing dragon crest, his byline and creative roles, the five proofreaders and playtesters, the dedication to Kandi, First edition and permission to copy the play aids for personal noncommercial use. The copyright range runs from 2024 through the planned publication year. The two paintings, ferry panoramic scene and transparent treasure are AI-generated for this edition. The [Legend System SRD](https://omniscientforge.com/system/) and its license file limit the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) grant to SRD rules text, tables and reusable examples. The notice on p. 2 credits Bruce Moser for Legend System design separately and distinguishes the Deeds material.
+Bruce selected arched frames (direction B), the existing dragon crest, his byline and creative roles, the five proofreaders and playtesters, the dedication to Kandi, First edition and permission to copy the play aids for personal noncommercial use. The copyright range runs from 2024 through the planned publication year. Generated art includes the two cover paintings, ferry panorama, transparent treasure and 18 new interior pieces in the second pass. The [Legend System SRD](https://omniscientforge.com/system/) and its license file limit the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) grant to SRD rules text, tables and reusable examples. The notice on p. 2 credits Bruce Moser for Legend System design separately and distinguishes the Deeds material.
 
-No ISBN is assigned in the source. Keep unassigned numbers out of public files. Local proposals and cover JPGs are under `output/pdf/bowker/`. After approval recheck the dashboard for each unused number. Verify each title, subtitle, format, author, publisher, edition, release date, price, status and cover. Enter only saved paperback assignments in `design/publication/edition.json`, then rebuild every edition. Confirm page 2 shows the right number on each proof. Do not use the paperback number for a separate digital edition.
+## Paperback records
+
+Bruce authorized both records, both approved JPGs and publication of the site. The [Bowker dashboard](https://www.myidentifiers.com/isbn_dashboard) confirmed both submissions on December 31, 2026. Both displayed **Pending** and offered a change link for the uploaded image. The unused numbers had no earlier title assignments. Local JPGs and the submission log are in `output/pdf/bowker/`. Use each number only for its stated paperback. Digital readers identify the corresponding print edition on page 2.
+
+| Deeds of Legend subtitle | Paperback ISBN | Billed pages | US price |
+|---|---|---:|---:|
+| Player’s Book | 979-8-9833693-4-4 | 244 | $44 |
+| Dungeon Architect’s Guide & Bestiary | 979-8-9833693-5-1 | 304 | $51 |
+
+Both are English-language trade paperbacks by Bruce Moser, Games, forthcoming April 2, 2027. Bowker locks the publisher to Omniscient Forge LLC. The credits use Bruce’s spelling, OmniscientForge LLC. The edition number accepts values above one only and the optional copyright selector ended in 2026. Both fields are blank there. The books state First edition and © 2024–2027 Bruce A. Moser.
+
+The [publisher page](https://omniscientforge.com/deeds-of-legend/) went live from publisher commit a6653ee. The site and deployment checks passed. The books section, legacy route, Workshop, downloads and images returned HTTP 200. A rendered comparison of the two samples and two worksheet PDFs found no differences from the later interior proof.
 
 ## Reproduction
 

@@ -1,6 +1,6 @@
 # Reading the Weave
 
-*Patterns in magic reveal their purpose to your patient scrutiny.*
+*You trace the loose thread that might unravel the spell.*
 
 ## Rules
 

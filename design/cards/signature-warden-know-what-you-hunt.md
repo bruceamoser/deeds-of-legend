@@ -1,6 +1,6 @@
 # Death from the Blind Spot
 
-*Your paired weapons move like branches in a sudden wind.*
+*You slip around the edge of your quarry’s sight.*
 
 ## Rules
 

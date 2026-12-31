@@ -1,6 +1,6 @@
 # The Cannonball
 
-*Your hands turn bodies and momentum into weapons.*
+*You tuck your head and drive straight through the rough ground.*
 
 ## Rules
 

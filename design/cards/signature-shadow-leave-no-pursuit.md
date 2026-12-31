@@ -1,6 +1,6 @@
 # The Cutting Word
 
-*Your words turn a room before your enemies can settle it.*
+*An arched eyebrow can hurt as much as a well-aimed insult.*
 
 ## Rules
 

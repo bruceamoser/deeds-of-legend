@@ -79,3 +79,18 @@ with (out/'matches.txt').open('w') as f:
         for k in list(art)[:i]:
             distance=perceptual[h]-perceptual[k]
             if distance<=7: print('Check',distance,art[h],art[k],file=f)
+
+# A copy can be renamed or embedded under a different PDF xref.
+# Only shared marks and functional, miniature discipline glyphs may recur.
+if not sys.argv[1:]:
+    for digest, uses in art.items():
+        if len(uses) == 1:
+            continue
+        placements = [row for row in rows if row[3] == digest]
+        if all(row[0] == 'Player' and max(row[6:]) <= 22 for row in placements):
+            continue
+        if set(uses) <= {'Guide 1','Player 1','Guide 2','Player 2',
+                         'Player 236','Player 237','Player 238','Player 239'} and all(
+                max(row[6:]) <= 100 for row in placements):
+            continue
+        raise ValueError(f'Illustration repeated across the set: {uses}')

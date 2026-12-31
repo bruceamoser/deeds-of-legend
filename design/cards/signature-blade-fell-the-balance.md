@@ -1,6 +1,6 @@
 # Not So Fast
 
-*Your blade finds room in the press of bodies.*
+*You catch the runner halfway through a stride.*
 
 ## Rules
 

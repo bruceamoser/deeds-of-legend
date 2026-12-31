@@ -1,6 +1,6 @@
 # Great Shape
 
-*The wild lends you another shape without taking away your own life.*
+*The air catches under your new wings.*
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # The Shepherd's Call
 
-*You call living strength back into those who need it.*
+*You trace a small sign where each companion can feel it.*
 
 ## Rules
 

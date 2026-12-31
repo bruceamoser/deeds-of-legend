@@ -1,6 +1,6 @@
 # Arcane Deflection
 
-*You turn unstable magic into motion and shelter.*
+*The spell breaks against you with a rush of air.*
 
 ## Rules
 

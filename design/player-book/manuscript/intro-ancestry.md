@@ -1,6 +1,6 @@
 # Ancestry, culture and background
 
-Choose the people, places and experiences that shaped you. Choose two ancestry traits, a culture and a background. Any ancestry may come from any culture. An ancestry’s familiar temperament describes a tendency, never an obligation or an automatic attribute modifier.
+Choose two ancestry traits, a culture and a background. Any ancestry may come from any culture. You decide whether your hero shares the temperament their people are known for. It gives no automatic attribute modifier.
 
 Your ancestry supplies inherited traits. Culture describes a community and its traditions; background recalls something you did or experienced before adventuring. Only a trait’s printed rules grant mechanical benefits. Base-statistic changes are permanent; other benefits last while their stated circumstances apply.
 

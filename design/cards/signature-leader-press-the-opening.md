@@ -1,6 +1,6 @@
 # Press the Opening
 
-*Your companions know the moment your signal calls them to seize.*
+*You spot a gap in the guard and call a name.*
 
 ## Rules
 

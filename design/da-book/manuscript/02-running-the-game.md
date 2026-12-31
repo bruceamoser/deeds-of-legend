@@ -68,13 +68,12 @@ means in the current situation.
 > establish that Weak gets an account from shore, Standard persuades him to guide
 > them along the bank, and Strong also earns the use of his boat once the alarm is
 > resolved. The roll cannot make him know who rang the bell. A natural 111 might
-> add that another listener reports the conversation; his account remains gained.
+> mean a bystander reports the conversation. The heroes still have the ferryman’s account.
 
-If another attempt would be identical and could be repeated without cost, danger
-or change, summarize the work instead of asking for rolls until someone gets
-Strong. Where an attempt consumes meaningful time, state how much time and what
-may change. Let a new approach change the circumstances rather than charging a
-roll simply for the privilege of trying again.
+If the heroes can repeat the same attempt safely and at no cost, describe how
+they finish the work. If time matters, tell them how long another attempt takes
+and what might change while they work. When they try a different approach,
+consider whether they still need to roll.
 
 ## Information, perception and hiding
 

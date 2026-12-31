@@ -132,7 +132,7 @@
      #whole
      #v(8pt)
      #metadata((path:art)) <art-placement>
-     #align(center,image(art,height:630pt - h,width:100%,fit:"contain"))
+     #align(center,image(art,height:661pt - h,width:100%,fit:"contain"))
     ]
    } else {whole}
   } else {

@@ -1,6 +1,6 @@
 # Deliberate Spark
 
-*You turn unstable magic into motion and shelter.*
+*A pinprick of flame, then a thump you feel in your ribs.*
 
 ## Rules
 

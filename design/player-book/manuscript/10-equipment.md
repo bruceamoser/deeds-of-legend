@@ -34,14 +34,13 @@ Choose compatible ammunition for each ranged weapon. Check that supply after fir
 
 ## Bulk and hands
 
-Record each carried item's **Bulk**. Bulky gear such as a bedroll or a coil of rope takes up pack space. Count its listed Bulk. Pocket-sized gear such as lock picks, a map or a healing bottle has 0 Bulk. Ordinary Travel Clothes also have 0 Bulk, worn or packed. A pack adds its own Bulk and does
-not erase its contents. Capacity is 10 + 3 × Brawn. Each Bulk above capacity reduces
+Record each carried item's **Bulk**. Bulky gear such as a bedroll or a coil of rope takes up pack space. Count its listed Bulk. Pocket-sized gear such as lock picks, a map or a healing bottle has 0 Bulk. Ordinary Travel Clothes also have 0 Bulk, worn or packed. Count the pack’s Bulk along with everything inside it. Capacity is 10 + 3 × Brawn. Each Bulk above capacity reduces
 Speed by 1, to a minimum of 0.
 
-A single compatible weapon serves all the attacks that can use it. Ordinary weapon
-appearance changes no mechanics. A flaming melee weapon can add its printed fire
-effect to a compatible attack; it cannot become a ranged weapon simply because
-you chose a ranged card.
+Use the same weapon for any attack that allows it. Describe an ordinary weapon
+however you like. Its appearance changes no rules. A flaming melee weapon can add
+its printed fire effect to a compatible attack. Choosing a ranged card won’t let
+you fire that weapon across the room.
 
 Track occupied hands. Healing requires a free hand. A bow, two-handed weapon, or
 weapon-and-shield combination leaves none. Drawing for an attack is part of that
@@ -52,7 +51,7 @@ is no automatic free grip-change exception.
 
 A supply bundle has an inventory die instead of a counted number of uses. After
 using it, roll that die. On a **1**, reduce it one step. On any other result it stays
-where it is. The use you just completed still works.
+where it is. Even the last use works.
 
 **d20 → d12 → d10 → d8 → d6 → d4 → out**
 

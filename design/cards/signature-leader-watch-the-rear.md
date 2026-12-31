@@ -1,6 +1,6 @@
 # Watch the Rear
 
-*You show the way through danger with your own movement.*
+*You’ve been watching the road behind you all along.*
 
 ## Rules
 

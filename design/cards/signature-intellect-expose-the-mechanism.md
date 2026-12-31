@@ -1,6 +1,6 @@
 # Shatter the Guard
 
-*You study a foe until its movements reveal a weakness.*
+*The shield dips. There’s your opening.*
 
 ## Rules
 

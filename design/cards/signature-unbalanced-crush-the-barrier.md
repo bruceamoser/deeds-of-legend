@@ -1,6 +1,6 @@
 # Rampage
 
-*You strike the line with the force of your whole approach.*
+*You pick a line through the crowd and take it.*
 
 ## Rules
 

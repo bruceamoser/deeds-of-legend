@@ -1,6 +1,6 @@
 # Take the Wound
 
-*You put yourself between another person and the worst of the blow.*
+*The pain meant for your friend takes your breath away.*
 
 ## Rules
 

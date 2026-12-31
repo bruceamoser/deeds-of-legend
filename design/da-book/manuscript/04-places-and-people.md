@@ -1,12 +1,10 @@
 # Places and People
 
-A settlement becomes memorable when the heroes have a reason to return. Perhaps
-the innkeeper knows their names, a workshop holds an unfinished commission, or
-a friend waits for news. You can build that connection with a few people and
-places before you know the region's ancient history.
+The innkeeper knows the heroes by name. A smith still has their unfinished
+commission. A friend waits for news. Give the company a reason to come back.
 
-Decide with your group what magic looks
-like, how distant communities exchange news, and which powers shape local life.
+Decide with your group what magic looks like, how distant communities exchange
+news, and which powers shape local life.
 Keep those choices separate from rules that apply to every character.
 
 ## Begin within reach

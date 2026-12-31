@@ -1,6 +1,6 @@
 # Volley
 
-*You follow the quarry with patient eyes and a ready shot.*
+*Your arrows patter down like hail.*
 
 ## Rules
 

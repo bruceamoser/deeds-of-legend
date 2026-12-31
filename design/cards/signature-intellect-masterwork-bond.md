@@ -1,6 +1,6 @@
 # Masterwork Bond
 
-*Your careful work leaves useful magic in familiar tools.*
+*You finish the binding with a craftsman’s flourish.*
 
 ## Rules
 

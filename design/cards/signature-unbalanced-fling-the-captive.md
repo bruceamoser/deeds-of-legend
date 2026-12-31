@@ -1,6 +1,6 @@
 # Over the Top
 
-*Your hands turn bodies and momentum into weapons.*
+*Your companion grins and offers you a boot to lift.*
 
 ## Rules
 

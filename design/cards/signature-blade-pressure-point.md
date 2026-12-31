@@ -1,6 +1,6 @@
 # Cleave
 
-*Your blade finds room in the press of bodies.*
+*Your swing carries on into a second foe.*
 
 ## Rules
 

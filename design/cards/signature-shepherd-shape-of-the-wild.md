@@ -1,6 +1,6 @@
 # Shape of the Wild
 
-*The wild lends you another shape without taking away your own life.*
+*You settle into a gait you’ve watched a hundred times.*
 
 ## Rules
 

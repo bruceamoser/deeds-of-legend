@@ -1,6 +1,6 @@
 # The Fold
 
-*Your steady presence gathers scattered courage.*
+*The Fold gathers around you like the walls of a familiar house.*
 
 ## Rules
 

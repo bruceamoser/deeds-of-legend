@@ -1,6 +1,6 @@
 # Test the Hypothesis
 
-*You recognize the useful detail and show your companions how to act on it.*
+*You lay out the evidence and ask where the plan could go wrong.*
 
 ## Rules
 

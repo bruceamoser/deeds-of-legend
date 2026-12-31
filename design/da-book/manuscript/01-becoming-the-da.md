@@ -3,7 +3,6 @@
 Rain runs down the broken gate. Beyond it, a lantern moves where no living guard
 should stand. One hero reaches for a weapon; another recognizes the lantern's
 signal. You describe the light, answer their questions, and ask what they do.
-Their answer is where the adventure begins.
 
 As the **Dungeon Architect**, or **DA**, you portray the world beyond the heroes.
 You give its inhabitants purposes, reveal what the characters can perceive, and
@@ -28,9 +27,9 @@ Specialist abilities matter when the task calls for their expertise or their
 printed benefits.
 
 Make consequences follow established circumstances. A guard who heard shouting
-may investigate. A merchant whose stock was saved may offer favorable terms. Once
-the group learns these connections, preparation and clever choices become useful.
-They can trust that a door stays unlocked after they unlock it.
+may investigate. A merchant whose stock was saved may offer favorable terms. If the
+heroes unlock a door, they can count on finding it unlocked on the way back
+unless someone had a reason and a chance to lock it again.
 
 ## Before the first session
 
@@ -105,10 +104,9 @@ an existing card covers it, and what makes its outcome uncertain. If the players
 have solved the problem through their actions, describe the result. If danger or
 uncertainty remains, establish the stakes and call for the appropriate roll.
 
-You can make a consistent ruling without designing a permanent subsystem. Explain
-it briefly, apply it to comparable situations, and note a question for later
-review if it is likely to recur. If a mistaken ruling materially changes a player's
-decision, offer to revisit that decision before proceeding.
+Explain your ruling and use it again when the same circumstances arise. Write
+down recurring questions for later. If a bad call led a player to choose
+differently, give them a chance to change their mind before play continues.
 
 ## At the end of the session
 
@@ -116,6 +114,5 @@ Ask what the heroes intend to do next. Record people helped or harmed, promises,
 new information, treasure and unresolved threats. Confirm HP, SP, treatment allowances, scars,
 Grit and supplies with the players. Use their plans to prepare the next session.
 
-For a first outing, [The Bell at the Crossing](03a-bell-at-the-crossing.md) provides
-a small place, a solvable problem and several people with reasons to care. Use it
-whole or borrow the pieces that suit your table.
+For a first outing, run [The Bell at the Crossing](03a-bell-at-the-crossing.md)
+or borrow its ferry house, the stranded travelers and the false signal.
