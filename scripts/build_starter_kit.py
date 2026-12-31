@@ -61,6 +61,9 @@ def main():
             raise RuntimeError('Incorrect publication edition: '+name)
         if not all(item in front for item in ('Bruce Moser', 'Bruce A. Moser', 'OmniscientForge LLC', 'Publication and credits', 'AI-generated artwork', 'CC BY 4.0', 'Kandi')):
             raise RuntimeError('Missing Deeds publication credits: '+name)
+        testers = 'Eric Talarico, Chris Bennett, Tyler Siders, Paul Schirf and Stewart Voit'
+        if testers not in ' '.join(front.split()):
+            raise RuntimeError('Incorrect proofreading and playtesting credit: '+name)
         if re.search(r'\b(?:Codex|ChatGPT|OpenAI)\b',front,re.I):
             raise RuntimeError('Unexpected production attribution on publication page: '+name)
         records.append(dict(file=name,pages=pages,bytes=destination.stat().st_size,sha256=sha(destination)))
