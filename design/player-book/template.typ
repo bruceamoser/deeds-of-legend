@@ -5,7 +5,7 @@
 #let ink = rgb("#28251c")
 #let chapter-name = state("chapter-name", "Player’s Book")
 #let setup(body) = {
-  set document(title: "Deeds of Legend — Player’s Book", author: "Bruce A. Moser")
+  set document(title: "Deeds of Legend — Player’s Book", author: "Bruce Moser")
   set text(font: "EB Garamond", size: 10.5pt, fill: ink, lang: "en", hyphenate: true)
   set par(leading: 0.42em, spacing: 0.65em, justify: false)
   set page(width: 612pt, height: 792pt, margin: (left: 42pt, right: 42pt, top: 52pt, bottom: 46pt), fill: paper,
@@ -15,7 +15,7 @@
           image("art/interior/"+item.asset+".png",width:item.width*1pt,height:item.height*1pt,fit:"contain"))
       }
     },
-    header: context {
+    header-ascent: 22%, footer-descent: 25%, header: context {
       grid(columns: (1fr, 1fr), text(font: "Cinzel", size: 8pt, fill: forest)[Deeds of Legend],
         align(right, text(size: 8pt, fill: forest, {
           let hs = query(heading.where(level: 1)).filter(h => h.location().page() <= here().page())
@@ -26,7 +26,7 @@
     footer: context {
       line(length: 100%, stroke: .5pt + gold)
       v(4pt)
-      grid(columns: (1fr, 1fr), text(size: 8pt)[Player’s Book · Playtest Edition],
+      grid(columns: (1fr, 1fr), text(size: 8pt)[Player’s Book],
         align(right, text(font: "Cinzel", size: 9pt, counter(page).display())))
     })
   set heading(numbering: none)
@@ -174,7 +174,7 @@
     #show heading.where(level:3): it => block(above:3pt,below:2pt,text(size:10pt,weight:"bold",it.body))
     #set text(size:9.5pt)
     #set par(leading:.3em,spacing:.45em)
-    #grid(columns:(1.5fr,1fr),gutter:12pt,[#intro],[#illustration(asset,height:130pt)])
+    #intro
     #v(5pt)#line(length:100%,stroke:.5pt+gold)#v(3pt)
     #body
   ]
@@ -254,3 +254,14 @@
     }
   }
 }
+
+// Keep each ready-to-play hero's changing resources on the same spread.
+#let record-space(fields,notes) = block(height:1fr,layout(size=>{
+  if size.height > 85pt {
+    let h = calc.min(260pt,size.height - 20pt)
+    v(10pt)
+    grid(columns:(1fr,)*4,gutter:6pt,..fields.map(f=>form-field(f,height:36pt)))
+    v(6pt)
+    form-field(notes,height:h - 42pt)
+  }
+}))

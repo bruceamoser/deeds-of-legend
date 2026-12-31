@@ -4,11 +4,11 @@
 #let paper = rgb("#f7f3e9")
 #let ink = rgb("#28251c")
 #let setup(body) = {
- set document(title:"Deeds of Legend — Dungeon Architect’s Guide & Bestiary",author:"Bruce A. Moser")
+ set document(title:"Deeds of Legend — Dungeon Architect’s Guide & Bestiary",author:"Bruce Moser")
  set text(font:"EB Garamond",size:10.5pt,fill:ink,lang:"en",hyphenate:true)
  set par(leading:.4em,spacing:.6em,justify:false)
  set page(width:612pt,height:792pt,margin:(left:42pt,right:42pt,top:52pt,bottom:46pt),fill:paper,
- header:context {
+ header-ascent:22%,footer-descent:25%,header:context {
   grid(columns:(1fr,1fr),text(font:"Cinzel",size:8pt)[Deeds of Legend],align(right,text(size:8pt,{
    let hs=query(heading.where(level:1)).filter(h=>h.location().page() <= here().page())
    if hs.len()>0 {hs.last().body} else {[Dungeon Architect’s Guide]}
@@ -16,7 +16,7 @@
   v(4pt);line(length:100%,stroke:.5pt+gold)
  },footer:context {
   line(length:100%,stroke:.5pt+gold);v(4pt)
-  grid(columns:(1fr,auto),text(size:8pt)[Dungeon Architect’s Guide & Bestiary · Playtest Edition],text(font:"Cinzel",size:9pt,counter(page).display()))
+  grid(columns:(1fr,auto),text(size:8pt)[Dungeon Architect’s Guide & Bestiary],text(font:"Cinzel",size:9pt,counter(page).display()))
  })
  set heading(numbering:none)
  show heading.where(level:1): it=>block(above:0pt,below:12pt)[#text(font:"Cinzel",size:25pt,weight:"bold",fill:forest,it.body)#v(6pt)#line(length:100%,stroke:1pt+gold)]
@@ -44,9 +44,9 @@
 #let rule-table(cols,head,rows,widths:auto,font-size:9.3pt,pad:4pt,blank:false,compact:false)={
  set text(size:font-size)
  set par(leading:.23em,spacing:2pt)
- let t=table(columns:if widths==auto {cols} else {widths},inset:(x:5pt,y:pad),stroke:.3pt+rgb("#cfc7b3"),
- fill:(x,y)=>if y==0 {forest} else if calc.odd(y) {rgb("#ede6d4")} else {paper},
- table.header(repeat:true,..head.map(c=>text(fill:ivory,weight:"bold",c))),
+ let t=table(columns:if widths==auto {cols} else {widths},inset:(x:5pt,y:pad),stroke:if blank {.55pt+rgb("#8d8a80")} else {.3pt+rgb("#cfc7b3")},
+ fill:(x,y)=>if y==0 {forest} else if blank {white} else if calc.odd(y) {rgb("#ede6d4")} else {paper},
+ table.header(repeat:true,..head.map(c=>text(hyphenate:not blank,fill:ivory,weight:"bold",c))),
  ..rows.flatten().map(c=>if blank {block(above:3pt,below:3pt,c)} else {c}))
  layout(size=>{let h=measure(block(width:size.width,t)).height;block(breakable:h>650pt,above:if compact {2pt} else {4pt},below:if compact {3pt} else {6pt},t)})
 }
@@ -154,3 +154,12 @@
  #body]
  #metadata((key:key,edge:"end")) <card-edge>
 ]
+
+#let map-notes(title) = {
+  v(14pt)
+  text(font:"Cinzel",size:10pt,weight:"bold",fill:forest,title)
+  for i in range(6) {
+    v(20pt)
+    line(length:100%,stroke:.4pt+rgb("#b9b2a2"))
+  }
+}

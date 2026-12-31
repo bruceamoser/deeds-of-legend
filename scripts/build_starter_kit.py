@@ -48,29 +48,33 @@ def main():
         'Deeds-of-Legend-DA-Guide-and-Bestiary.pdf': ROOT/'design/da-book/output/heroes-of-legend-da-guide-bestiary.pdf',
     }
     records = []
+    edition = json.loads((ROOT/'design/publication/edition.json').read_text())
     for name, source in books.items():
         destination = out/name; shutil.copy2(source,destination)
         info = subprocess.check_output(['pdfinfo',str(destination)],text=True)
         pages = int(next(line.split(':',1)[1] for line in info.splitlines() if line.startswith('Pages:')))
         front = subprocess.check_output(['pdftotext','-f','2','-l','2',str(destination),'-'],text=True)
-        if 'StarterKitv'+version['version'] not in ''.join(front.split()):
-            raise RuntimeError('PDF edition differs from release/version.json: '+name)
-        if not all(item in front for item in ('Bruce A. Moser', 'OmniscientForge LLC', 'Publication and credits')):
+        isbn = edition['paperback']['player' if 'Players' in name else 'da']
+        if (isbn and isbn not in front) or (not isbn and 'ISBN' in front):
+            raise RuntimeError('Unexpected paperback ISBN: '+name)
+        if edition['edition'] not in front or 'Starter Kit' in front or 'Playtest Edition' in front:
+            raise RuntimeError('Incorrect publication edition: '+name)
+        if not all(item in front for item in ('Bruce Moser', 'Bruce A. Moser', 'OmniscientForge LLC', 'Publication and credits', 'AI-generated artwork', 'CC BY 4.0', 'Kandi')):
             raise RuntimeError('Missing Deeds publication credits: '+name)
-        if re.search(r'\b(?:AI|Codex|ChatGPT|OpenAI)\b',front,re.I):
+        if re.search(r'\b(?:Codex|ChatGPT|OpenAI)\b',front,re.I):
             raise RuntimeError('Unexpected production attribution on publication page: '+name)
         records.append(dict(file=name,pages=pages,bytes=destination.stat().st_size,sha256=sha(destination)))
     notes = out/'READ-ME.txt'
-    notes.write_text(f'Deeds of Legend Starter Kit v{version["version"]}\n\n'
+    notes.write_text(f'Deeds of Legend v{version["version"]}\n\n'
                      'Includes the Player’s Book and Dungeon Architect’s Guide & Bestiary.\n'
                      'Start with the Player’s Book; the DA uses the companion for adventures and creatures.\n'
-                     'Both books cover levels 1–10. This is a digital playtest edition.\n'
+                     'Both books cover levels 1–10. First edition.\n'
                      'Creature CV and encounter budgets remain estimates for table testing.\n'
-                     'Game design: Bruce A. Moser.\n')
+                     'Game design: Bruce Moser.\n')
     manifest = out/'manifest.json'
     manifest.write_text(json.dumps(dict(version=version['version'],date=version['date'],
         source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-        source_dirty=dirty,books=records),indent=2)+'\n')
+        source_dirty=dirty,edition=edition,books=records),indent=2)+'\n')
     members = [out/n for n in books] + [notes,manifest]
     sums = out/'SHA256SUMS.txt'
     sums.write_text(''.join(f'{sha(p)}  {p.name}\n' for p in members))

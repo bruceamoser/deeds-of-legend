@@ -1,0 +1,81 @@
+"""Inspect the finished reader PDFs. Requires PyMuPDF, Pillow and ImageHash."""
+import csv
+from collections import defaultdict
+from hashlib import sha256
+from pathlib import Path
+from io import BytesIO
+import sys
+
+from PIL import Image
+import imagehash
+import pymupdf as pdf
+
+root = Path(__file__).resolve().parents[1]
+paths = [Path(p) for p in sys.argv[1:]] or [
+    next((root/'design'/folder/'output').glob('heroes*.pdf')) for folder in ('player-book','da-book')]
+out = root/'output/pdf/review'/('baseline' if sys.argv[1:] else 'current')
+out.mkdir(exist_ok=True, parents=True)
+art = defaultdict(list)
+perceptual = {}
+rows = []
+pages = []
+for key, path in zip(('Player','Guide'),paths,strict=True):
+    doc = pdf.open(path)
+    assert all(1 <= item[2] <= len(doc) for item in doc.get_toc())
+    cache = {}
+    links = 0
+    for n,p in enumerate(doc,1):
+        words = p.get_text('words')
+        body = [w for w in words if 48<w[1]<745]
+        refs = p.get_links()
+        links += len(refs)
+        bad = [r for r in refs if r['kind']!=pdf.LINK_URI and not 0<=r.get('page',-1)<len(doc)]
+        if bad:
+            raise ValueError((key,n,bad[:1]))
+        for info in p.get_image_info(xrefs=True):
+            x = info['xref']
+            if not x or info['width']<90: continue
+            if x not in cache:
+                pix = pdf.Pixmap(doc,x)
+                if pix.colorspace.n!=3:
+                    pix=pdf.Pixmap(pdf.csRGB,pix)
+                mask = doc.xref_get_key(x,'SMask')
+                if mask[0]=='xref':
+                    pix=pdf.Pixmap(pix,pdf.Pixmap(doc,int(mask[1].split()[0])))
+                im = pix.pil_image()
+                if im.mode=='RGBA':
+                    base = Image.new('RGB',im.size,'white')
+                    base.paste(im,mask=im.getchannel('A'))
+                    im=base
+                digest = sha256(im.tobytes()).hexdigest()
+                cache[x]=digest
+                perceptual[digest]=imagehash.phash(im)
+            digest=cache[x]
+            art[digest].append(f'{key} {n}')
+            box=pdf.Rect(info['bbox'])
+            dpi=min(72*info['width']/box.width,72*info['height']/box.height)
+            rows.append([key,n,x,digest,str(perceptual[digest]),round(dpi),round(box.width),round(box.height)])
+        pages.append([key,n,len(body),len(refs),len(p.get_image_info()),round(max((w[3] for w in body),default=0))])
+    print(key,len(doc),'pages',links,'links',len(doc.get_toc()),'bookmarks',flush=True)
+    # Single-page covers followed by even/odd spreads at full physical size.
+    spread=pdf.open()
+    for i in range(0,len(doc)+1,2):
+        leaf=spread.new_page(width=1224,height=792)
+        for side in range(2):
+            n=i+side
+            if 1<=n<=len(doc):
+                leaf.show_pdf_page(pdf.Rect(side*612,0,(side+1)*612,792),doc,n-1)
+    spread.save(out/(key+'-spreads.pdf'),garbage=2,deflate=True)
+for stem,header,data in [('pages','book,page,body_words,links,images,last_text_y',pages),
+                         ('images','book,page,xref,decoded_sha256,phash,ppi,width_pt,height_pt',rows)]:
+    with (out/(stem+'.csv')).open('w') as f:
+        w=csv.writer(f)
+        w.writerow(header.split(','))
+        w.writerows(data)
+with (out/'matches.txt').open('w') as f:
+    for h,uses in art.items():
+        if len(uses)>1: print('Same pixels',*uses,file=f)
+    for i,h in enumerate(art):
+        for k in list(art)[:i]:
+            distance=perceptual[h]-perceptual[k]
+            if distance<=7: print('Check',distance,art[h],art[k],file=f)

@@ -49,7 +49,7 @@ KEYWORDS={
 
 def plan(pdf,art=()):
  text=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True).split('\f')
- used={a['asset'] for a in art};placements=[];candidates=[]
+ used={a['asset'] for a in art} | {'shadow-lantern','broken-chain','ruined-observatory','climbing-kit'};placements=[];candidates=[]
  with tempfile.TemporaryDirectory(prefix='hol-space-') as tmp:
   subprocess.run(['pdftoppm','-r','72','-png',str(pdf),tmp+'/page'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
   sheet=False
