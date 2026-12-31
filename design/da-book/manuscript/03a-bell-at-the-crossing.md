@@ -88,12 +88,11 @@ Use [three Road Bandits](../../bestiary/creatures/road-bandit.md) and
 [one Bandit Bow](../../bestiary/creatures/bandit-bow.md), **CV 37 total**.
 Brin uses one Road Bandit card, with no additional leader actions.
 
-For a grid, draw a yard **12 squares wide and 10 deep**. The causeway enters at
-the south; the loft stairs and landing exit are north. A cart across the center
-leaves a two-square passage on either side. Two waist-high stone remnants provide
-heavy cover where a narrow attack path remains; they do not make targets invisible.
-Give the bow a position behind one wall, not an inaccessible firing platform.
-The western bank path remains an exit. Draw these features before a fight starts.
+The causeway enters at **F10–G10**. The loft stairs and landing lie north.
+A handcart at **F6–G6** sits between two toll rails (**C6–E6** and **H6–J6**).
+Two squares stay open at each end. The low walls at **B3–C3** and **J3–K3**
+give heavy cover where a narrow attack path remains. The archer behind the
+east wall is visible and reachable on foot.
 
 Brin demands **10 coins per traveler** but accepts a credible alternative that
 gets the crew away with supplies. The heroes can challenge the quarantine using
@@ -101,7 +100,7 @@ the bell chart, talk to individual crew members, pay, bypass the yard, or fight.
 A visibly forged notice carries no official seal; inspecting it reveals this
 without a roll. Exposure makes Brin willing to leave if the heroes allow escape.
 
-If violence starts, use the normal initiative procedure. If either side has set
+Use the normal initiative procedure. If either side has set
 up a successful ambush, that side starts. Alternate turns from the first round,
 and use the crew's printed attacks and maneuvers on its turns. When Brin falls
 or two crew members are out of the fight, the others
@@ -151,11 +150,10 @@ One sentry steps forward as a stick or other object passes over the stripe, then
 returns to its post when the object is withdrawn. Show this warning before an
 unaware character crosses.
 
-Draw an **8-by-8-square chamber**, with a two-square entrance at the south, the
-stores corridor outside its western wall, and an old signal mechanism against the
-north wall. Broken benches form two patches of difficult terrain. The guardians
-remain inside their assigned room. They are not standing shoulder to shoulder in
-a one-square entrance that prevents every alternative approach.
+The red stripe spans the south entrance at **D8–E8**. The old signal
+mechanism stands against the north wall. The stores corridor runs outside
+the west wall. The sentries stay inside the chamber. Start them
+away from the doorway. The two broken benches are difficult terrain.
 
 The rescue and reopening of the ordinary landing do not require entry. Tovin's
 route and Nera's stairs remain outside the boundary. The heroes may secure the

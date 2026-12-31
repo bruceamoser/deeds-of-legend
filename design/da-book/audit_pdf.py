@@ -36,6 +36,12 @@ def walk(items):
   else:outline.append((item.title,r.get_destination_page_number(item)+1))
 walk(r.outline)
 titles=[t for t,p in outline]
+# The sample extractor uses pages 12–16. Catch an overflow before it cuts off the last map.
+adventure=['The Bell at the Crossing','1. The ferry shelter','The rescue',
+           '2. The false toll','5. The painted threshold','Places and People']
+for page,title in enumerate(adventure,12):
+ if [p for t,p in outline if t==title]!=[page]:
+  errors.append(f'Expected one bookmark for {title} on page {page}')
 for title in ['Languages','Languages in Your World']:
  if titles.count(title)!=1:errors.append('Language reference bookmark coverage: '+title)
 if 'Creature Design Ledger' in titles:errors.append('Internal design ledger included in reader PDF')
